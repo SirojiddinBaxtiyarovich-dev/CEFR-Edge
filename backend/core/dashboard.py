@@ -8,7 +8,8 @@ from django.db.models.functions import TruncDate
 from django.urls import reverse
 from django.utils import timezone
 
-from ai_engine.services import is_configured
+from ai_engine.models import GeminiAPIKey
+from ai_engine.services import _key_candidates, is_configured
 from evaluations.models import WritingEvaluation
 from speaking.models import SpeakingSession
 
@@ -42,7 +43,27 @@ def dashboard_callback(request, context):
     levels = dict(learners.values_list('cefr_level').annotate(n=Count('id')))
     total_learners = learners.count()
 
+    # --- Gemini keys ---------------------------------------------------------
+    keys = list(GeminiAPIKey.objects.filter(is_enabled=True))
+    usable = len(_key_candidates())
+    tokens_today = sum(k.tokens_used_today() for k in keys)
+    if not is_configured():
+        ai_value, ai_alert = 'Kalit yo\'q', 'no_key'
+    elif usable == 0:
+        ai_value, ai_alert = 'Limit tugagan', 'exhausted'
+    else:
+        ai_value, ai_alert = f'{usable} ta kalit faol', None
+    ai_kpi = {
+        'title': 'Gemini AI',
+        'value': ai_value,
+        'footer': f"Bugun {tokens_today:,} token ishlatildi".replace(',', ' '),
+        'href': reverse('admin:ai_engine_geminiapikey_changelist'),
+    }
+
     context.update({
+        'ai_alert': ai_alert,
+        'ai_keys_url': reverse('admin:ai_engine_geminiapikey_changelist'),
+        'ai_add_key_url': reverse('admin:ai_engine_geminiapikey_add'),
         'kpis': [
             {
                 'title': 'Learners',
@@ -62,12 +83,7 @@ def dashboard_callback(request, context):
                 'footer': f"Average score {round(writing_avg) if writing_avg is not None else '—'}",
                 'href': reverse('admin:evaluations_writingevaluation_changelist'),
             },
-            {
-                'title': 'Gemini AI',
-                'value': 'Online' if is_configured() else 'Not configured',
-                'footer': 'GEMINI_API_KEY in backend/.env',
-                'href': None,
-            },
+            ai_kpi,
         ],
         'activity_chart': json.dumps({
             'labels': [d.strftime('%b %d') for d in days],

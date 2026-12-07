@@ -14,6 +14,8 @@ urlpatterns = [
     path('speaking/', include('speaking.urls')),
     # Writing Evaluations
     path('evaluations/', include('evaluations.urls')),
+    # Gamification, classrooms, Telegram
+    path('community/', include('community.urls')),
     # Vocabulary
     path('vocabulary/', include('vocabulary.urls')),
 ]

@@ -27,7 +27,13 @@ function getRecognitionCtor(): SpeechRecognitionCtor | null {
   return w.SpeechRecognition ?? w.webkitSpeechRecognition ?? null;
 }
 
-export function useSpeechRecognition(lang = 'en-US') {
+/**
+ * Browser speech-to-text.
+ * `continuous: true` keeps listening through pauses (Chrome still ends a session
+ * after a while, so it restarts automatically until stop() is called) — used for
+ * long exam answers. The default stops after the first pause, as the chat expects.
+ */
+export function useSpeechRecognition(lang = 'en-US', { continuous = false }: { continuous?: boolean } = {}) {
   const [supported, setSupported] = useState(false);
   const [listening, setListening] = useState(false);
   const [transcript, setTranscript] = useState('');
@@ -35,6 +41,7 @@ export function useSpeechRecognition(lang = 'en-US') {
 
   const recognitionRef = useRef<RecognitionLike | null>(null);
   const finalRef = useRef<string>('');
+  const wantRef = useRef(false);
 
   useEffect(() => {
     const Ctor = getRecognitionCtor();
@@ -45,31 +52,47 @@ export function useSpeechRecognition(lang = 'en-US') {
     setSupported(true);
     const rec = new Ctor();
     rec.lang = lang;
-    rec.continuous = false;
+    rec.continuous = continuous;
     rec.interimResults = true;
     rec.onresult = (event) => {
       let interim = '';
       for (let i = event.resultIndex; i < event.results.length; i++) {
         const r = event.results[i];
-        if (r.isFinal) finalRef.current += r[0].transcript;
+        if (r.isFinal) finalRef.current += (finalRef.current ? ' ' : '') + r[0].transcript.trim();
         else interim += r[0].transcript;
       }
       setTranscript((finalRef.current + ' ' + interim).trim());
     };
-    rec.onerror = () => {
+    rec.onerror = (event) => {
+      const code = (event as { error?: string })?.error;
+      // A pause with no speech is normal in continuous mode: just keep going
+      if (continuous && wantRef.current && (code === 'no-speech' || code === 'aborted')) return;
+      wantRef.current = false;
       setError('Microphone error. Check permissions and try again.');
       setListening(false);
     };
-    rec.onend = () => setListening(false);
+    rec.onend = () => {
+      if (continuous && wantRef.current) {
+        try {
+          rec.start();
+          return;
+        } catch {
+          /* fall through */
+        }
+      }
+      wantRef.current = false;
+      setListening(false);
+    };
     recognitionRef.current = rec;
     return () => {
+      wantRef.current = false;
       try {
         rec.stop();
       } catch {
         /* noop */
       }
     };
-  }, [lang]);
+  }, [lang, continuous]);
 
   const start = useCallback(() => {
     const rec = recognitionRef.current;
@@ -78,9 +101,11 @@ export function useSpeechRecognition(lang = 'en-US') {
     setTranscript('');
     setError(null);
     try {
+      wantRef.current = true;
       rec.start();
       setListening(true);
     } catch {
+      wantRef.current = false;
       setError('Could not start microphone. Try again.');
       setListening(false);
     }
@@ -89,6 +114,7 @@ export function useSpeechRecognition(lang = 'en-US') {
   const stop = useCallback(() => {
     const rec = recognitionRef.current;
     if (!rec) return;
+    wantRef.current = false;
     try {
       rec.stop();
     } catch {

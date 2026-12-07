@@ -1,5 +1,8 @@
 import type {
   AICapabilityStatus,
+  MockExamAnswer,
+  MockExamPaper,
+  MockExamReport,
   CefrLevel,
   ConversationContext,
   PronunciationResult,
@@ -7,7 +10,7 @@ import type {
   WritingFeedback,
 } from '@/types';
 import { calculateCefrResult } from '@/services/demoData';
-import { BACKEND_BASE_URL, apiRequest } from '@/services/api';
+import { ApiError, BACKEND_BASE_URL, apiRequest } from '@/services/api';
 
 const NOT_CONFIGURED: AICapabilityStatus = { configured: false, provider: null };
 
@@ -74,6 +77,8 @@ export async function getSpeakingResponse(
       topic: context.topic,
       level: context.level,
       history,
+      persona: context.persona ?? 'tutor',
+      explainUz: Boolean(context.explainUz),
     };
     return await callBackendAPI<SpeakingResponse>('/api/v1/speaking/submit/', body);
   } catch (err) {
@@ -118,6 +123,11 @@ function demoSpeakingResponse(userText: string): SpeakingResponse {
       vocabulary: `You used ${wordCount} words. Try adding one descriptive adjective (e.g., "interesting", "delicious").`,
       fluency: wordCount < 5 ? 'Try to speak in full sentences rather than short phrases.' : 'Good fluency — keep the flow going.',
       scoreOutOf100: score,
+      explanationUz: !hasCapital
+        ? "Gapni bosh harf bilan boshlang: masalan, «i wake up» emas, «I wake up»."
+        : /\bi is\b|\bi are\b/.test(lower)
+          ? "«I» bilan doim «am» ishlatiladi: «I am», «I is» emas."
+          : "Yaxshi! Gapingizni «because» yoki «so» bilan davom ettirib, uzunroq javob bering.",
     },
     isDemo: true,
   };
@@ -129,14 +139,14 @@ export interface WritingResponse {
   isDemo: boolean;
 }
 
-export async function getWritingFeedback(essay: string): Promise<WritingResponse> {
+export async function getWritingFeedback(essay: string, explainUz = false): Promise<WritingResponse> {
   // If not configured, immediately return demo
   if (!(await getAIStatus()).configured) {
     return demoWritingFeedback(essay);
   }
 
   try {
-    return await callBackendAPI<WritingResponse>('/api/v1/evaluations/submit/', { essay });
+    return await callBackendAPI<WritingResponse>('/api/v1/evaluations/submit/', { essay, explainUz });
   } catch (err) {
     console.error('Writing API error:', err);
     return demoWritingFeedback(essay);
@@ -255,4 +265,102 @@ export function getPronunciationAnalysis(
     },
     isDemo: false,
   });
+}
+
+// --- Speaking Mock Exam ---
+const FALLBACK_PAPER: MockExamPaper = {
+  timing: { part1_answer: 35, part2_prep: 60, part2_answer: 120, part3_answer: 60 },
+  parts: [
+    {
+      part: 1,
+      title: 'Part 1 — Introduction & interview',
+      topic: 'Free time',
+      questions: [
+        'What do you usually do in your free time?',
+        'Do you prefer spending free time alone or with friends?',
+        'Did you have the same hobbies when you were a child?',
+        'Is there a new hobby you would like to try?',
+      ],
+    },
+    {
+      part: 2,
+      title: 'Part 2 — Long turn',
+      cueCard: {
+        task: 'Describe a skill you would like to learn.',
+        points: ['what the skill is', 'how you would learn it', 'how long it would take', 'and explain why you want to learn it'],
+      },
+      questions: ['Describe a skill you would like to learn.'],
+    },
+    {
+      part: 3,
+      title: 'Part 3 — Discussion',
+      questions: [
+        'Which skills are most important for young people today?',
+        'Is it better to learn a skill from a teacher or online?',
+        'Should schools teach more practical skills? Why?',
+      ],
+    },
+  ],
+};
+
+/** A fresh random exam from the backend question bank (offline: a built-in paper). */
+export async function getMockExamPaper(): Promise<MockExamPaper> {
+  try {
+    return await apiRequest<MockExamPaper>('/api/v1/speaking/mock/questions/', { auth: false, timeoutMs: 8000 });
+  } catch {
+    return FALLBACK_PAPER;
+  }
+}
+
+/** Error the UI should show instead of silently falling back (limit reached, too many attempts). */
+export class MockExamError extends Error {}
+
+export async function evaluateMockExam(answers: MockExamAnswer[]): Promise<MockExamReport> {
+  if (!(await getAIStatus()).configured) return demoMockReport(answers);
+  try {
+    return await apiRequest<MockExamReport>('/api/v1/speaking/mock/evaluate/', {
+      method: 'POST',
+      body: { answers },
+      timeoutMs: 90000,
+    });
+  } catch (err) {
+    if (err instanceof ApiError && (err.status === 429 || err.status === 503 || err.status === 400)) {
+      throw new MockExamError(
+        err.status === 429
+          ? 'You have taken many exams in the last hour. Please try again a little later.'
+          : err.message,
+      );
+    }
+    console.error('Mock exam API error:', err);
+    return demoMockReport(answers);
+  }
+}
+
+function demoMockReport(answers: MockExamAnswer[]): MockExamReport {
+  const words = answers.map((a) => a.transcript.trim().split(/\s+/).filter(Boolean));
+  const total = words.reduce((n, w) => n + w.length, 0);
+  const unique = new Set(words.flat().map((w) => w.toLowerCase().replace(/[^a-z']/g, ''))).size;
+  const answered = answers.filter((a) => a.transcript.trim()).length / Math.max(1, answers.length);
+  const half = (n: number) => Math.round(Math.max(2, Math.min(8, n)) * 2) / 2;
+  const fluency = half(3 + total / 60 + answered * 1.5);
+  const lexical = half(3 + (unique / Math.max(1, total)) * 4 + total / 120);
+  const grammar = half((fluency + lexical) / 2 - 0.5);
+  const pronunciation = half((fluency + lexical) / 2);
+  const band = half((fluency + lexical + grammar + pronunciation) / 4);
+  const cefr: CefrLevel = band >= 8.5 ? 'C2' : band >= 7 ? 'C1' : band >= 5.5 ? 'B2' : band >= 4 ? 'B1' : band >= 3 ? 'A2' : 'A1';
+  return {
+    band,
+    cefrLevel: cefr,
+    criteria: {
+      fluency: { band: fluency, comment: `You spoke ${total} words in total. Longer, developed answers raise this score.` },
+      lexical: { band: lexical, comment: `${unique} different words used. Add topic-specific vocabulary and collocations.` },
+      grammar: { band: grammar, comment: 'Rule-based estimate only — live AI checks your tenses and sentence structures.' },
+      pronunciation: { band: pronunciation, comment: 'Not assessed in demo mode.' },
+    },
+    strengths: total > 80 ? ['You kept talking and answered most questions.'] : ['You attempted the full test — that is the hardest step.'],
+    improvements: ['Extend each Part 1 answer to 2–3 sentences with a reason or example.', 'In Part 2, use all four cue-card points and speak for the full two minutes.'],
+    answers: answers.map(() => ({ comment: '', improved: '' })),
+    summaryUz: "Bu demo baho: u oddiy qoidalar asosida hisoblangan, haqiqiy AI tahlili emas. Jonli AI yoqilganda batafsil baho va yaxshilangan javoblar chiqadi.",
+    isDemo: true,
+  };
 }

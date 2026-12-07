@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { PenLine, CheckCircle2, Lightbulb, RotateCcw } from 'lucide-react';
-import { PageHeader, Card, DemoBanner, Button, Spinner, Badge, ProgressBar, EmptyState } from '@/components/ui';
+import { PageHeader, Card, DemoBanner, Button, Spinner, Badge, ProgressBar, EmptyState, UzExplain } from '@/components/ui';
+import { usePrefs } from '@/services/prefs';
 import { getWritingFeedback } from '@/services/aiService';
 import { useAIStatus } from '@/hooks/useAIStatus';
 import type { WritingFeedback } from '@/types';
@@ -13,6 +14,7 @@ const PROMPTS = [
 
 export function WritingPage() {
   const aiStatus = useAIStatus();
+  const [prefs] = usePrefs();
   const [text, setText] = useState('');
   const [feedback, setFeedback] = useState<WritingFeedback | null>(null);
   const [loading, setLoading] = useState(false);
@@ -30,7 +32,7 @@ export function WritingPage() {
     setLoading(true);
     setFeedback(null);
     try {
-      const res = await getWritingFeedback(text);
+      const res = await getWritingFeedback(text, prefs.explainUz);
       setFeedback(res.feedback);
       setIsDemoResult(res.isDemo);
     } catch {
@@ -110,6 +112,7 @@ export function WritingPage() {
                   <ScoreBar label="Vocabulary" score={feedback.vocabulary.score} />
                   <ScoreBar label="Coherence" score={feedback.coherence.score} />
                 </div>
+                {prefs.explainUz && <UzExplain text={feedback.explanationUz} className="mt-4" />}
               </Card>
 
               <Card>

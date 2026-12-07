@@ -1,7 +1,12 @@
 import { useEffect, useState } from 'react';
 import {
   ArrowRight,
+  Award,
   BarChart3,
+  Languages,
+  Send,
+  Trophy,
+  Users,
   CheckCircle2,
   GraduationCap,
   Menu,
@@ -32,21 +37,29 @@ const NAV_LINKS = [
   { href: '#levels', label: 'CEFR levels' },
 ];
 
-const FEATURES = [
+const FEATURES: { icon: React.ComponentType<{ className?: string }>; title: string; desc: string; wide?: boolean; isNew?: boolean }[] = [
   {
     icon: Sparkles,
-    title: 'AI speaking tutor',
-    desc: 'Hold real conversations on everyday topics. Every reply comes with notes on grammar, vocabulary and fluency.',
+    title: 'Voice calls with AI partners',
+    desc: 'Talk out loud — the AI answers in a natural voice. Practise with a tutor, a London barista, passport control, a job interviewer or an IELTS examiner.',
     wide: true,
+    isNew: true,
   },
-  { icon: Mic, title: 'Pronunciation lab', desc: 'Read phrases aloud and see which words came through clearly.' },
+  { icon: Award, title: 'Speaking mock exam', desc: 'A full 3-part IELTS-style test with an AI examiner: band score, CEFR level and a better version of every answer.', isNew: true },
+  { icon: Send, title: 'Telegram bot', desc: 'A daily word, speaking questions you answer with voice messages, and streak reminders — right in Telegram.', isNew: true },
+  { icon: Languages, title: "Explained in Uzbek", desc: "Mistakes explained in simple Uzbek too, so beginners understand why — not just what.", isNew: true },
+  { icon: Mic, title: 'Pronunciation lab', desc: 'Read phrases aloud, see which words came through, and tap any word to hear it.' },
   { icon: PenLine, title: 'Writing checker', desc: 'Essays scored for grammar, vocabulary and coherence, with a CEFR estimate.' },
+  { icon: Trophy, title: 'Streaks, XP & leaderboard', desc: 'Earn XP for every practice, keep your streak alive and climb the weekly ranking.', isNew: true },
   { icon: GraduationCap, title: 'CEFR placement', desc: 'A short test that tells you where you stand from A1 to C2.' },
   {
-    icon: BarChart3,
-    title: 'Progress you can see',
-    desc: 'Every session is saved to your account, so your dashboard shows real scores and weekly activity.',
+    icon: Users,
+    title: 'Classes for teachers & learning centres',
+    desc: "Create a class, share a code, set homework and see every student's streak, scores and mock exam bands in one table.",
+    wide: true,
+    isNew: true,
   },
+  { icon: BarChart3, title: 'Progress you can see', desc: 'A 12-week activity map, score trends and your exam bands over time.' },
 ];
 
 const STEPS = [
@@ -161,7 +174,7 @@ export function LandingPage({ onSignIn, onSignUp, onDemo, onOpenApp }: LandingPa
               <span className="bg-gradient-to-r from-brand-500 via-brand-600 to-amber-500 bg-clip-text text-transparent">confidence.</span>
             </h1>
             <p className="mt-6 max-w-xl text-lg leading-relaxed text-navy-500">
-              Your personal AI tutor for speaking, pronunciation and writing — with instant, CEFR-aligned feedback. Built for students in Uzbekistan.
+              Talk with AI partners out loud, take IELTS-style mock exams and get feedback explained in Uzbek. Built for students in Uzbekistan.
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <button onClick={signedIn ? onOpenApp : onSignUp} className="btn-primary px-6 py-3.5 text-base shadow-glow">
@@ -172,7 +185,7 @@ export function LandingPage({ onSignIn, onSignUp, onDemo, onOpenApp }: LandingPa
               </button>
             </div>
             <ul className="mt-8 flex flex-wrap gap-x-6 gap-y-2 text-sm text-navy-500">
-              {['Free to start', 'Works in your browser', 'A1 → C2'].map((t) => (
+              {['Free to start', 'Voice conversations', 'IELTS band estimate', 'A1 → C2'].map((t) => (
                 <li key={t} className="flex items-center gap-1.5">
                   <CheckCircle2 className="h-4 w-4 text-emerald-500" /> {t}
                 </li>
@@ -210,9 +223,9 @@ export function LandingPage({ onSignIn, onSignUp, onDemo, onOpenApp }: LandingPa
       {/* ---------- Features ---------- */}
       <section id="features" className="scroll-mt-20">
         <div className="mx-auto max-w-6xl px-4 py-24 sm:px-6 lg:px-8">
-          <SectionHeading eyebrow="Features" title="Everything you need to practice English" subtitle="Four focused tools, one account, and feedback you can act on straight away." />
+          <SectionHeading eyebrow="Features" title="Everything you need to practice English" subtitle="Speak, write, take mock exams and keep a daily habit — with feedback you can act on straight away." />
           <div className="mt-14 grid grid-cols-1 gap-4 md:grid-cols-3">
-            {FEATURES.map(({ icon: Icon, title, desc, wide }) => (
+            {FEATURES.map(({ icon: Icon, title, desc, wide, isNew }) => (
               <div
                 key={title}
                 className={`group relative overflow-hidden rounded-2xl border border-navy-100 bg-surface p-6 transition duration-300 hover:-translate-y-1 hover:border-brand-200 hover:shadow-card ${wide ? 'md:col-span-2' : ''}`}
@@ -221,6 +234,9 @@ export function LandingPage({ onSignIn, onSignUp, onDemo, onOpenApp }: LandingPa
                 <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-brand-50 text-brand-600 transition group-hover:bg-brand-600 group-hover:text-white">
                   <Icon className="h-5 w-5" />
                 </div>
+                {isNew && (
+                  <span className="absolute right-5 top-5 rounded-full bg-gradient-to-r from-amber-400 to-orange-400 px-2 py-0.5 text-[10px] font-bold uppercase text-navy-900">New</span>
+                )}
                 <h3 className="mt-5 text-base font-bold text-navy-800">{title}</h3>
                 <p className="mt-2 max-w-md text-sm leading-relaxed text-navy-500">{desc}</p>
               </div>

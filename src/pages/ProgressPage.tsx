@@ -1,8 +1,11 @@
 import { Activity, BarChart3, Clock, Flame, GraduationCap, Mic, PenLine, Sparkles, Target } from 'lucide-react';
 import { PageHeader, Card, Badge, ProgressBar, StatCard } from '@/components/ui';
+import { useAuth } from '@/context/AuthContext';
+import { RealProgress } from '@/pages/RealProgress';
+import type { PageKey } from '@/types';
 import { DEMO_ACTIVITIES, DEMO_PROGRESS, DEMO_WEEKLY_MINUTES } from '@/services/demoData';
 
-export function ProgressPage() {
+function DemoProgress() {
   const maxWeekly = Math.max(...DEMO_WEEKLY_MINUTES.map((d) => d.minutes));
   const totalWeek = DEMO_WEEKLY_MINUTES.reduce((a, b) => a + b.minutes, 0);
   const weeks = ['W1', 'W2', 'W3', 'W4', 'W5', 'W6', 'W7'];
@@ -154,4 +157,9 @@ function SkillRow({ icon: Icon, label, value }: { icon: React.ComponentType<{ cl
       <span className="font-semibold text-navy-800">{value}</span>
     </div>
   );
+}
+
+export function ProgressPage({ onNavigate }: { onNavigate: (p: PageKey) => void }) {
+  const { user } = useAuth();
+  return user && !user.isDemo ? <RealProgress onNavigate={onNavigate} /> : <DemoProgress />;
 }

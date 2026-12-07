@@ -22,7 +22,7 @@ def submit_writing(request):
         return error
 
     try:
-        result = gemini.generate_writing_feedback(essay)
+        result = gemini.generate_writing_feedback(essay, explain_uz=request.data.get("explainUz") is True)
     except AIServiceError as exc:
         return ai_failure(exc)
 

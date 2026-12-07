@@ -1,17 +1,32 @@
-import { BarChart3, ExternalLink, GraduationCap, Home, LogOut, Mic, PenLine, Settings as SettingsIcon, ShieldCheck, Sparkles, X } from 'lucide-react';
+import { Award, BarChart3, Trophy, Users, ExternalLink, GraduationCap, Home, LogOut, Mic, PenLine, Settings as SettingsIcon, ShieldCheck, Sparkles, X } from 'lucide-react';
 import type { PageKey } from '@/types';
 import { useAuth } from '@/context/AuthContext';
 import { Logo, ThemeToggle } from '@/components/Brand';
 import { ADMIN_URL } from '@/services/api';
 
-const NAV: { key: PageKey; label: string; icon: React.ComponentType<{ className?: string }> }[] = [
-  { key: 'dashboard', label: 'Dashboard', icon: Home },
-  { key: 'speaking', label: 'AI Speaking Tutor', icon: Sparkles },
-  { key: 'pronunciation', label: 'Pronunciation Lab', icon: Mic },
-  { key: 'writing', label: 'Writing Checker', icon: PenLine },
-  { key: 'cefr', label: 'CEFR Practice', icon: GraduationCap },
-  { key: 'progress', label: 'Learning Progress', icon: BarChart3 },
-  { key: 'settings', label: 'Settings', icon: SettingsIcon },
+type NavItem = { key: PageKey; label: string; icon: React.ComponentType<{ className?: string }>; isNew?: boolean };
+
+const SECTIONS: { title: string | null; items: NavItem[] }[] = [
+  { title: null, items: [{ key: 'dashboard', label: 'Dashboard', icon: Home }] },
+  {
+    title: 'Practice',
+    items: [
+      { key: 'speaking', label: 'AI Speaking Tutor', icon: Sparkles, isNew: true },
+      { key: 'exam', label: 'Mock Exam', icon: Award, isNew: true },
+      { key: 'pronunciation', label: 'Pronunciation Lab', icon: Mic },
+      { key: 'writing', label: 'Writing Checker', icon: PenLine },
+      { key: 'cefr', label: 'CEFR Practice', icon: GraduationCap },
+    ],
+  },
+  {
+    title: 'Progress & community',
+    items: [
+      { key: 'progress', label: 'Learning Progress', icon: BarChart3 },
+      { key: 'leaderboard', label: 'Leaderboard', icon: Trophy, isNew: true },
+      { key: 'classes', label: 'Classes', icon: Users, isNew: true },
+    ],
+  },
+  { title: null, items: [{ key: 'settings', label: 'Settings', icon: SettingsIcon }] },
 ];
 
 interface SidebarProps {
@@ -35,10 +50,10 @@ export function Sidebar({ current, onNavigate, open, onClose }: SidebarProps) {
     <>
       <div
         onClick={onClose}
-        className={`fixed inset-0 z-40 bg-navy-900/40 backdrop-blur-sm transition-opacity lg:hidden ${open ? 'opacity-100' : 'pointer-events-none opacity-0'}`}
+        className={`print:hidden fixed inset-0 z-40 bg-navy-900/40 backdrop-blur-sm transition-opacity lg:hidden ${open ? 'opacity-100' : 'pointer-events-none opacity-0'}`}
       />
       <aside
-        className={`fixed inset-y-0 left-0 z-50 flex w-72 flex-col border-r border-navy-100 bg-surface transition-transform duration-300 lg:static lg:w-64 lg:translate-x-0 ${
+        className={`print:hidden fixed inset-y-0 left-0 z-50 flex w-72 flex-col border-r border-navy-100 bg-surface transition-transform duration-300 lg:static lg:w-64 lg:translate-x-0 ${
           open ? 'translate-x-0' : '-translate-x-full'
         }`}
       >
@@ -50,23 +65,36 @@ export function Sidebar({ current, onNavigate, open, onClose }: SidebarProps) {
         </div>
 
         <nav className="mt-2 flex-1 space-y-1 overflow-y-auto px-3">
-          {NAV.map((item) => {
-            const active = current === item.key;
-            const Icon = item.icon;
-            return (
-              <button
-                key={item.key}
-                onClick={() => onNavigate(item.key)}
-                aria-current={active ? 'page' : undefined}
-                className={`flex w-full items-center gap-3 rounded-xl px-3 py-2.5 text-sm font-medium transition ${
-                  active ? 'bg-brand-50 text-brand-700' : 'text-navy-600 hover:bg-navy-50 hover:text-navy-800'
-                }`}
-              >
-                <Icon className={`h-[18px] w-[18px] ${active ? 'text-brand-600' : 'text-navy-400'}`} />
-                {item.label}
-              </button>
-            );
-          })}
+          {SECTIONS.map((section, si) => (
+            <div key={si} className={si ? 'pt-3' : ''}>
+              {section.title && (
+                <p className="px-3 pb-1.5 text-[10px] font-bold uppercase tracking-[0.12em] text-navy-400">{section.title}</p>
+              )}
+              <div className="space-y-1">
+                {section.items.map((item) => {
+                  const active = current === item.key;
+                  const Icon = item.icon;
+                  return (
+                    <button
+                      key={item.key}
+                      onClick={() => onNavigate(item.key)}
+                      aria-current={active ? 'page' : undefined}
+                      className={`group relative flex w-full items-center gap-3 rounded-xl px-3 py-2.5 text-sm font-medium transition ${
+                        active ? 'bg-brand-50 text-brand-700' : 'text-navy-600 hover:bg-navy-50 hover:text-navy-800'
+                      }`}
+                    >
+                      {active && <span className="absolute inset-y-2 left-0 w-1 rounded-r-full bg-brand-600" />}
+                      <Icon className={`h-[18px] w-[18px] transition group-hover:scale-110 ${active ? 'text-brand-600' : 'text-navy-400'}`} />
+                      {item.label}
+                      {item.isNew && !active && (
+                        <span className="ml-auto rounded-full bg-gradient-to-r from-amber-400 to-orange-400 px-1.5 py-px text-[9px] font-bold uppercase text-navy-900">New</span>
+                      )}
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+          ))}
 
           {user?.isStaff && (
             <a

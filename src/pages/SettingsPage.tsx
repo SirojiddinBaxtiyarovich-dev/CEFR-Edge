@@ -1,6 +1,8 @@
 import { useEffect, useRef, useState } from 'react';
-import { CheckCircle2, ExternalLink, GraduationCap, Info, KeyRound, LogOut, Mic, Palette, Settings as SettingsIcon, Target, User } from 'lucide-react';
-import { PageHeader, Card, Button, Badge } from '@/components/ui';
+import { Bell, BellOff, CheckCircle2, ExternalLink, GraduationCap, Info, KeyRound, Languages, LogOut, Mic, Palette, Send, Settings as SettingsIcon, Target, User } from 'lucide-react';
+import { usePrefs } from '@/services/prefs';
+import { community, type TelegramStatus } from '@/services/community';
+import { PageHeader, Card, Button, Badge, Spinner } from '@/components/ui';
 import { ThemePicker } from '@/components/Brand';
 import { useAuth, type ProfileChanges } from '@/context/AuthContext';
 import { useAIStatus } from '@/hooks/useAIStatus';
@@ -115,6 +117,10 @@ export function SettingsPage() {
           </div>
         </Card>
 
+        <UzbekCard />
+
+        <TelegramCard demo={user.isDemo} />
+
         <Card>
           <div className="flex items-center gap-2">
             <KeyRound className="h-4 w-4 text-brand-600" />
@@ -184,5 +190,131 @@ function Row({ label, value }: { label: string; value: React.ReactNode }) {
       <span className="text-navy-500">{label}</span>
       <span className="truncate font-medium text-navy-800">{value}</span>
     </div>
+  );
+}
+
+function Toggle({ on, onChange, label }: { on: boolean; onChange: (v: boolean) => void; label: string }) {
+  return (
+    <button
+      type="button"
+      role="switch"
+      aria-checked={on}
+      aria-label={label}
+      onClick={() => onChange(!on)}
+      className={`relative h-7 w-12 shrink-0 rounded-full transition ${on ? 'bg-brand-600' : 'bg-navy-200'}`}
+    >
+      <span className={`absolute top-1 h-5 w-5 rounded-full bg-white shadow transition-all ${on ? 'left-6' : 'left-1'}`} />
+    </button>
+  );
+}
+
+function UzbekCard() {
+  const [prefs, setPrefs] = usePrefs();
+  return (
+    <Card>
+      <div className="flex items-center gap-2">
+        <Languages className="h-4 w-4 text-brand-600" />
+        <h2 className="section-title">Explanations in Uzbek</h2>
+      </div>
+      <div className="mt-3 flex items-start justify-between gap-4">
+        <p className="text-sm text-navy-500">
+          The AI also explains your mistakes in Uzbek — very helpful for A1–B1 learners.
+          <span className="mt-1 block text-xs text-navy-400">Masalan: «Bu yerda <i>went</i> bo&apos;lishi kerak, chunki o&apos;tgan zamon…»</span>
+        </p>
+        <Toggle on={prefs.explainUz} onChange={(v) => setPrefs({ explainUz: v })} label="Explanations in Uzbek" />
+      </div>
+      <div className="mt-4 flex items-center justify-between gap-4 border-t border-navy-100 pt-3">
+        <p className="text-sm text-navy-500">Speaking tutor reads its replies aloud</p>
+        <Toggle on={prefs.voiceReplies} onChange={(v) => setPrefs({ voiceReplies: v })} label="Voice replies" />
+      </div>
+    </Card>
+  );
+}
+
+function TelegramCard({ demo }: { demo: boolean }) {
+  const [st, setSt] = useState<TelegramStatus | null>(null);
+  const [busy, setBusy] = useState(false);
+  const [err, setErr] = useState<string | null>(null);
+
+  useEffect(() => {
+    if (!demo) community.telegram().then(setSt).catch(() => setErr('Could not load Telegram status.'));
+  }, [demo]);
+
+  const connect = async () => {
+    setBusy(true);
+    setErr(null);
+    try {
+      const res = await community.telegramLink();
+      setSt(res);
+      if (res.link) window.open(res.link, '_blank', 'noopener');
+    } catch (e) {
+      setErr(e instanceof Error ? e.message : 'Could not create the link.');
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  return (
+    <Card>
+      <div className="flex items-center gap-2">
+        <Send className="h-4 w-4 text-sky-500" />
+        <h2 className="section-title">Telegram bot</h2>
+      </div>
+      <p className="mt-2 text-sm text-navy-500">
+        Daily word, speaking questions you answer with voice messages (AI scores them), streak reminders and a weekly report.
+      </p>
+      {demo ? (
+        <p className="mt-3 text-xs text-navy-400">Sign in to connect Telegram.</p>
+      ) : !st ? (
+        err ? <p className="mt-3 text-xs text-rose-600">{err}</p> : <div className="mt-3"><Spinner /></div>
+      ) : !st.botConfigured ? (
+        <div className="mt-3 rounded-xl bg-navy-50/60 p-3 text-xs text-navy-500">
+          <Info className="mr-1 inline h-3.5 w-3.5" />
+          The bot is not configured yet. The administrator adds <code className="rounded bg-surface px-1">TELEGRAM_BOT_TOKEN</code> and{' '}
+          <code className="rounded bg-surface px-1">TELEGRAM_BOT_USERNAME</code> to <code className="rounded bg-surface px-1">backend/.env</code>.
+        </div>
+      ) : st.linked ? (
+        <div className="mt-3 space-y-3">
+          <div className="flex items-center justify-between rounded-xl bg-emerald-50 px-3 py-2 text-sm text-emerald-800">
+            <span><CheckCircle2 className="mr-1 inline h-4 w-4" /> Connected{st.telegramName ? ` as ${st.telegramName}` : ''}</span>
+            <a href={`https://t.me/${st.botUsername}`} target="_blank" rel="noreferrer" className="font-semibold hover:underline">Open bot</a>
+          </div>
+          <div className="flex items-center justify-between gap-4">
+            <span className="flex items-center gap-2 text-sm text-navy-600">
+              {st.reminders ? <Bell className="h-4 w-4" /> : <BellOff className="h-4 w-4" />} Daily reminder
+            </span>
+            <Toggle
+              on={Boolean(st.reminders)}
+              label="Daily reminder"
+              onChange={async (v) => {
+                const r = await community.telegramSettings(v);
+                setSt({ ...st, reminders: r.reminders });
+              }}
+            />
+          </div>
+          <Button
+            variant="ghost"
+            onClick={async () => {
+              await community.telegramUnlink();
+              setSt({ ...st, linked: false, telegramName: null, reminders: null });
+            }}
+          >
+            Disconnect
+          </Button>
+        </div>
+      ) : (
+        <div className="mt-3">
+          <Button onClick={() => void connect()} disabled={busy} className="bg-sky-500 hover:bg-sky-600">
+            {busy ? <Spinner className="border-white/40 border-t-white" /> : <Send className="h-4 w-4" />} Connect Telegram
+          </Button>
+          {st.link && (
+            <p className="mt-2 text-xs text-navy-500">
+              If Telegram did not open, <a href={st.link} target="_blank" rel="noreferrer" className="font-semibold text-sky-600 hover:underline">click here</a> and press <b>Start</b>.
+            </p>
+          )}
+          {err && <p className="mt-2 text-xs text-rose-600">{err}</p>}
+        </div>
+      )}
+    </Card>
   );
 }

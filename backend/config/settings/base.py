@@ -49,6 +49,7 @@ INSTALLED_APPS = [
     'ai_engine',
     'evaluations',
     'vocabulary',
+    'community',
 ]
 
 MIDDLEWARE = [
@@ -133,6 +134,8 @@ REST_FRAMEWORK = {
     'DEFAULT_SCHEMA_CLASS': 'drf_spectacular.openapi.AutoSchema',
     'DEFAULT_THROTTLE_RATES': {
         'auth': '20/min',
+        # Each mock exam evaluation is one large Gemini request
+        'mock_exam': '10/hour',
     },
 }
 
@@ -200,8 +203,23 @@ UNFOLD = {
                 'title': 'Learning',
                 'items': [
                     {'title': 'Speaking sessions', 'icon': 'record_voice_over', 'link': reverse_lazy('admin:speaking_speakingsession_changelist')},
+                    {'title': 'Mock exams', 'icon': 'workspace_premium', 'link': reverse_lazy('admin:speaking_mockexam_changelist')},
                     {'title': 'Writing evaluations', 'icon': 'edit_note', 'link': reverse_lazy('admin:evaluations_writingevaluation_changelist')},
                     {'title': 'Vocabulary progress', 'icon': 'translate', 'link': reverse_lazy('admin:vocabulary_vocabularyprogress_changelist')},
+                ],
+            },
+            {
+                'title': 'Community',
+                'items': [
+                    {'title': 'Guruhlar (o\'qituvchi)', 'icon': 'groups', 'link': reverse_lazy('admin:community_classroom_changelist')},
+                    {'title': 'Telegram bot', 'icon': 'send', 'link': reverse_lazy('admin:community_telegramchat_changelist')},
+                ],
+            },
+            {
+                'title': 'AI',
+                'items': [
+                    {'title': 'Gemini API kalitlar', 'icon': 'key', 'link': reverse_lazy('admin:ai_engine_geminiapikey_changelist')},
+                    {'title': 'AI sozlamalari', 'icon': 'tune', 'link': reverse_lazy('admin:ai_engine_aisettings_changelist')},
                 ],
             },
             {

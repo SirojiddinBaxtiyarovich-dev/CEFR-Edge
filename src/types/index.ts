@@ -5,6 +5,9 @@ export type PageKey =
   | 'auth'
   | 'dashboard'
   | 'speaking'
+  | 'exam'
+  | 'leaderboard'
+  | 'classes'
   | 'pronunciation'
   | 'writing'
   | 'cefr'
@@ -25,11 +28,16 @@ export interface SpeakingFeedback {
   vocabulary: string;
   fluency: string;
   scoreOutOf100: number;
+  /** Main mistake explained in Uzbek (when requested) */
+  explanationUz?: string;
 }
 
 export interface ConversationContext {
   topic: string;
   level: CefrLevel;
+  /** Role the AI plays (tutor, ielts, interview, cafe, airport, doctor, friend) */
+  persona?: string;
+  explainUz?: boolean;
 }
 
 export interface WritingFeedback {
@@ -48,6 +56,7 @@ export interface WritingFeedback {
   cefrLevel: CefrLevel;
   suggestions: string[];
   overallScore: number;
+  explanationUz?: string;
 }
 
 export interface PronunciationResult {
@@ -120,4 +129,39 @@ export interface PlatformStats {
 export interface AICapabilityStatus {
   configured: boolean;
   provider: string | null;
+}
+
+// --- Speaking mock exam ---
+export interface MockExamPart {
+  part: 1 | 2 | 3;
+  title: string;
+  topic?: string;
+  cueCard?: { task: string; points: string[] };
+  questions: string[];
+}
+
+export interface MockExamPaper {
+  timing: { part1_answer: number; part2_prep: number; part2_answer: number; part3_answer: number };
+  parts: MockExamPart[];
+}
+
+export interface MockExamAnswer {
+  part: 1 | 2 | 3;
+  question: string;
+  transcript: string;
+  durationSec: number;
+}
+
+export type MockCriterion = 'fluency' | 'lexical' | 'grammar' | 'pronunciation';
+
+export interface MockExamReport {
+  id?: number;
+  band: number;
+  cefrLevel: CefrLevel;
+  criteria: Record<MockCriterion, { band: number; comment: string }>;
+  strengths: string[];
+  improvements: string[];
+  answers: { comment: string; improved: string }[];
+  summaryUz: string;
+  isDemo: boolean;
 }

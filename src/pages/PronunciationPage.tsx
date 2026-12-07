@@ -1,5 +1,6 @@
 import { useState } from 'react';
-import { Mic, MicOff, CheckCircle2, AlertCircle, XCircle, RefreshCw, Lightbulb } from 'lucide-react';
+import { Mic, MicOff, CheckCircle2, AlertCircle, XCircle, RefreshCw, Lightbulb, Volume2, Snail } from 'lucide-react';
+import { speak, ttsSupported } from '@/services/tts';
 import { PageHeader, Card, Button, Spinner, Badge, EmptyState } from '@/components/ui';
 import { useSpeechRecognition } from '@/hooks/useSpeechRecognition';
 import { getPronunciationAnalysis } from '@/services/aiService';
@@ -67,8 +68,26 @@ export function PronunciationPage() {
               ))}
             </select>
             <div className="mt-4 rounded-xl bg-brand-50 p-4">
-              <p className="text-xs font-semibold uppercase tracking-wide text-brand-600">Read this aloud</p>
-              <p className="mt-1 text-lg font-semibold text-navy-800">{phrase}</p>
+              <div className="flex items-center justify-between gap-2">
+                <p className="text-xs font-semibold uppercase tracking-wide text-brand-600">Read this aloud</p>
+                {ttsSupported && (
+                  <div className="flex gap-1.5">
+                    <button type="button" onClick={() => speak(phrase)} className="flex items-center gap-1 rounded-lg bg-surface px-2.5 py-1 text-xs font-semibold text-brand-700 shadow-sm hover:bg-brand-100">
+                      <Volume2 className="h-3.5 w-3.5" /> Listen
+                    </button>
+                    <button type="button" onClick={() => speak(phrase, undefined, 0.6)} className="flex items-center gap-1 rounded-lg bg-surface px-2.5 py-1 text-xs font-semibold text-brand-700 shadow-sm hover:bg-brand-100">
+                      <Snail className="h-3.5 w-3.5" /> Slow
+                    </button>
+                  </div>
+                )}
+              </div>
+              <p className="mt-1 text-lg font-semibold text-navy-800">
+                {phrase.split(' ').map((w, i) => (
+                  <button key={i} type="button" onClick={() => speak(w, undefined, 0.75)} title="Tap to hear this word" className="mr-1.5 rounded px-0.5 hover:bg-brand-100">
+                    {w}
+                  </button>
+                ))}
+              </p>
             </div>
 
             <div className="mt-5 flex flex-wrap items-center gap-3">
@@ -109,16 +128,23 @@ export function PronunciationPage() {
                 <Badge tone={result.overallScore >= 70 ? 'success' : 'warning'}>Score {result.overallScore}/100</Badge>
               </div>
               <p className="mt-2 text-xs text-navy-500">
-                This is a transcript-level estimate based on recognized words, not phoneme-level pronunciation scoring. A dedicated pronunciation API is required for precise phonetic analysis.
+                Tap any word to hear how it should sound. This is a transcript-level estimate based on recognized words, not phoneme-level pronunciation scoring. A dedicated pronunciation API is required for precise phonetic analysis.
               </p>
               <div className="mt-4 flex flex-wrap gap-2">
                 {result.words.map((w, i) => {
                   const s = statusStyles[w.status];
                   const Icon = s.icon;
                   return (
-                    <span key={i} title={w.note} className={`inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-sm font-medium ${s.cls}`}>
+                    <button
+                      key={i}
+                      type="button"
+                      onClick={() => speak(w.word, undefined, 0.75)}
+                      title={`${w.note ? w.note + ' — ' : ''}tap to hear the correct pronunciation`}
+                      className={`inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-sm font-medium transition hover:scale-105 ${s.cls}`}
+                    >
                       <Icon className="h-3.5 w-3.5" /> {w.word}
-                    </span>
+                      {w.status !== 'good' && <Volume2 className="h-3 w-3 opacity-70" />}
+                    </button>
                   );
                 })}
               </div>

@@ -14,6 +14,26 @@
         {% component "unfold/components/text.html" %}Here is what is happening on SpeakUz AI today.{% endcomponent %}
     </div>
 
+    {% if ai_alert %}
+        <div class="flex flex-col gap-4 rounded-default border border-red-200 bg-red-50 p-5 md:flex-row md:items-center md:justify-between dark:border-red-500/30 dark:bg-red-500/10">
+            <div class="flex items-start gap-3">
+                <span class="material-symbols-outlined mt-0.5 text-red-600 dark:text-red-400">warning</span>
+                <div>
+                    <p class="font-semibold text-red-700 dark:text-red-300">
+                        {% if ai_alert == 'exhausted' %}AI limiti tugadi — o'quvchilar hozir AI'dan foydalana olmayapti{% else %}Gemini API kaliti qo'shilmagan{% endif %}
+                    </p>
+                    <p class="mt-1 text-sm text-red-600/90 dark:text-red-300/80">
+                        Yangi kalit qo'shing yoki mavjud kalitni «Qayta faollashtirish» tugmasi bilan yoqing. Server qayta ishga tushirilmaydi.
+                    </p>
+                </div>
+            </div>
+            <div class="flex shrink-0 gap-2">
+                <a href="{{ ai_add_key_url }}" class="rounded-default bg-primary-600 px-4 py-2 text-sm font-medium text-white hover:bg-primary-700">+ Yangi kalit</a>
+                <a href="{{ ai_keys_url }}" class="rounded-default border border-base-200 bg-white px-4 py-2 text-sm font-medium text-font-default-light hover:bg-base-50 dark:border-base-700 dark:bg-base-900 dark:text-font-default-dark">Kalitlar</a>
+            </div>
+        </div>
+    {% endif %}
+
     <div class="grid gap-6 md:grid-cols-2 xl:grid-cols-4">
         {% for kpi in kpis %}
             {% component "unfold/components/card.html" with href=kpi.href footer=kpi.footer %}

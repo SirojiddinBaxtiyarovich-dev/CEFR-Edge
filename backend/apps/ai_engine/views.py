@@ -15,7 +15,12 @@ def _error(message, code):
 
 
 def ai_failure(exc: AIServiceError):
-    """503 when Gemini is overloaded (client may retry), 502 otherwise."""
+    """503 when Gemini is overloaded or out of quota (client may retry), 502 otherwise."""
+    if exc.quota:
+        return Response(
+            {'error': 'AI daily limit reached, please try again later', 'isDemo': True},
+            status=status.HTTP_503_SERVICE_UNAVAILABLE,
+        )
     if exc.busy:
         return Response(
             {'error': 'AI model is busy, please try again', 'isDemo': True},

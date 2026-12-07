@@ -9,6 +9,9 @@ import { LandingPage } from '@/pages/LandingPage';
 import { AuthPage, type AuthMode } from '@/pages/AuthPage';
 import { DashboardPage } from '@/pages/DashboardPage';
 import { SpeakingPage } from '@/pages/SpeakingPage';
+import { MockExamPage } from '@/pages/MockExamPage';
+import { LeaderboardPage } from '@/pages/LeaderboardPage';
+import { ClassesPage } from '@/pages/ClassesPage';
 import { PronunciationPage } from '@/pages/PronunciationPage';
 import { WritingPage } from '@/pages/WritingPage';
 import { CefrPage } from '@/pages/CefrPage';
@@ -17,7 +20,7 @@ import { SettingsPage } from '@/pages/SettingsPage';
 
 // Hash routes (#/dashboard, #/login …) keep the page on reload and work on GitHub Pages
 type Route = PageKey | 'login' | 'register';
-const APP_PAGES: PageKey[] = ['dashboard', 'speaking', 'pronunciation', 'writing', 'cefr', 'progress', 'settings'];
+const APP_PAGES: PageKey[] = ['dashboard', 'speaking', 'exam', 'leaderboard', 'classes', 'pronunciation', 'writing', 'cefr', 'progress', 'settings'];
 
 function readRoute(): Route {
   const r = window.location.hash.replace(/^#\/?/, '');
@@ -101,24 +104,27 @@ function Shell() {
   };
 
   return (
-    <div className="flex h-screen w-full overflow-hidden bg-canvas">
+    <div className="flex h-screen w-full overflow-hidden bg-canvas print:block print:h-auto print:overflow-visible">
       <Sidebar current={route} onNavigate={go} open={drawerOpen} onClose={() => setDrawerOpen(false)} />
       <div className="flex min-w-0 flex-1 flex-col">
-        <header className="flex items-center justify-between border-b border-navy-100 bg-surface px-4 py-3 lg:hidden">
+        <header className="flex items-center justify-between border-b border-navy-100 bg-surface px-4 py-3 lg:hidden print:hidden">
           <button onClick={() => setDrawerOpen(true)} aria-label="Open menu" className="flex h-9 w-9 items-center justify-center rounded-xl border border-navy-100 text-navy-600">
             <Menu className="h-4 w-4" />
           </button>
           <Logo subtitle={false} />
           <ThemeToggle />
         </header>
-        <main className="flex-1 overflow-y-auto">
+        <main className="flex-1 overflow-y-auto print:overflow-visible">
           <div className="mx-auto max-w-6xl px-4 py-6 sm:px-6 lg:px-10 lg:py-8">
             {route === 'dashboard' && <DashboardPage onNavigate={go} />}
             {route === 'speaking' && <SpeakingPage />}
+            {route === 'exam' && <MockExamPage />}
+            {route === 'leaderboard' && <LeaderboardPage />}
+            {route === 'classes' && <ClassesPage onNavigate={go} />}
             {route === 'pronunciation' && <PronunciationPage />}
             {route === 'writing' && <WritingPage />}
             {route === 'cefr' && <CefrPage />}
-            {route === 'progress' && <ProgressPage />}
+            {route === 'progress' && <ProgressPage onNavigate={go} />}
             {route === 'settings' && <SettingsPage />}
           </div>
         </main>

@@ -6,6 +6,7 @@ import { Card, DemoBanner, PageHeader, ProgressBar, StatCard, Badge, EmptyState,
 import { DEMO_ACTIVITIES, DEMO_PROGRESS, DEMO_WEEKLY_MINUTES, RECOMMENDED_EXERCISES } from '@/services/demoData';
 import { apiRequest } from '@/services/api';
 import { useAIStatus } from '@/hooks/useAIStatus';
+import { GameStats } from '@/components/GameStats';
 
 const activityIcon = {
   speaking: Sparkles,
@@ -20,6 +21,12 @@ const recommendedNav: Record<string, PageKey> = {
   pronunciation: 'pronunciation',
   cefr: 'cefr',
 };
+
+const SPOTLIGHT: { page: PageKey; emoji: string; eyebrow: string; title: string; desc: string; cta: string; gradient: string }[] = [
+  { page: 'speaking', emoji: '📞', eyebrow: 'Voice call', title: 'Talk with an AI partner', desc: 'Order coffee in London or pass a job interview — out loud.', cta: 'Start a call', gradient: 'from-teal-500 to-cyan-600' },
+  { page: 'exam', emoji: '🎓', eyebrow: 'Mock exam', title: 'Get your IELTS band', desc: 'A 12-minute speaking test with a full AI report.', cta: 'Take the exam', gradient: 'from-indigo-500 to-violet-600' },
+  { page: 'leaderboard', emoji: '🏆', eyebrow: 'This week', title: 'Climb the leaderboard', desc: 'Earn XP, keep your streak and collect badges.', cta: 'See ranking', gradient: 'from-amber-500 to-orange-600' },
+];
 
 interface ActivityRow {
   id: string;
@@ -78,6 +85,8 @@ export function DashboardPage({ onNavigate }: { onNavigate: (p: PageKey) => void
 
       {aiStatus && !aiStatus.configured && <DemoBanner />}
 
+      {!isDemo && <GameStats onLeaderboard={() => onNavigate('leaderboard')} />}
+
       <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
         <StatCard label="Current CEFR level" value={user.cefrLevel} icon={GraduationCap} />
         {stats ? (
@@ -93,6 +102,25 @@ export function DashboardPage({ onNavigate }: { onNavigate: (p: PageKey) => void
             <StatCard label="Writing score" value={`${DEMO_PROGRESS.writingTrend[DEMO_PROGRESS.writingTrend.length - 1]}`} icon={PenLine} accent="amber" />
           </>
         )}
+      </div>
+
+      <div className="mt-6 grid grid-cols-1 gap-4 md:grid-cols-3">
+        {SPOTLIGHT.map((f) => (
+          <button
+            key={f.page}
+            type="button"
+            onClick={() => onNavigate(f.page)}
+            className={`group relative overflow-hidden rounded-2xl bg-gradient-to-br p-5 text-left text-white shadow-card transition duration-300 hover:-translate-y-1 hover:shadow-glow ${f.gradient}`}
+          >
+            <span className="pointer-events-none absolute -right-6 -top-6 text-7xl opacity-25 transition duration-500 group-hover:rotate-12 group-hover:scale-110">{f.emoji}</span>
+            <p className="text-[11px] font-bold uppercase tracking-widest text-white/80">{f.eyebrow}</p>
+            <p className="mt-1 text-lg font-bold">{f.title}</p>
+            <p className="mt-1 max-w-[16rem] text-sm text-white/85">{f.desc}</p>
+            <span className="mt-4 inline-flex items-center gap-1 text-sm font-semibold">
+              {f.cta} <ArrowRight className="h-4 w-4 transition group-hover:translate-x-1" />
+            </span>
+          </button>
+        ))}
       </div>
 
       <div className="mt-6 grid grid-cols-1 gap-5 lg:grid-cols-3">

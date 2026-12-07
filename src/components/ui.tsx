@@ -106,3 +106,14 @@ export function Button({ children, variant = 'primary', className = '', ...props
     </button>
   );
 }
+
+/** Uzbek explanation of the learner's mistakes (shown when the AI returned one) */
+export function UzExplain({ text, className = '' }: { text?: string; className?: string }) {
+  if (!text) return null;
+  return (
+    <div className={`rounded-xl border border-brand-200 bg-brand-50 p-3 text-sm leading-relaxed text-brand-900 ${className}`}>
+      <span className="mr-1 font-semibold">🇺🇿 O&apos;zbekcha:</span>
+      {text}
+    </div>
+  );
+}
