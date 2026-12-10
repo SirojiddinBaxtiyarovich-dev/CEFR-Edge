@@ -14,7 +14,7 @@ BASE_DIR = Path(__file__).resolve().parent.parent.parent
 # Apps live in backend/apps/ but are referenced by bare name ('accounts', ...)
 sys.path.insert(0, str(BASE_DIR / 'apps'))
 
-# Share backend/.env with the Node server (GEMINI_API_KEY etc.)
+# Load backend/.env (GEMINI_API_KEY etc.)
 try:
     from dotenv import load_dotenv
     load_dotenv(BASE_DIR / '.env')
@@ -50,6 +50,7 @@ INSTALLED_APPS = [
     'evaluations',
     'vocabulary',
     'community',
+    'levels',
 ]
 
 MIDDLEWARE = [
@@ -84,7 +85,7 @@ TEMPLATES = [
 DATABASES = {
     'default': {
         'ENGINE': os.environ.get('DB_ENGINE', 'django.db.backends.sqlite3'),
-        'NAME': BASE_DIR / 'db.sqlite3',
+        'NAME': os.environ.get('DB_NAME') or BASE_DIR / 'db.sqlite3',
         'USER': os.environ.get('DB_USER', ''),
         'PASSWORD': os.environ.get('DB_PASSWORD', ''),
         'HOST': os.environ.get('DB_HOST', 'localhost'),
@@ -134,8 +135,14 @@ REST_FRAMEWORK = {
     'DEFAULT_SCHEMA_CLASS': 'drf_spectacular.openapi.AutoSchema',
     'DEFAULT_THROTTLE_RATES': {
         'auth': '20/min',
+        # Every call spends shared Gemini quota (see ai_engine/throttles.py)
+        'ai_anon': os.environ.get('AI_ANON_RATE', '10/min'),
+        'ai_user': os.environ.get('AI_USER_RATE', '30/min'),
         # Each mock exam evaluation is one large Gemini request
         'mock_exam': '10/hour',
+        'level_exam': os.environ.get('LEVEL_EXAM_START_RATE', '30/hour'),
+        # Writing / Speaking grading is one large Gemini request each
+        'level_grade': os.environ.get('LEVEL_GRADE_RATE', '30/hour'),
     },
 }
 
@@ -154,7 +161,7 @@ SIMPLE_JWT = {
 # CORS
 CORS_ALLOWED_ORIGINS = os.environ.get(
     'CORS_ALLOWED_ORIGINS',
-    'http://localhost:5173,http://localhost:3000'
+    'http://localhost:5173,http://localhost:5174,http://127.0.0.1:5173,http://127.0.0.1:5174,http://localhost:3000'
 ).split(',')
 CORS_ALLOW_CREDENTIALS = True
 
@@ -165,8 +172,8 @@ FRONTEND_URL = os.environ.get('FRONTEND_URL', 'http://localhost:5173/Speak-AI/')
 from django.urls import reverse_lazy  # noqa: E402
 
 UNFOLD = {
-    'SITE_TITLE': 'SpeakUz AI Admin',
-    'SITE_HEADER': 'SpeakUz AI',
+    'SITE_TITLE': 'CEFR Edge Admin',
+    'SITE_HEADER': 'CEFR Edge',
     'SITE_SUBHEADER': 'Admin panel',
     'SITE_SYMBOL': 'record_voice_over',
     'SITE_URL': FRONTEND_URL,
@@ -174,19 +181,19 @@ UNFOLD = {
     'SHOW_VIEW_ON_SITE': False,
     'DASHBOARD_CALLBACK': 'core.dashboard.dashboard_callback',
     'COLORS': {
-        # Matches the frontend "Samarqand" turquoise
+        # Matches the CEFR Edge logo blue
         'primary': {
-            '50': '#edfafa',
-            '100': '#d2f2f3',
-            '200': '#a8e4e7',
-            '300': '#6fcfd5',
-            '400': '#33b5bf',
-            '500': '#0e9aa7',
-            '600': '#0b7f8c',
-            '700': '#0d6670',
-            '800': '#10525b',
-            '900': '#12444c',
-            '950': '#0b2a30',
+            '50': '#ecf6ff',
+            '100': '#d6ebff',
+            '200': '#aed7ff',
+            '300': '#78bbff',
+            '400': '#3494fc',
+            '500': '#1278f5',
+            '600': '#0c5ede',
+            '700': '#0a48b2',
+            '800': '#0c3888',
+            '900': '#0e2c68',
+            '950': '#081a40',
         },
     },
     'SIDEBAR': {
@@ -254,3 +261,27 @@ LOGGING = {
         },
     },
 }
+
+# Level progression (see apps/levels/config.py). To leave a level a learner must pass ALL FOUR
+# skills of the mock exam. Listening/Reading thresholds are the minimum correct answers out of
+# questions_per_exam; Writing/Speaking thresholds are rubric scores out of 100. One value per level
+# transition: "15,17,20,23,26" means 15/35 to leave A1, 17/35 to leave A2, and so on.
+_LEVEL_MARKS = [int(x) for x in os.environ.get('LEVEL_PASS_MARKS', '15,17,20,23,26').split(',') if x.strip()]
+# Writing/Speaking default to one value per level transition too, so a shorter LEVEL_PASS_MARKS still works
+_LEVEL_DEFAULT_RUBRIC = ','.join(str(40 + 5 * i) for i in range(len(_LEVEL_MARKS)))
+LEVEL_PROGRESSION = {
+    'pass_marks': _LEVEL_MARKS,
+    'writing_marks': [int(x) for x in os.environ.get('LEVEL_WRITING_MARKS', _LEVEL_DEFAULT_RUBRIC).split(',') if x.strip()],
+    'speaking_marks': [int(x) for x in os.environ.get('LEVEL_SPEAKING_MARKS', _LEVEL_DEFAULT_RUBRIC).split(',') if x.strip()],
+    'labels': [x.strip() for x in os.environ.get('LEVEL_LABELS', ','.join(['A1', 'A2', 'B1', 'B2', 'C1', 'C2'][:len(_LEVEL_MARKS) + 1])).split(',') if x.strip()],
+    'questions_per_exam': int(os.environ.get('LEVEL_QUESTIONS_PER_EXAM', '35')),
+    'grace_seconds': int(os.environ.get('LEVEL_EXAM_GRACE_SECONDS', '120')),
+}
+
+# Where the mock exam lives (questions, answer key, images and Listening audio). Defaults to
+# apps/levels/mock_content; set it to keep the large audio files outside the repository.
+if os.environ.get('LEVEL_MOCK_CONTENT_DIR'):
+    LEVEL_MOCK_CONTENT_DIR = os.environ['LEVEL_MOCK_CONTENT_DIR']
+
+# Learner recordings of the Speaking mock section (private: never served publicly)
+MEDIA_ROOT = Path(os.environ.get('MEDIA_ROOT', BASE_DIR / 'media'))

@@ -33,3 +33,10 @@ backend/staticfiles/
 
 # TypeScript incremental build info
 *.tsbuildinfo
+
+# Playwright
+test-results/
+playwright-report/
+
+# Learner recordings
+backend/media/

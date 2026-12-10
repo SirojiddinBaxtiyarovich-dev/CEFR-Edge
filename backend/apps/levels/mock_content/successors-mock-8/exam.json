@@ -1,0 +1,1083 @@
+{
+ "id": "successors-mock-8",
+ "title": "Multilevel Mock 8",
+ "source": "Successors Mock 8 (Successors / nsfla_multilevel_hub) — source PDF kept in source/Successors_Mock_8.pdf",
+ "listening": {
+  "title": "Listening",
+  "minutes": 40,
+  "parts": [
+   {
+    "id": "L1",
+    "title": "Part 1 · Questions 1-8",
+    "audio": "part1",
+    "instruction": "You will hear some sentences. You will hear each sentence twice. Choose the correct reply to each sentence (A, B, or C).",
+    "questions": [
+     {
+      "n": 1,
+      "type": "mc",
+      "options": [
+       {
+        "key": "A",
+        "text": "Thanks for telling me, I almost hit it."
+       },
+       {
+        "key": "B",
+        "text": "Yes, my head is fine."
+       },
+       {
+        "key": "C",
+        "text": "No, it is not very high."
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "type": "mc",
+      "options": [
+       {
+        "key": "A",
+        "text": "Yes, please, I'd like one."
+       },
+       {
+        "key": "B",
+        "text": "I usually have coffee in the morning."
+       },
+       {
+        "key": "C",
+        "text": "Tea is more expensive."
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "type": "mc",
+      "options": [
+       {
+        "key": "A",
+        "text": "We are going next Saturday."
+       },
+       {
+        "key": "B",
+        "text": "It was amazing, thank you!"
+       },
+       {
+        "key": "C",
+        "text": "I don't like hiking at all."
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "type": "mc",
+      "options": [
+       {
+        "key": "A",
+        "text": "I’m sorry to hear that. Have you taken some medicine?"
+       },
+       {
+        "key": "B",
+        "text": "Yes, my head hurts too."
+       },
+       {
+        "key": "C",
+        "text": "You should wash your hair."
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "type": "mc",
+      "options": [
+       {
+        "key": "A",
+        "text": "Look at those dark clouds—I think so."
+       },
+       {
+        "key": "B",
+        "text": "Yes, I bought an umbrella last week."
+       },
+       {
+        "key": "C",
+        "text": "No, I don't like the rain."
+       }
+      ]
+     },
+     {
+      "n": 6,
+      "type": "mc",
+      "options": [
+       {
+        "key": "A",
+        "text": "You can buy aspirin there."
+       },
+       {
+        "key": "B",
+        "text": "Walk straight down this street, it's on your left."
+       },
+       {
+        "key": "C",
+        "text": "No, I don't feel sick today."
+       }
+      ]
+     },
+     {
+      "n": 7,
+      "type": "mc",
+      "options": [
+       {
+        "key": "A",
+        "text": "That's okay, we'll wait at the bar."
+       },
+       {
+        "key": "B",
+        "text": "Yes, please book a table for four."
+       },
+       {
+        "key": "C",
+        "text": "The food looks delicious here."
+       }
+      ]
+     },
+     {
+      "n": 8,
+      "type": "mc",
+      "options": [
+       {
+        "key": "A",
+        "text": "No, the suitcase is blue."
+       },
+       {
+        "key": "B",
+        "text": "That’s very kind of you, thanks!"
+       },
+       {
+        "key": "C",
+        "text": "I can't carry it either."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "L2",
+    "title": "Part 2 · Questions 9-14",
+    "audio": "part2",
+    "instruction": "You will hear someone giving a talk. For each question, fill in the missing information in the numbered space. Write ONE WORD and / or A NUMBER for each answer.",
+    "passage": "OAKWOOD FILM STUDIOS\n\nMaxie's Time Machine tour\nThe tour lasts: one hour\nSee the {9} that was Maxie's time machine.\n\nThe Totem Men tour\nThe tour lasts: {10} minutes\nVisit {11} in the camp to learn about the daily life of the Native Americans.\n\nRicky Ranger tour\nThe tour lasts: 45 minutes\nLearn how they made the {12} for the film.\n\nOakwood cafeteria and shop\nSalads, burgers, pizzas. Closed on {13}.\nBuy souvenirs, such as {14}.",
+    "questions": [
+     {
+      "n": 9,
+      "type": "gap"
+     },
+     {
+      "n": 10,
+      "type": "gap"
+     },
+     {
+      "n": 11,
+      "type": "gap"
+     },
+     {
+      "n": 12,
+      "type": "gap"
+     },
+     {
+      "n": 13,
+      "type": "gap"
+     },
+     {
+      "n": 14,
+      "type": "gap"
+     }
+    ]
+   },
+   {
+    "id": "L3",
+    "title": "Part 3 · Questions 15-18",
+    "audio": "part3",
+    "instruction": "You will hear four short extracts in which people are speaking about their hobbies. For questions 15-18, match the speaker with the correct option (A-F). Use the letters only once. There are two extra letters.",
+    "sharedOptions": [
+     {
+      "key": "A",
+      "text": "They can become a career."
+     },
+     {
+      "key": "B",
+      "text": "They are too expensive."
+     },
+     {
+      "key": "C",
+      "text": "They can spoil your marks."
+     },
+     {
+      "key": "D",
+      "text": "They can change with time."
+     },
+     {
+      "key": "E",
+      "text": "They are usually useless."
+     },
+     {
+      "key": "F",
+      "text": "They can bring money."
+     }
+    ],
+    "questions": [
+     {
+      "n": 15,
+      "type": "match",
+      "prompt": "Speaker 1"
+     },
+     {
+      "n": 16,
+      "type": "match",
+      "prompt": "Speaker 2"
+     },
+     {
+      "n": 17,
+      "type": "match",
+      "prompt": "Speaker 3"
+     },
+     {
+      "n": 18,
+      "type": "match",
+      "prompt": "Speaker 4"
+     }
+    ]
+   },
+   {
+    "id": "L4",
+    "title": "Part 4 · Questions 19-23",
+    "audio": "part4",
+    "image": "listening-part4-map.jpg",
+    "instruction": "You will hear someone giving a talk. Label the places (19-23) on the map (A-H). There are TWO extra options which you do not need to use.",
+    "sharedOptions": [
+     {
+      "key": "A",
+      "text": "Place A on the map"
+     },
+     {
+      "key": "B",
+      "text": "Place B on the map"
+     },
+     {
+      "key": "C",
+      "text": "Place C on the map"
+     },
+     {
+      "key": "D",
+      "text": "Place D on the map"
+     },
+     {
+      "key": "E",
+      "text": "Place E on the map"
+     },
+     {
+      "key": "F",
+      "text": "Place F on the map"
+     },
+     {
+      "key": "G",
+      "text": "Place G on the map"
+     },
+     {
+      "key": "H",
+      "text": "Place H on the map"
+     }
+    ],
+    "questions": [
+     {
+      "n": 19,
+      "type": "match",
+      "prompt": "Reception"
+     },
+     {
+      "n": 20,
+      "type": "match",
+      "prompt": "Woodcarving studio"
+     },
+     {
+      "n": 21,
+      "type": "match",
+      "prompt": "Emergency meeting point"
+     },
+     {
+      "n": 22,
+      "type": "match",
+      "prompt": "Conservation centre"
+     },
+     {
+      "n": 23,
+      "type": "match",
+      "prompt": "Arts and crafts room"
+     }
+    ]
+   },
+   {
+    "id": "L5",
+    "title": "Part 5 · Questions 24-29",
+    "audio": "part5",
+    "instruction": "You will hear three extracts. Choose the correct answer (A, B or C) for each question (24-29). There are TWO questions for each extract.",
+    "questions": [
+     {
+      "n": 24,
+      "type": "mc",
+      "context": "Extract one: You hear two university students talking about a new current affairs show on television.",
+      "prompt": "What aspect of the show does the woman like?",
+      "options": [
+       {
+        "key": "A",
+        "text": "There are three presenters."
+       },
+       {
+        "key": "B",
+        "text": "It is longer than its predecessor."
+       },
+       {
+        "key": "C",
+        "text": "There is a mix of local and international stories."
+       }
+      ]
+     },
+     {
+      "n": 25,
+      "type": "mc",
+      "prompt": "Both speakers believe that the show is",
+      "options": [
+       {
+        "key": "A",
+        "text": "intended for an older audience."
+       },
+       {
+        "key": "B",
+        "text": "unlikely to last very long."
+       },
+       {
+        "key": "C",
+        "text": "based on another TV show."
+       }
+      ]
+     },
+     {
+      "n": 26,
+      "type": "mc",
+      "context": "Extract two: You hear two fans of the football club City talking about tonight’s match against United.",
+      "prompt": "The man thinks that United",
+      "options": [
+       {
+        "key": "A",
+        "text": "will be nervous about such a big game."
+       },
+       {
+        "key": "B",
+        "text": "have too many injured players at present."
+       },
+       {
+        "key": "C",
+        "text": "will be unprepared for their opponent’s tactics."
+       }
+      ]
+     },
+     {
+      "n": 27,
+      "type": "mc",
+      "prompt": "The woman thinks that City",
+      "options": [
+       {
+        "key": "A",
+        "text": "will win if the forecast rain arrives."
+       },
+       {
+        "key": "B",
+        "text": "have not prepared for the game in the best way."
+       },
+       {
+        "key": "C",
+        "text": "wants this win more than their opponent does."
+       }
+      ]
+     },
+     {
+      "n": 28,
+      "type": "mc",
+      "context": "Extract three: You hear a woman and a man who run a corner shop talking about the business.",
+      "prompt": "What concern does the woman have for the future of the business?",
+      "options": [
+       {
+        "key": "A",
+        "text": "the ageing population"
+       },
+       {
+        "key": "B",
+        "text": "the effects of technology"
+       },
+       {
+        "key": "C",
+        "text": "the competition from larger shops"
+       }
+      ]
+     },
+     {
+      "n": 29,
+      "type": "mc",
+      "prompt": "Both speakers agree that the best thing about running a corner shop is",
+      "options": [
+       {
+        "key": "A",
+        "text": "having contact with regular customers."
+       },
+       {
+        "key": "B",
+        "text": "being at the centre of the community."
+       },
+       {
+        "key": "C",
+        "text": "knowing so many local children."
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "L6",
+    "title": "Part 6 · Questions 30-35",
+    "audio": "part6",
+    "instruction": "You will hear a part of a lecture. For each question, fill in the missing information in the numbered space. Write ONE WORD ONLY for each answer.",
+    "passage": "HOW PHOTOGRAPHY HAS CHANGED\n\nIn the 1850s, ‘wet collodion’ photography showed {30} for the first time.\n‘Pictorialist’ photographers manipulated images, for example by giving them soft edges.\nIn the 1920s, photographs of California’s {31} became world-famous.\nAt the same time, photography was used to reject {32} values in Europe.\nBetween the two World Wars, the work of ‘humanist’ photographers appeared in {33}.\nIn the 1960s, photographers wanted people to have a strong emotional response when they saw their photos. The {34} of photographs changed dramatically around the year 2000.\nNowadays, {35} is nearly always accompanied by photography of some kind.",
+    "questions": [
+     {
+      "n": 30,
+      "type": "gap"
+     },
+     {
+      "n": 31,
+      "type": "gap"
+     },
+     {
+      "n": 32,
+      "type": "gap"
+     },
+     {
+      "n": 33,
+      "type": "gap"
+     },
+     {
+      "n": 34,
+      "type": "gap"
+     },
+     {
+      "n": 35,
+      "type": "gap"
+     }
+    ]
+   }
+  ]
+ },
+ "reading": {
+  "title": "Reading",
+  "minutes": 60,
+  "parts": [
+   {
+    "id": "R1",
+    "title": "Part 1 · Questions 1-6",
+    "instruction": "Read the text. Fill in each gap with ONE word. You must use a word which is somewhere in the rest of the text.",
+    "passage": "Felicity’s Street Academy\n\nIn Ghana, most parents have to pay to send their children to school, but The Street Academy offers free education to children aged 8–18, as well as uniforms, books and a decent meal each day. But the conditions are very basic. The building is a wooden hut with three different classes in the same room and no other facilities. The aim of Felicity’s Street Academy Annexe Project is to raise enough money to build a bigger {1} with at least four classrooms, toilets, a soccer field and an auditorium.\n\nSo what has Felicity done to raise money for this ambitious project? She’s already done many {2} things:\n\n“First we had a big party to launch the charity. We’ve {3} organized quiz nights and online competitions, we’ve sold cakes and I’ve done sponsored walks and skydives. Other people have just helped raise {4} on our behalf, which really helps.”\n\nSo how much money has she raised?\n\n“We haven’t {5} enough money yet! We need enough money to {6} a school where the kids can learn in proper conditions. We’ve received the architect’s plans and we love them because they’ve taken the kids’ ideas into consideration. For example, the windows are in the shape of triangles and stars!”",
+    "questions": [
+     {
+      "n": 1,
+      "type": "gap"
+     },
+     {
+      "n": 2,
+      "type": "gap"
+     },
+     {
+      "n": 3,
+      "type": "gap"
+     },
+     {
+      "n": 4,
+      "type": "gap"
+     },
+     {
+      "n": 5,
+      "type": "gap"
+     },
+     {
+      "n": 6,
+      "type": "gap"
+     }
+    ]
+   },
+   {
+    "id": "R2",
+    "title": "Part 2 · Questions 7-14",
+    "instruction": "Read the texts 7-14 and the statements A-J. Decide which text matches with the situation described in the statements. Each statement can be used ONCE only. There are TWO extra statements which you do not need to use.",
+    "sharedOptions": [
+     {
+      "key": "A",
+      "text": "You can listen to presentations by writers who have just released new novels."
+     },
+     {
+      "key": "B",
+      "text": "Readers are welcome to bring in their finished books and trade them for others at no cost."
+     },
+     {
+      "key": "C",
+      "text": "Professionals are available here to mend torn pages or broken covers of your personal books."
+     },
+     {
+      "key": "D",
+      "text": "This place offers spoken versions of novels that you can play on your daily journey."
+     },
+     {
+      "key": "E",
+      "text": "You can find a wide range of materials to help you learn a new foreign language."
+     },
+     {
+      "key": "F",
+      "text": "Visitors are offered complimentary tea or coffee while they look through the collections."
+     },
+     {
+      "key": "G",
+      "text": "This is the best spot to find cheap, used reading materials required for university courses."
+     },
+     {
+      "key": "H",
+      "text": "Guests must follow strict rules regarding silence and turn off all personal devices in the study area."
+     },
+     {
+      "key": "I",
+      "text": "This center provides equipment for visitors who need to reproduce physical documents or papers."
+     },
+     {
+      "key": "J",
+      "text": "If you are unable to travel, the staff will bring the reading materials directly to your address."
+     }
+    ],
+    "questions": [
+     {
+      "n": 7,
+      "type": "match",
+      "prompt": "Text 7",
+      "context": "We know that students often need more than just a place to read. Alongside our large collection of reference materials, we have several machines available for duplicating your study notes. You just need to purchase a card at the desk to use the scanners and paper output devices."
+     },
+     {
+      "n": 8,
+      "type": "match",
+      "prompt": "Text 8",
+      "context": "Everyone should have access to great literature, even if they have mobility issues or a busy schedule. If you find it impossible to visit us in person, simply choose your titles online. Our dedicated team will drop the items off at your front door the very next day."
+     },
+     {
+      "n": 9,
+      "type": "match",
+      "prompt": "Text 9",
+      "context": "We regularly host special evenings where literature fans can meet their favorite creators. This weekend, several well-known individuals will be here to discuss their latest publications and answer questions from the audience. It is a fantastic opportunity to hear the inspiration behind the stories."
+     },
+     {
+      "n": 10,
+      "type": "match",
+      "prompt": "Text 10",
+      "context": "Buying brand-new literature can be expensive, so we offer a different way to refresh your collection. If you have paperbacks at home that you have already read, you can swap them for titles on our special exchange shelf. This means you can always find a fresh story without spending any money."
+     },
+     {
+      "n": 11,
+      "type": "match",
+      "prompt": "Text 11",
+      "context": "Many people have cherished old stories that have become damaged over years of use. Rather than throwing them away, bring them to our expert team who can carefully glue bindings and fix ripped paper. We will make sure your favorite classic volume looks as good as new."
+     },
+     {
+      "n": 12,
+      "type": "match",
+      "prompt": "Text 12",
+      "context": "We understand that many people are too busy to sit down with a traditional paper volume. That is why we have a massive digital library of recorded stories performed by professional actors. You can easily download these files and enjoy a great narrative while driving to work."
+     },
+     {
+      "n": 13,
+      "type": "match",
+      "prompt": "Text 13",
+      "context": "Preparing for higher education often involves buying a lot of expensive required reading. To help students save money, we stock a huge variety of pre-owned manuals and academic texts from previous semesters. You will find everything you need for your degree at a fraction of the original price."
+     },
+     {
+      "n": 14,
+      "type": "match",
+      "prompt": "Text 14",
+      "context": "It can be hard to concentrate on complex information when there is a lot of background noise. In our main reading hall, we ask everyone to keep their voices down and switch their smartphones to silent mode. Anyone causing a distraction will be politely asked to leave the area."
+     }
+    ]
+   },
+   {
+    "id": "R3",
+    "title": "Part 3 · Questions 15-20",
+    "instruction": "Read the text and choose the correct heading for each paragraph from the list of headings. There are more headings than paragraphs, so you will not use all of them. You cannot use any heading more than once.",
+    "passageTitle": "THE MARVELLOUS EYE",
+    "sharedOptions": [
+     {
+      "key": "A",
+      "text": "From simple pits to the versatile mammalian eye"
+     },
+     {
+      "key": "B",
+      "text": "Enhancing vision through specialized biological filters"
+     },
+     {
+      "key": "C",
+      "text": "Replicating natural design in modern optical technology"
+     },
+     {
+      "key": "D",
+      "text": "The inner pathway of light in the human eye"
+     },
+     {
+      "key": "E",
+      "text": "The evolutionary origin of sight"
+     },
+     {
+      "key": "F",
+      "text": "Panoramic perspectives and underwater adaptations"
+     },
+     {
+      "key": "G",
+      "text": "Unmatched visual sharpness in avian predators"
+     },
+     {
+      "key": "H",
+      "text": "Physical limitations and structural fragility of human sight"
+     }
+    ],
+    "questions": [
+     {
+      "n": 15,
+      "type": "match",
+      "prompt": "Paragraph 1",
+      "context": "Eyes are certainly marvellous instruments. They began about 500 million years ago from a few primitive light-sensitive cells on the outside of the body, known as eye-spots. Having true visual imaging was clearly an advantage in that early world. This triggered an evolutionary 'arms race', as prey and predator were forced to match each other's ever growing capabilities in order to survive. Those cells became receptors, and under the incessant drive of evolution, eventually sunk into a cup shape, clustered together, then moved upwards and forwards on the body to give the best position. More advanced eyes evolved, with lenses to focus light rays, and brain processing to interpret them as a visual image."
+     },
+     {
+      "n": 16,
+      "type": "match",
+      "prompt": "Paragraph 2",
+      "context": "The simplest eyes are pit eyes - simply holes with photo-receptive cells set at the bottom. In more advanced pit eyes, this pit has deepened to form a primitive pinhole camera, capable of detecting blurred shapes. The pinhole eye is the more advanced form of the pit eye, incorporating a few improvements over the former, but still lacking a lens needed for sharp images. The spherical lensed eye is the mammalian or human eye—not necessarily the best, but certainly the most versatile, possessed with a pupil, a lens, and several light refracting layers, together with stabilising eye muscles to minimise the blurring due to eye motion when the animal moves. This system is sometimes considered the best, but all eyes evolved to be suitable to their conditions of use and purpose, and all come with drawbacks."
+     },
+     {
+      "n": 17,
+      "type": "match",
+      "prompt": "Paragraph 3",
+      "context": "Today, nature has produced many forms of eyes. The compound eye is most common in flying insects. This eye consists of up to 30 thousand individual 'eye' units, meaning that the image perceived is a combination of separate focused views. This allows a very large viewing angle, up to the full 360 degrees, as well as the ability to detect quick movement—which explains why it is so difficult to 'swat a fly'. Moving to under the sea, many crabs and shellfish have apposition eyes. These are very similar to compound eyes (which probably evolved from them), functioning through the gathering of many images, one from each eye unit, but each contributes only a single point of information (rather than a mosaic image, as in the compound eye). It is presumed that this arrangement allows vision under the lower light levels which typically occur under the water, although, interestingly, no one can actually be sure how any image is seen by other forms of eyes. It is essentially informed guesswork."
+     },
+     {
+      "n": 18,
+      "type": "match",
+      "prompt": "Paragraph 4",
+      "context": "The apparatus of the human eye is deceptively simple. It lies within three protective layers, all transparent, of course. Light from the outside world strikes the outermost layer, the conjunctiva, and then enters the aqueous humor, which is constantly kept filled with fluid. The light then passes through the pupil to strike the lens - small, circular, and with the ability to flex when put under pressure by the muscles around it. The light is focused, and passes through the much larger vitreous body, full of clear jelly and bordered by the lens at the front, and the retina at the back. The latter receives the light, which is then converted into electrical impulses, and sent via the optic nerve to the brain, for interpretation as a visual image."
+     },
+     {
+      "n": 19,
+      "type": "match",
+      "prompt": "Paragraph 5",
+      "context": "In contrast to the full view of the compound eyes of insects, the human eye gives about 95 degrees of viewing angle, and comes with some considerable problems. Eyes are very intricate and delicate organs, needing eye-lashes, lids, brows, sockets, as well as tears for protection. They suffer from limited depth of field, and a few other optical limitations which distort the view. In addition, they can easily become irritated, and do not function well under water. Finally, of course, as everyone knows, they do not last a particularly long time giving perfect vision, particularly when the eye is strained through all the 'artificial' book learning and reading that it was never designed to do. Despite all these drawbacks, the eye still must be considered an intricate and wonderful creation."
+     },
+     {
+      "n": 20,
+      "type": "match",
+      "prompt": "Paragraph 6",
+      "context": "While the human eye balances complexity with fragility, other organisms have evolved unique mechanisms to overcome the very optical limitations we face. For instance, nocturnal animals possess a reflective layer behind the retina called the tapetum lucidum, which gives them a second chance to absorb light in near-total darkness—a feature completely absent in humans. Similarly, many birds and reptiles possess oil droplets in their photoreceptors that act as natural color filters, allowing them to see wavelengths of light, such as ultraviolet, that remain entirely invisible to us. These specialized adaptations serve as a reminder that the 'marvellous eye' is not a single pinnacle of design, but a diverse family of solutions tailored to the infinite challenges of the natural world."
+     }
+    ]
+   },
+   {
+    "id": "R4",
+    "title": "Part 4 · Questions 21-29",
+    "instruction": "Read the text. For questions 21-24, choose the correct answer A, B, C, or D. For questions 25-29, decide if the statements agree with the information given in the text.",
+    "passage": "The Birth-Order Myth\n\nIt has long been part of folk wisdom that birth order strongly affects personality, intelligence, and achievement. However, most research claiming that firstborns are radically different has been discredited. Any minor effects are usually washed out by other life influences. According to social psychologist Toni Falbo, the belief in the permanent impact of birth order relies on the incorrect assumption that personality is completely fixed by age six. Indeed, larger and more recent studies rarely find birth order to be a useful predictor. When researchers Cecile Ernst and Jules Angst reviewed 1,500 studies, they concluded that birth-order differences were nonexistent in their sample, finding no evidence for a distinct \"firstborn personality.\"\n\nPutting Birth Order in Context\n\nMany early studies failed to recognize how confounding factors, like family size, confuse the issue. Online surveys often show that eldest children are overrepresented among high achievers, but this tells us more about growing up in a small family than family rank; every family has a firstborn, but far fewer have a fourth born. Most experts now believe family position means little outside the context of broader household dynamics, such as whether sibling rivalry is actively promoted or discouraged. However, parents who firmly believe firstborns are naturally more capable may treat them differently, creating a self-fulfilling prophecy.\n\nFamily Size and Spacing Dynamics\n\nWhile birth order plays virtually no role in long-term intelligence—as demonstrated by demographer Judith Blake's analysis showing no connection between birth patterns and standardized SAT scores—the total number of siblings does matter. Blake notes that smaller families are more supportive of the verbal abilities needed for academic success because parental attention becomes diluted in larger families. Regarding personality, a comprehensive review of 141 studies by Falbo revealed that being raised with or without siblings does not alter personality traits in predictable ways, though minor variations in achievement motivation slightly favored only children.\n\nDo Kids Need More Space?\n\nIf family size has a minor impact, what about the spacing between children? Some psychologists argue that wider age gaps are advantageous, warning that siblings close in age run the risk of being treated as a single unit by parents. However, spacing research lacks absolute consensus: one study linked higher self-esteem to closer spacing, while another found no definitive impact on social competence. Ultimately, as Blake observes, scientific cautions are often ignored by the general public because you are never going to completely put to rest what people think is fun to believe.",
+    "questions": [
+     {
+      "n": 21,
+      "type": "mc",
+      "prompt": "According to the passage, why do many experts reject the idea that birth order strongly shapes personality?",
+      "options": [
+       {
+        "key": "A",
+        "text": "Children usually forget their early experiences."
+       },
+       {
+        "key": "B",
+        "text": "Later research has found little or no consistent evidence for birth-order effects."
+       },
+       {
+        "key": "C",
+        "text": "Parents now treat all children exactly the same."
+       },
+       {
+        "key": "D",
+        "text": "Intelligence is more important than personality."
+       }
+      ]
+     },
+     {
+      "n": 22,
+      "type": "mc",
+      "prompt": "Why can online surveys give the impression that firstborns are more successful?",
+      "options": [
+       {
+        "key": "A",
+        "text": "Firstborns are more willing to complete surveys."
+       },
+       {
+        "key": "B",
+        "text": "Only children are excluded from the surveys."
+       },
+       {
+        "key": "C",
+        "text": "Family size can influence the results and create a misleading pattern."
+       },
+       {
+        "key": "D",
+        "text": "Younger siblings are less interested in education."
+       }
+      ]
+     },
+     {
+      "n": 23,
+      "type": "mc",
+      "prompt": "According to Judith Blake, why do children from smaller families often perform better academically?",
+      "options": [
+       {
+        "key": "A",
+        "text": "They attend better schools."
+       },
+       {
+        "key": "B",
+        "text": "They receive more individual attention from parents."
+       },
+       {
+        "key": "C",
+        "text": "They are naturally more intelligent."
+       },
+       {
+        "key": "D",
+        "text": "They compete less with their siblings."
+       }
+      ]
+     },
+     {
+      "n": 24,
+      "type": "mc",
+      "prompt": "What does the passage suggest about research on the spacing between children?",
+      "options": [
+       {
+        "key": "A",
+        "text": "It clearly proves that wider spacing is always better."
+       },
+       {
+        "key": "B",
+        "text": "It shows that closer spacing always improves self-esteem."
+       },
+       {
+        "key": "C",
+        "text": "The findings are mixed and no definite conclusion has been reached."
+       },
+       {
+        "key": "D",
+        "text": "Scientists agree that spacing has a major effect on personality."
+       }
+      ]
+     },
+     {
+      "n": 25,
+      "type": "mc",
+      "prompt": "Ernst and Angst found evidence supporting a distinct firstborn personality.",
+      "options": [
+       {
+        "key": "A",
+        "text": "True"
+       },
+       {
+        "key": "B",
+        "text": "False"
+       },
+       {
+        "key": "C",
+        "text": "No Information"
+       }
+      ]
+     },
+     {
+      "n": 26,
+      "type": "mc",
+      "prompt": "Parents' beliefs about birth order may influence the way they treat their children.",
+      "options": [
+       {
+        "key": "A",
+        "text": "True"
+       },
+       {
+        "key": "B",
+        "text": "False"
+       },
+       {
+        "key": "C",
+        "text": "No Information"
+       }
+      ]
+     },
+     {
+      "n": 27,
+      "type": "mc",
+      "prompt": "Falbo's review concluded that only children are more intelligent than children with siblings.",
+      "options": [
+       {
+        "key": "A",
+        "text": "True"
+       },
+       {
+        "key": "B",
+        "text": "False"
+       },
+       {
+        "key": "C",
+        "text": "No Information"
+       }
+      ]
+     },
+     {
+      "n": 28,
+      "type": "mc",
+      "prompt": "Families with four or more children are becoming less common than in the past.",
+      "options": [
+       {
+        "key": "A",
+        "text": "True"
+       },
+       {
+        "key": "B",
+        "text": "False"
+       },
+       {
+        "key": "C",
+        "text": "No Information"
+       }
+      ]
+     },
+     {
+      "n": 29,
+      "type": "mc",
+      "prompt": "Blake believes people are likely to continue believing birth-order myths despite scientific evidence.",
+      "options": [
+       {
+        "key": "A",
+        "text": "True"
+       },
+       {
+        "key": "B",
+        "text": "False"
+       },
+       {
+        "key": "C",
+        "text": "No Information"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "R5",
+    "title": "Part 5 · Questions 30-35",
+    "instruction": "Read the text. For questions 30-33, fill in the missing information (no more than ONE WORD and / or A NUMBER). For questions 34-35, choose the correct answer A, B, C, or D.",
+    "passage": "Parental support during childhood is key to mental and physical health through adulthood\n\nPeople with abundant parental support during childhood are likely to have relatively good health throughout adulthood, whereas people with inadequate parental support while growing up are likely to have poorer health as adults, suggests a new study involving a nationally representative sample of nearly 3,000 adults.\n\nResearch has long shown that children who receive abundant support from their parents report fewer psychological and physical problems during childhood than children who receive less parental support. Benjamin A. Shaw, Ph.D., Assistant Professor at the School of Public Health, University at Albany, and colleagues from the University of Michigan investigated for the first time whether the health effects of parental support received during childhood persist throughout adulthood into old age.\n\nThe researchers analyzed responses from 2,905 adults, ages 25–74, who participated in the survey. The participants were asked about the availability of emotional support from their mothers and fathers during the years they were growing up, such as “how much could you confide in her or him about things that were bothering you?” and “how much love and affection did she or he give you?” Depressive symptoms, chronic health conditions and self-esteem were also assessed through survey questions.\n\nResults of the study indicate that adults’ mental and physical health is influenced not only by current psychosocial conditions, but also by earlier life psychosocial conditions dating back to childhood, including parental support. The researchers found a lack of parental support during childhood is associated with increased levels of depressive symptoms and chronic health conditions in adulthood, and this association persists with increasing age throughout adulthood into early old age.\n\n“These findings are important because they not only reveal a strong association between early parental support and adult health status, but also provide some preliminary insight into factors that link early social conditions with adult health and well-being,” says Dr. Shaw. “In this study, we found that the association between early parental support and adult health may be largely due to the long-term impact of parent-child relationships on important psychosocial resources. Specifically, early parental support appears to shape people’s sense of personal control, self-esteem and family relationships, which in turn affect adult depressive symptoms and physical health.”\n\nIf additional research supports these findings, the authors say the implications may be far-reaching for predicting who is at elevated risk for ill health in late life, and for improving the physical and mental health of older adults.",
+    "summary": "The study investigated whether the influence of childhood parental support continues beyond early life. Researchers found that people who received little emotional {30} from their parents were more likely to experience poorer mental and physical health in adulthood. They suggest that early relationships help develop important psychosocial {31}, including self-esteem and a sense of personal control. If confirmed by further {32}, these findings could help identify people who face an increased {33} of poor health later in life.",
+    "questions": [
+     {
+      "n": 30,
+      "type": "gap"
+     },
+     {
+      "n": 31,
+      "type": "gap"
+     },
+     {
+      "n": 32,
+      "type": "gap"
+     },
+     {
+      "n": 33,
+      "type": "gap"
+     },
+     {
+      "n": 34,
+      "type": "mc",
+      "prompt": "What is the main implication of the researchers' findings?",
+      "options": [
+       {
+        "key": "A",
+        "text": "Adult health is determined primarily by childhood experiences."
+       },
+       {
+        "key": "B",
+        "text": "Early family relationships may continue to influence health long after childhood has ended."
+       },
+       {
+        "key": "C",
+        "text": "Psychological health has a greater effect on adulthood than physical health."
+       },
+       {
+        "key": "D",
+        "text": "Parents should focus more on children's physical needs than emotional ones."
+       }
+      ]
+     },
+     {
+      "n": 35,
+      "type": "mc",
+      "prompt": "Why does Dr. Shaw discuss self-esteem, personal control and family relationships?",
+      "options": [
+       {
+        "key": "A",
+        "text": "To explain the possible process through which childhood experiences affect adult health."
+       },
+       {
+        "key": "B",
+        "text": "To identify the most reliable indicators of depression in older adults."
+       },
+       {
+        "key": "C",
+        "text": "To argue that these qualities are inherited rather than learned."
+       },
+       {
+        "key": "D",
+        "text": "To demonstrate that emotional support becomes less important with age."
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "writing": {
+  "title": "Writing",
+  "minutes": 60,
+  "brief": {
+   "title": "Part 1 · email from HR",
+   "text": "You received an email from the Human Resources Department of your company.\n\nWe are pleased to offer employees the opportunity to attend a two-day Communication Skills Workshop next month. The workshop will take place during working hours and will focus on improving teamwork, professional communication and problem-solving skills. As places are limited, please let us know if you would like to attend.\nWe would also like to hear if you have any concerns about the workshop schedule or how it may affect your work responsibilities.\nBest wishes,\nThe Human Resources Department"
+  },
+  "tasks": [
+   {
+    "id": "W1.1",
+    "title": "Task 1.1",
+    "minWords": 40,
+    "maxWords": 90,
+    "targetWords": "50",
+    "prompt": "Write a short email to your colleague. Tell them about the Communication Skills Workshop. Ask how they feel about this opportunity. Ask if they have any concerns about the schedule. Write about 50 words.",
+    "showBrief": true
+   },
+   {
+    "id": "W1.2",
+    "title": "Task 1.2",
+    "minWords": 100,
+    "maxWords": 220,
+    "targetWords": "120-150",
+    "prompt": "Write an email to the Human Resources Department. Describe your opinion about the workshop. Explain possible problems the schedule may cause. Suggest ways to make the workshop more useful for employees. Write about 120–150 words.",
+    "showBrief": true
+   },
+   {
+    "id": "W2",
+    "title": "Part 2 · Essay",
+    "minWords": 150,
+    "maxWords": 300,
+    "targetWords": "180-200",
+    "prompt": "You are writing on an employment website. The topic is: \"Is it better to work for yourself or for a company?\" Write your response, giving reasons and examples. Write 180–200 words.",
+    "showBrief": false
+   }
+  ]
+ },
+ "speaking": {
+  "title": "Speaking",
+  "minutes": 15,
+  "tasks": [
+   {
+    "id": "S1.1-1",
+    "part": "1.1",
+    "title": "Part 1.1 · Question 1",
+    "prompt": "What is an interesting place in your hometown?",
+    "seconds": 45
+   },
+   {
+    "id": "S1.1-2",
+    "part": "1.1",
+    "title": "Part 1.1 · Question 2",
+    "prompt": "What do you do at the weekends?",
+    "seconds": 45
+   },
+   {
+    "id": "S1.1-3",
+    "part": "1.1",
+    "title": "Part 1.1 · Question 3",
+    "prompt": "What is your favourite season?",
+    "seconds": 45
+   },
+   {
+    "id": "S1.2-1",
+    "part": "1.2",
+    "title": "Part 1.2 · Question 1",
+    "prompt": "What do you see in these pictures?",
+    "seconds": 60,
+    "images": [
+     "speaking-1-2-supermarket.jpg",
+     "speaking-1-2-garden.jpg"
+    ]
+   },
+   {
+    "id": "S1.2-2",
+    "part": "1.2",
+    "title": "Part 1.2 · Question 2",
+    "prompt": "What are the benefits of growing your own food?",
+    "seconds": 60,
+    "images": [
+     "speaking-1-2-supermarket.jpg",
+     "speaking-1-2-garden.jpg"
+    ]
+   },
+   {
+    "id": "S1.2-3",
+    "part": "1.2",
+    "title": "Part 1.2 · Question 3",
+    "prompt": "Which do you prefer, growing food or buying it?",
+    "seconds": 60,
+    "images": [
+     "speaking-1-2-supermarket.jpg",
+     "speaking-1-2-garden.jpg"
+    ]
+   },
+   {
+    "id": "S2",
+    "part": "2",
+    "title": "Part 2 · A decision you regret",
+    "seconds": 120,
+    "prompt": "Tell me about a decision that you regret. Why did you make it and what happened as a result? What did you learn from it?",
+    "bullets": [
+     "Tell me about a decision that you regret.",
+     "Why did you make it and what happened as a result?",
+     "What did you learn from it?"
+    ]
+   },
+   {
+    "id": "S3",
+    "part": "3",
+    "title": "Part 3 · Public transport should be free",
+    "seconds": 120,
+    "prompt": "Some people believe public transport should be free for everyone, while others disagree. Discuss both views and give your own opinion.",
+    "ideas": {
+     "For": [
+      "Free travel would cut traffic and pollution.",
+      "It helps low-income families reach work and school.",
+      "It encourages drivers to leave their cars at home."
+     ],
+     "Against": [
+      "The cost falls on taxpayers instead.",
+      "Free services may become overcrowded and neglected.",
+      "Less income could mean poorer safety and maintenance."
+     ]
+    }
+   }
+  ]
+ }
+}

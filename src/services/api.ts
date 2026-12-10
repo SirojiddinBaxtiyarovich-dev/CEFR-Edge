@@ -6,8 +6,8 @@ const ENV = (import.meta as unknown as { env: Record<string, string | undefined>
 export const BACKEND_BASE_URL: string = (ENV.VITE_BACKEND_URL || 'http://localhost:5000').replace(/\/$/, '');
 export const ADMIN_URL = `${BACKEND_BASE_URL}/admin/`;
 
-const ACCESS_KEY = 'speakuz-access';
-const REFRESH_KEY = 'speakuz-refresh';
+const ACCESS_KEY = 'cefr-edge-access';
+const REFRESH_KEY = 'cefr-edge-refresh';
 
 function read(key: string): string | null {
   try {
@@ -75,6 +75,7 @@ export class ApiError extends Error {
 
 interface RequestOptions {
   method?: 'GET' | 'POST' | 'PATCH' | 'DELETE';
+  /** JSON-serialised, unless it is a FormData (file upload), which is sent as multipart. */
   body?: unknown;
   auth?: boolean;
   timeoutMs?: number;
@@ -107,7 +108,8 @@ async function refreshAccessToken(): Promise<boolean> {
 export async function apiRequest<T>(path: string, opts: RequestOptions = {}, retried = false): Promise<T> {
   const { method = 'GET', body, auth = true, timeoutMs = 15000 } = opts;
   const headers: Record<string, string> = {};
-  if (body !== undefined) headers['Content-Type'] = 'application/json';
+  const isForm = typeof FormData !== 'undefined' && body instanceof FormData;
+  if (body !== undefined && !isForm) headers['Content-Type'] = 'application/json';
   const access = auth ? tokens.access : null;
   if (access) headers.Authorization = `Bearer ${access}`;
 
@@ -116,7 +118,7 @@ export async function apiRequest<T>(path: string, opts: RequestOptions = {}, ret
     res = await fetch(`${BACKEND_BASE_URL}${path}`, {
       method,
       headers,
-      body: body === undefined ? undefined : JSON.stringify(body),
+      body: body === undefined ? undefined : isForm ? body : JSON.stringify(body),
       signal: AbortSignal.timeout(timeoutMs),
     });
   } catch {
@@ -126,7 +128,7 @@ export async function apiRequest<T>(path: string, opts: RequestOptions = {}, ret
   if (res.status === 401 && access && !retried) {
     if (await refreshAccessToken()) return apiRequest<T>(path, opts, true);
     tokens.clear();
-    window.dispatchEvent(new Event('speakuz:logged-out'));
+    window.dispatchEvent(new Event('cefr-edge:logged-out'));
     // The endpoint may still work anonymously (e.g. AI practice)
     return apiRequest<T>(path, { ...opts, auth: false }, true);
   }
@@ -134,4 +136,21 @@ export async function apiRequest<T>(path: string, opts: RequestOptions = {}, ret
   const data = await res.json().catch(() => null);
   if (!res.ok) throw new ApiError(res.status, data);
   return data as T;
+}
+
+/** Download a protected file (e.g. exam audio) with the JWT and return a blob. */
+export async function apiBlob(path: string, timeoutMs = 120000, retried = false): Promise<Blob> {
+  const access = tokens.access;
+  let res: Response;
+  try {
+    res = await fetch(`${BACKEND_BASE_URL}${path}`, {
+      headers: access ? { Authorization: `Bearer ${access}` } : {},
+      signal: AbortSignal.timeout(timeoutMs),
+    });
+  } catch {
+    throw new ApiError(0, null);
+  }
+  if (res.status === 401 && access && !retried && (await refreshAccessToken())) return apiBlob(path, timeoutMs, true);
+  if (!res.ok) throw new ApiError(res.status, await res.json().catch(() => null));
+  return res.blob();
 }

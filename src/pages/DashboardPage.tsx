@@ -24,6 +24,7 @@ const recommendedNav: Record<string, PageKey> = {
 
 const SPOTLIGHT: { page: PageKey; emoji: string; eyebrow: string; title: string; desc: string; cta: string; gradient: string }[] = [
   { page: 'speaking', emoji: '📞', eyebrow: 'Voice call', title: 'Talk with an AI partner', desc: 'Order coffee in London or pass a job interview — out loud.', cta: 'Start a call', gradient: 'from-teal-500 to-cyan-600' },
+  { page: 'levels', emoji: '🪜', eyebrow: 'Level path', title: 'Unlock the next level', desc: 'Pass the four-skill CEFR mock exam (Listening, Reading, Writing, Speaking) to unlock the next level.', cta: 'Open level path', gradient: 'from-blue-500 to-blue-700' },
   { page: 'exam', emoji: '🎓', eyebrow: 'Mock exam', title: 'Get your IELTS band', desc: 'A 12-minute speaking test with a full AI report.', cta: 'Take the exam', gradient: 'from-indigo-500 to-violet-600' },
   { page: 'leaderboard', emoji: '🏆', eyebrow: 'This week', title: 'Climb the leaderboard', desc: 'Earn XP, keep your streak and collect badges.', cta: 'See ranking', gradient: 'from-amber-500 to-orange-600' },
 ];
@@ -104,7 +105,7 @@ export function DashboardPage({ onNavigate }: { onNavigate: (p: PageKey) => void
         )}
       </div>
 
-      <div className="mt-6 grid grid-cols-1 gap-4 md:grid-cols-3">
+      <div className="mt-6 grid grid-cols-1 gap-4 md:grid-cols-2 xl:grid-cols-4">
         {SPOTLIGHT.map((f) => (
           <button
             key={f.page}

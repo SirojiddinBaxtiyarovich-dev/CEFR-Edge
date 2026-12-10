@@ -1,5 +1,7 @@
 from django.apps import AppConfig
 
-class TranslateConfig(AppConfig):
+
+class LevelsConfig(AppConfig):
     default_auto_field = 'django.db.models.BigAutoField'
-    name = 'apps.translate'
+    name = 'levels'
+    verbose_name = 'Level progression'

@@ -125,3 +125,46 @@ class KeyRotationTests(TestCase):
         text, fake = self.run_with({self.k1.api_key: [busy, ok()], self.k2.api_key: []})
         self.assertEqual(text, 'hello')
         self.assertEqual(len(fake.calls), 2)
+
+
+class MockExamGradingTests(TestCase):
+    """Writing/Speaking rubric grading used by the level mock exam. Gemini is mocked."""
+
+    CRITERIA = {'task': {'score': 70, 'comment': 'a'}, 'fluency': {'score': 60, 'comment': 'b'},
+                'lexical': {'score': 50, 'comment': 'c'}, 'grammar': {'score': 40, 'comment': 'd'}}
+
+    def test_speaking_is_graded_from_a_transcript_and_empty_speech_scores_zero(self):
+        import json
+        transcription = json.dumps({'recordings': [
+            {'id': 'recording A', 'transcript': 'I go to the market every weekend', 'delivery': 'steady'},
+            {'id': 'B', 'transcript': '  ', 'delivery': ''},
+        ]})
+        grading = json.dumps({'criteria': self.CRITERIA, 'cefrLevel': 'B1', 'tasks': [
+            {'id': 'task A', 'score': 65, 'comment': 'good', 'errors': [{'quote': 'I go', 'fix': 'I usually go', 'note': 'x'}]},
+            {'id': 'B', 'score': 80, 'comment': 'invented praise', 'errors': []},
+            {'id': 'C', 'score': 90, 'comment': 'no recording', 'errors': []},
+        ]})
+        items = [{'id': i, 'prompt': 'q', 'modelAnswer': 'm', 'audio': b'x' * 300 if i != 'C' else None, 'mime': 'audio/webm'} for i in 'ABC']
+        with mock.patch.object(services, 'generate_text', side_effect=[transcription, grading]) as gen:
+            result = services.GeminiService().grade_mock_speaking(items)
+        self.assertEqual(gen.call_count, 2)  # one transcription call, one grading call
+        by_id = {t['id']: t for t in result['tasks']}
+        self.assertEqual((by_id['A']['score'], by_id['A']['transcript']), (65, 'I go to the market every weekend'))
+        self.assertEqual(by_id['A']['errors'][0]['fix'], 'I usually go')
+        self.assertEqual(by_id['B']['score'], 0)  # no speech was heard, whatever the grader said
+        self.assertEqual(by_id['C']['score'], 0)  # nothing recorded
+        self.assertEqual(set(result['criteria']), {'task', 'fluency', 'lexical', 'grammar'})
+        self.assertEqual(result['cefrLevel'], 'B1')
+
+    def test_unparseable_ai_output_raises_and_scores_are_clamped(self):
+        import json
+        with mock.patch.object(services, 'generate_text', return_value='not json at all'):
+            with self.assertRaises(services.AIServiceError):
+                services.GeminiService().grade_mock_writing([{'id': 'W', 'prompt': 'p', 'text': 'hello there', 'modelAnswer': 'm', 'targetWords': '50'}])
+        wild = json.dumps({'criteria': {k: {'score': 250, 'comment': ''} for k in ('task', 'coherence', 'lexical', 'grammar')},
+                           'cefrLevel': 'Z9', 'tasks': [{'id': 'W', 'score': -5}]})
+        with mock.patch.object(services, 'generate_text', return_value=wild):
+            result = services.GeminiService().grade_mock_writing([{'id': 'W', 'prompt': 'p', 'text': 'hello there', 'modelAnswer': 'm', 'targetWords': '50'}])
+        self.assertEqual({c['score'] for c in result['criteria'].values()}, {100})
+        self.assertEqual(result['tasks'][0]['score'], 0)
+        self.assertIsNone(result['cefrLevel'])
