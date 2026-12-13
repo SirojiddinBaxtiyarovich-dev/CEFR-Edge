@@ -1,40 +1,8 @@
 from django.contrib import admin
-from unfold.admin import ModelAdmin, TabularInline
+from unfold.admin import ModelAdmin
 from unfold.decorators import display
 
-from .models import Assignment, Classroom, ClassroomMember, TelegramChat
-
-
-class MemberInline(TabularInline):
-    model = ClassroomMember
-    extra = 0
-    autocomplete_fields = ['student']
-    readonly_fields = ['joined_at']
-
-
-class AssignmentInline(TabularInline):
-    model = Assignment
-    extra = 0
-    fields = ['title', 'kind', 'due_date', 'created_at']
-    readonly_fields = ['created_at']
-
-
-@admin.register(Classroom)
-class ClassroomAdmin(ModelAdmin):
-    list_display = ['name', 'teacher', 'display_code', 'student_count', 'created_at']
-    search_fields = ['name', 'code', 'teacher__username']
-    list_select_related = ['teacher']
-    autocomplete_fields = ['teacher']
-    readonly_fields = ['code', 'created_at']
-    inlines = [MemberInline, AssignmentInline]
-
-    @display(description='Kod', label=True)
-    def display_code(self, obj):
-        return obj.code
-
-    @display(description="O'quvchilar")
-    def student_count(self, obj):
-        return obj.memberships.count()
+from .models import TelegramChat
 
 
 @admin.register(TelegramChat)

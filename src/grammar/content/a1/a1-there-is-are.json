@@ -1,0 +1,203 @@
+{
+  "meta": {
+    "id": "a1-there-is-are",
+    "level": "A1",
+    "order": 4,
+    "title": "There is / There are (+ some / any)",
+    "titleUz": "There is / There are (\"bor\" degan gaplar) va some / any",
+    "summary": "Biror joyda nimadir borligini yoki yo'qligini aytish.",
+    "minutes": 15,
+    "tags": ["there is", "there are", "some", "any", "bor", "yo'q"]
+  },
+  "intro": {
+    "en": "We use \"there is\" and \"there are\" to say that something exists or is in a place: There is a bank near my house. There are two cafés in this street.",
+    "uz": "\"There is\" va \"there are\" biror narsa borligini yoki biror joyda turganini aytish uchun ishlatiladi: Uyim yaqinida bank bor. Bu ko'chada ikkita kafe bor."
+  },
+  "explanationUz": [
+    "O'zbek tilida \"Xonada stol bor\" deymiz. Ingliz tilida esa bunday gap \"There is a table in the room\" bo'ladi. \"There\" bu yerda \"u yerda\" degan ma'noni bermaydi — u shunchaki gapning boshlanishi.",
+    "Birlik va sanalmaydigan otlar bilan \"there is\" (qisqasi: there's), ko'plik bilan \"there are\" ishlatiladi: There is a pen. There is some milk. There are three pens.",
+    "Inkor: \"There isn't…\" / \"There aren't…\". Savol: \"Is there…?\" / \"Are there…?\" Qisqa javob: \"Yes, there is. / No, there isn't.\"",
+    "\"Some\" (biroz, bir nechta) odatda tasdiq gaplarda, \"any\" (hech qanday, biror) inkor va savol gaplarda ishlatiladi: There are some apples. There aren't any apples. Are there any apples? Taklif yoki iltimosda savol bo'lsa ham \"some\" ishlatiladi: Would you like some tea?"
+  ],
+  "rules": [
+    "Use \"there is\" with a singular noun or an uncountable noun: There is a park. There is some water.",
+    "Use \"there are\" with plural nouns: There are many students.",
+    "Negative: there isn't / there aren't. Question: Is there…? / Are there…?",
+    "Use \"some\" in positive sentences, \"any\" in negatives and most questions.",
+    "In offers and requests use \"some\" in questions too: Would you like some juice?",
+    "With a list, the verb usually agrees with the first noun: There is a sofa and two chairs."
+  ],
+  "formulas": [
+    { "label": "Singular / uncountable", "pattern": "There is (There's) + a / an / some + noun + place", "example": "There's a lamp on the desk." },
+    { "label": "Plural", "pattern": "There are + some / numbers + plural noun + place", "example": "There are some books on the shelf." },
+    { "label": "Negative", "pattern": "There isn't a / any … · There aren't any …", "example": "There aren't any shops here." },
+    { "label": "Question", "pattern": "Is there a / any …? · Are there any …?", "example": "Is there a pharmacy near here?" }
+  ],
+  "forms": [
+    {
+      "kind": "positive", "label": "Positive",
+      "pattern": "There is a … · There are some …",
+      "examples": [
+        { "en": "There is a supermarket on the corner.", "uz": "Burchakda supermarket bor." },
+        { "en": "There are twenty students in our group.", "uz": "Guruhimizda yigirma talaba bor." }
+      ]
+    },
+    {
+      "kind": "negative", "label": "Negative",
+      "pattern": "There isn't a / any … · There aren't any …",
+      "examples": [
+        { "en": "There isn't any sugar in my tea.", "uz": "Choyimda shakar yo'q." },
+        { "en": "There aren't any buses at night.", "uz": "Kechasi avtobuslar yo'q." }
+      ]
+    },
+    {
+      "kind": "question", "label": "Question",
+      "pattern": "Is there a …? · Are there any …?",
+      "examples": [
+        { "en": "Is there a lift in this building?", "uz": "Bu binoda lift bormi?" },
+        { "en": "Are there any questions?", "uz": "Savollar bormi?" }
+      ]
+    },
+    {
+      "kind": "short-answer", "label": "Short answers",
+      "pattern": "Yes, there is. / No, there isn't. · Yes, there are. / No, there aren't.",
+      "examples": [
+        { "en": "Is there a bank near here? — Yes, there is.", "uz": "Bu yer yaqinida bank bormi? — Ha, bor." }
+      ]
+    }
+  ],
+  "examples": [
+    { "en": "There is a big mosque in the city centre.", "uz": "Shahar markazida katta masjid bor." },
+    { "en": "There are four seasons in a year.", "uz": "Bir yilda to'rt fasl bor." },
+    { "en": "There's some bread on the table.", "uz": "Stolda biroz non bor.", "note": "\"Bread\" sanalmaydi — \"there is some\"." },
+    { "en": "There aren't any eggs in the fridge.", "uz": "Muzlatgichda tuxum yo'q." },
+    { "en": "Is there a good restaurant near here?", "uz": "Bu yer yaqinida yaxshi restoran bormi?" },
+    { "en": "How many people are there in your family?", "uz": "Oilangizda necha kishi bor?" },
+    { "en": "There is a sofa and two armchairs in the living room.", "uz": "Mehmonxonada bitta divan va ikkita kreslo bor.", "note": "Fe'l birinchi otga moslashadi (a sofa → is)." },
+    { "en": "Would you like some tea?", "uz": "Choy ichasizmi?", "note": "Taklif — savol bo'lsa ham \"some\"." }
+  ],
+  "mistakes": [
+    { "wrong": "In my room is a bed.", "right": "There is a bed in my room.", "whyUz": "Nimadir borligini aytishda gap \"There is/are\" bilan boshlanadi." },
+    { "wrong": "There is three windows.", "right": "There are three windows.", "whyUz": "\"Three windows\" — ko'plik, shuning uchun \"there are\"." },
+    { "wrong": "There aren't some chairs.", "right": "There aren't any chairs.", "whyUz": "Inkor gapda \"some\" emas, \"any\" ishlatiladi." },
+    { "wrong": "It has a park near my house.", "right": "There is a park near my house.", "whyUz": "\"Bor\" ma'nosida \"it has\" emas, \"there is\" ishlatiladi." }
+  ],
+  "practice": [
+    {
+      "id": "p1", "type": "mc",
+      "prompt": "___ two banks in our street.",
+      "options": [
+        { "text": "There is", "why": "\"Two banks\" — ko'plik, \"there is\" esa birlik uchun." },
+        { "text": "There are" },
+        { "text": "It is", "why": "\"Bor\" ma'nosida \"it is\" ishlatilmaydi." }
+      ],
+      "answer": 1,
+      "explainUz": "Ko'plik bilan \"there are\"."
+    },
+    {
+      "id": "p2", "type": "gap",
+      "prompt": "There isn't ___ milk in the bottle.",
+      "answers": ["any"],
+      "traps": [{ "answer": "some", "why": "Inkor gapda \"some\" emas, \"any\" ishlatiladi." }, { "answer": "a", "why": "\"Milk\" sanalmaydi, uning oldidan \"a\" qo'yilmaydi." }],
+      "explainUz": "Inkor gap + sanalmaydigan ot → any."
+    },
+    {
+      "id": "p3", "type": "correct",
+      "prompt": "Are there a cinema near here?",
+      "answers": ["Is there a cinema near here?"],
+      "explainUz": "\"A cinema\" — birlik, shuning uchun \"Is there…?\"."
+    },
+    {
+      "id": "p4", "type": "build",
+      "prompt": "Make a question.",
+      "cue": "any apples / in the basket",
+      "answers": ["Are there any apples in the basket?"],
+      "traps": [{ "answer": "Is there any apples in the basket?", "why": "\"Apples\" — ko'plik, shuning uchun \"Are there\"." }],
+      "explainUz": "Ko'plik savol: Are there any + ot + joy?"
+    },
+    {
+      "id": "p5", "type": "order",
+      "words": ["There", "is", "a", "clock", "on", "the", "wall."],
+      "explainUz": "There is + a + ot + joy."
+    },
+    {
+      "id": "p6", "type": "translate",
+      "uz": "Xonada uchta stul bor.",
+      "answers": ["There are three chairs in the room.", "In the room there are three chairs."],
+      "hint": "stul = chair",
+      "traps": [{ "answer": "In the room are three chairs.", "why": "\"There\" tushib qolgan: \"bor\" ma'nosida gap \"there are\" bilan tuziladi." }],
+      "explainUz": "There are + three chairs + in the room."
+    },
+    {
+      "id": "p7", "type": "error",
+      "parts": ["There", "are", "some", "water", "in", "the", "glass."],
+      "wrong": 1, "fix": "is",
+      "explainUz": "\"Water\" sanalmaydi — u bilan \"there is\" ishlatiladi: There is some water."
+    },
+    {
+      "id": "p8", "type": "mc",
+      "prompt": "\"Is there a park near your house?\" — \"No, ___.\"",
+      "options": [
+        { "text": "there isn't" },
+        { "text": "it isn't", "why": "\"There is\" savoliga qisqa javob ham \"there\" bilan beriladi." },
+        { "text": "there aren't", "why": "Savol birlikda (Is there a park), javob ham birlikda." }
+      ],
+      "answer": 0,
+      "explainUz": "Is there…? → Yes, there is. / No, there isn't."
+    }
+  ],
+  "assessment": [
+    {
+      "id": "t1", "type": "mc",
+      "prompt": "___ some cheese in the fridge.",
+      "options": [{ "text": "There are", "why": "\"Cheese\" sanalmaydi, ko'plik fe'li ishlatilmaydi." }, { "text": "There is" }, { "text": "There have", "why": "\"There have\" degan qurilma \"bor\" ma'nosida ishlatilmaydi." }],
+      "answer": 1,
+      "explainUz": "Sanalmaydigan ot bilan \"there is\"."
+    },
+    {
+      "id": "t2", "type": "gap",
+      "prompt": "Are there ___ students in the classroom?",
+      "answers": ["any"],
+      "traps": [{ "answer": "some", "why": "Oddiy savolda (taklif emas) \"any\" ishlatiladi." }],
+      "explainUz": "Savolda — any."
+    },
+    {
+      "id": "t3", "type": "correct",
+      "prompt": "There is many cars in the street.",
+      "answers": ["There are many cars in the street.", "There are a lot of cars in the street."],
+      "explainUz": "\"Many cars\" — ko'plik: there are."
+    },
+    {
+      "id": "t4", "type": "build",
+      "prompt": "Make a negative sentence.",
+      "cue": "any shops / in this village",
+      "answers": ["There aren't any shops in this village.", "There are not any shops in this village."],
+      "explainUz": "There aren't any + ko'plik ot."
+    },
+    {
+      "id": "t5", "type": "order",
+      "words": ["How", "many", "rooms", "are", "there?"],
+      "explainUz": "How many + ko'plik ot + are there?"
+    },
+    {
+      "id": "t6", "type": "translate",
+      "uz": "Bu yer yaqinida dorixona bormi?",
+      "answers": ["Is there a pharmacy near here?", "Is there a chemist near here?", "Is there a drugstore near here?"],
+      "hint": "dorixona = pharmacy",
+      "explainUz": "Birlik savol: Is there a …?"
+    },
+    {
+      "id": "t7", "type": "error",
+      "parts": ["It", "is", "a", "big", "park", "in", "our", "city."],
+      "wrong": 0, "fix": "There",
+      "explainUz": "\"Shahrimizda katta bog' bor\" — \"There is a big park in our city\"."
+    },
+    {
+      "id": "t8", "type": "mc",
+      "prompt": "Choose the correct offer.",
+      "options": [{ "text": "Would you like any cake?", "why": "Taklifda \"some\" ishlatiladi, chunki \"ha\" javobini kutamiz." }, { "text": "Would you like some cake?" }, { "text": "Would you like a cakes?", "why": "\"A\" ko'plik bilan ishlatilmaydi." }],
+      "answer": 1,
+      "explainUz": "Taklif va iltimosda savol bo'lsa ham \"some\"."
+    }
+  ]
+}

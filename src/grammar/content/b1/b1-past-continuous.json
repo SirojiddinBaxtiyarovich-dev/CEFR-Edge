@@ -1,0 +1,195 @@
+{
+  "meta": {
+    "id": "b1-past-continuous",
+    "level": "B1",
+    "order": 2,
+    "title": "Past Continuous and Past Simple",
+    "titleUz": "O'tgan davomli zamon va o'tgan oddiy zamon",
+    "summary": "O'tmishdagi jarayon va uni bo'lgan voqea: was doing / did, when, while.",
+    "minutes": 20,
+    "tags": ["past continuous", "was", "were", "-ing", "when", "while", "o'tgan davomli"]
+  },
+  "intro": {
+    "en": "We use the Past Continuous (was / were + -ing) for an action in progress at a moment in the past. We often use it with the Past Simple: the longer action was in progress when a shorter action happened. I was having dinner when the phone rang.",
+    "uz": "Past Continuous (was / were + -ing) o'tmishdagi biror paytda davom etayotgan ishni bildiradi. Ko'pincha Past Simple bilan birga keladi: uzoqroq davom etgan ish jarayonida qisqa voqea sodir bo'lgan. Men kechki ovqat yeyayotgan edim, telefon jiringladi."
+  },
+  "explanationUz": [
+    "O'zbek tilidagi \"-ayotgan edim\", \"-yotgan edi\" shakllari Past Continuous'ga to'g'ri keladi: \"Soat 8 da men televizor ko'rayotgan edim\" — \"At 8 o'clock I was watching TV.\" Bu zamon ish o'sha paytda tugamaganini, jarayonda bo'lganini bildiradi.",
+    "Eng ko'p uchraydigan qolip: uzoq jarayon (Past Continuous) + uni bo'lgan qisqa voqea (Past Simple). \"When\" odatda qisqa voqea oldidan, \"while\" esa uzoq jarayon oldidan keladi: \"I was walking home when it started to rain.\" \"While I was walking home, it started to rain.\"",
+    "Ikki jarayon bir vaqtda davom etgan bo'lsa, ikkalasi ham Past Continuous: \"While I was cooking, my husband was cleaning the flat.\" Ketma-ket bo'lgan voqealar esa Past Simple bilan: \"She opened the door, took off her coat and sat down.\"",
+    "Past Continuous'da ham holat fe'llari (know, like, want, understand) odatda ishlatilmaydi: \"I didn't know the answer\" (\"I wasn't knowing\" emas). Shakl: I/he/she/it — was, you/we/they — were + -ing."
+  ],
+  "rules": [
+    "Past Continuous = was / were + verb-ing.",
+    "Use it for an action in progress at a specific time in the past: At midnight I was sleeping.",
+    "Use it for a longer background action interrupted by a shorter one (Past Simple).",
+    "\"when\" usually introduces the short action; \"while\" introduces the long action.",
+    "Two actions in progress at the same time: both in the Past Continuous.",
+    "A sequence of completed actions: Past Simple.",
+    "Stative verbs (know, want, believe, like) are not normally used in the continuous."
+  ],
+  "formulas": [
+    { "label": "Positive", "pattern": "Subject + was / were + verb-ing", "example": "They were playing football." },
+    { "label": "Negative", "pattern": "Subject + wasn't / weren't + verb-ing", "example": "I wasn't listening." },
+    { "label": "Question", "pattern": "Was / Were + subject + verb-ing?", "example": "What were you doing at 10 pm?" },
+    { "label": "Interrupted action", "pattern": "Past Continuous + when + Past Simple · While + Past Continuous, Past Simple", "example": "While she was driving, her phone rang." }
+  ],
+  "forms": [
+    {
+      "kind": "positive", "label": "Positive",
+      "pattern": "I was working · they were working",
+      "examples": [
+        { "en": "At 7 am I was having breakfast.", "uz": "Ertalab soat 7 da nonushta qilayotgan edim." },
+        { "en": "The children were sleeping when we arrived.", "uz": "Biz yetib kelganimizda bolalar uxlayotgan edi." }
+      ]
+    },
+    {
+      "kind": "negative", "label": "Negative",
+      "pattern": "I wasn't working · we weren't working",
+      "examples": [
+        { "en": "Sorry, I wasn't listening.", "uz": "Kechirasiz, men quloq solmayotgan edim." },
+        { "en": "They weren't studying, they were chatting.", "uz": "Ular o'qimayotgan edi, gaplashayotgan edi." }
+      ]
+    },
+    {
+      "kind": "question", "label": "Question",
+      "pattern": "Were you working? · What was she doing?",
+      "examples": [
+        { "en": "Were you sleeping when I called?", "uz": "Men qo'ng'iroq qilganimda uxlayotganmiding?" },
+        { "en": "What was he doing at the station?", "uz": "U vokzalda nima qilayotgan edi?" }
+      ]
+    }
+  ],
+  "examples": [
+    { "en": "I was reading when the lights went out.", "uz": "Chiroq o'chganda men kitob o'qiyotgan edim." },
+    { "en": "While we were walking in the park, we met our teacher.", "uz": "Bog'da sayr qilayotganimizda o'qituvchimizni uchratib qoldik." },
+    { "en": "It was snowing all day yesterday.", "uz": "Kecha kun bo'yi qor yog'di.", "note": "Uzoq davom etgan jarayon." },
+    { "en": "She was cooking while her son was doing his homework.", "uz": "O'g'li uy vazifasini qilayotganda u ovqat pishirayotgan edi.", "note": "Ikki parallel jarayon." },
+    { "en": "He fell asleep while he was watching the film.", "uz": "U film ko'rayotib uxlab qoldi." },
+    { "en": "What were you doing at this time yesterday?", "uz": "Kecha shu paytda nima qilayotgan eding?" },
+    { "en": "I saw an accident when I was driving to work.", "uz": "Ishga ketayotganimda avariyani ko'rdim." },
+    { "en": "She got up, had a shower and left.", "uz": "U turdi, dush qabul qildi va chiqib ketdi.", "note": "Ketma-ket voqealar — Past Simple." }
+  ],
+  "mistakes": [
+    { "wrong": "I watched TV when you called.", "right": "I was watching TV when you called.", "whyUz": "Qo'ng'iroq paytida davom etayotgan jarayon — Past Continuous (ma'no: qo'ng'iroqdan oldin boshlangan)." },
+    { "wrong": "While I walked home, it started to rain.", "right": "While I was walking home, it started to rain.", "whyUz": "\"While\" dan keyin odatda uzoq jarayon — Past Continuous." },
+    { "wrong": "They was playing chess.", "right": "They were playing chess.", "whyUz": "\"They\" bilan \"were\"." },
+    { "wrong": "I was knowing her well.", "right": "I knew her well.", "whyUz": "\"Know\" — holat fe'li, Continuous'da ishlatilmaydi." },
+    { "wrong": "When the phone was ringing, I answered it.", "right": "When the phone rang, I answered it.", "whyUz": "Qisqa, ketma-ket voqealar — ikkalasi Past Simple." }
+  ],
+  "practice": [
+    {
+      "id": "p1", "type": "mc",
+      "prompt": "I ___ a shower when the doorbell rang.",
+      "options": [
+        { "text": "had", "why": "Bu ma'no \"eshik jiringlagach dush qabul qildim\" bo'lib qoladi; jarayon kerak." },
+        { "text": "was having" },
+        { "text": "were having", "why": "\"I\" bilan \"was\" ishlatiladi." }
+      ],
+      "answer": 1,
+      "explainUz": "Bo'lingan jarayon — was having; bo'lgan voqea — rang."
+    },
+    {
+      "id": "p2", "type": "gap",
+      "prompt": "___ I was waiting for the bus, I saw an old friend.",
+      "answers": ["While", "When", "As"],
+      "traps": [{ "answer": "During", "why": "\"During\" dan keyin ot keladi (during the lesson), gap emas." }],
+      "explainUz": "Uzoq jarayon oldidan odatda \"while\" (when / as ham mumkin)."
+    },
+    {
+      "id": "p3", "type": "correct",
+      "prompt": "What did you do at 9 o'clock last night? I called you but you didn't answer.",
+      "answers": ["What were you doing at 9 o'clock last night? I called you but you didn't answer."],
+      "explainUz": "O'tmishdagi aniq paytda davom etayotgan ish haqida — What were you doing?"
+    },
+    {
+      "id": "p4", "type": "build",
+      "prompt": "Join the two actions with \"when\".",
+      "cue": "we / have dinner // the guests / arrive",
+      "answers": ["We were having dinner when the guests arrived.", "When the guests arrived, we were having dinner."],
+      "traps": [{ "answer": "We had dinner when the guests were arriving.", "why": "Uzoq jarayon (kechki ovqat) — Continuous, qisqa voqea (kelish) — Past Simple." }],
+      "explainUz": "Uzoq jarayon (were having) + when + qisqa voqea (arrived)."
+    },
+    {
+      "id": "p5", "type": "order",
+      "words": ["It", "was", "raining", "when", "we", "left", "the", "house."],
+      "explainUz": "Fon jarayoni (was raining) + qisqa voqea (left)."
+    },
+    {
+      "id": "p6", "type": "translate",
+      "uz": "Soat sakkizda men ishlayotgan edim.",
+      "answers": ["I was working at eight o'clock.", "At eight o'clock I was working.", "I was working at 8 o'clock.", "At 8 o'clock I was working.", "I was working at eight.", "At eight I was working."],
+      "explainUz": "O'tmishdagi aniq paytda jarayon — was working."
+    },
+    {
+      "id": "p7", "type": "error",
+      "parts": ["While", "she", "cooked,", "she", "cut", "her", "finger."],
+      "wrong": 2, "fix": "was cooking,",
+      "explainUz": "\"While\" + uzoq jarayon: While she was cooking, she cut her finger."
+    },
+    {
+      "id": "p8", "type": "mc",
+      "prompt": "He ___ the door, ___ the lights and went to bed.",
+      "options": [
+        { "text": "was locking / was turning off", "why": "Bu ketma-ket tugagan voqealar, jarayon emas." },
+        { "text": "locked / turned off" },
+        { "text": "locked / was turning off", "why": "Ketma-ket voqealar bir xil — Past Simple." }
+      ],
+      "answer": 1,
+      "explainUz": "Ketma-ket voqealar — Past Simple."
+    }
+  ],
+  "assessment": [
+    {
+      "id": "t1", "type": "mc",
+      "prompt": "The students ___ when the teacher came in.",
+      "options": [{ "text": "were talking" }, { "text": "talked", "why": "Bu ma'no \"o'qituvchi kirgach gaplashishdi\" bo'lib qoladi; jarayon kerak." }, { "text": "was talking", "why": "\"The students\" — ko'plik: were." }],
+      "answer": 0,
+      "explainUz": "Jarayon (were talking) bo'lindi (came in)."
+    },
+    {
+      "id": "t2", "type": "gap",
+      "prompt": "I ___ (drive) to work when I heard the news on the radio.",
+      "answers": ["was driving"],
+      "traps": [{ "answer": "drove", "why": "Yangilik eshitilganda haydash jarayonda edi — was driving." }],
+      "explainUz": "Fon jarayoni — was driving."
+    },
+    {
+      "id": "t3", "type": "correct",
+      "prompt": "While we were playing, it was starting to rain.",
+      "answers": ["While we were playing, it started to rain.", "While we were playing it started to rain."],
+      "explainUz": "Yomg'irning boshlanishi — qisqa voqea: started."
+    },
+    {
+      "id": "t4", "type": "build",
+      "prompt": "Make a question in the Past Continuous.",
+      "cue": "what / you / do / at midnight",
+      "answers": ["What were you doing at midnight?"],
+      "explainUz": "What + were + you + doing?"
+    },
+    {
+      "id": "t5", "type": "order",
+      "words": ["She", "was", "studying", "while", "I", "was", "cooking."],
+      "explainUz": "Ikki parallel jarayon — ikkalasi Past Continuous."
+    },
+    {
+      "id": "t6", "type": "translate",
+      "uz": "Men uyga ketayotganimda uni ko'rdim.",
+      "answers": ["I saw him when I was going home.", "I saw her when I was going home.", "I saw him while I was going home.", "I saw her while I was going home.", "When I was going home, I saw him.", "When I was going home, I saw her.", "While I was going home, I saw him.", "While I was going home, I saw her.", "I saw him when I was walking home.", "I saw her when I was walking home.", "I saw him while I was walking home.", "I saw her while I was walking home."],
+      "explainUz": "Uzoq jarayon (was going home) + qisqa voqea (saw)."
+    },
+    {
+      "id": "t7", "type": "error",
+      "parts": ["I", "was", "wanting", "to", "call", "you", "yesterday."],
+      "wrong": 2, "fix": "wanted (I wanted)",
+      "explainUz": "\"Want\" — holat fe'li: I wanted to call you."
+    },
+    {
+      "id": "t8", "type": "mc",
+      "prompt": "Which sentence means the phone call came FIRST?",
+      "options": [{ "text": "When she called, I made dinner." }, { "text": "When she called, I was making dinner.", "why": "Bu yerda ovqat tayyorlash qo'ng'iroqdan oldin boshlangan va davom etayotgan edi." }, { "text": "I was making dinner while she was calling.", "why": "Bu ikki parallel jarayonni bildiradi." }],
+      "answer": 0,
+      "explainUz": "Ikkala fe'l ham Past Simple bo'lsa — ketma-ketlik: avval qo'ng'iroq, keyin ovqat."
+    }
+  ]
+}

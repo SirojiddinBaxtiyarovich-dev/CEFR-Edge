@@ -1,4 +1,4 @@
-"""Run the SpeakUz Telegram bot with long polling: python manage.py run_telegram_bot"""
+"""Run the CEFR Edge Telegram bot with long polling: python manage.py run_telegram_bot"""
 import logging
 import os
 import time
@@ -13,7 +13,7 @@ logger = logging.getLogger(__name__)
 
 
 class Command(BaseCommand):
-    help = 'Run the SpeakUz Telegram bot (long polling) with daily reminders'
+    help = 'Run the CEFR Edge Telegram bot (long polling) with daily reminders'
 
     def add_arguments(self, parser):
         parser.add_argument('--send-reminders', action='store_true', help='Only send due reminders once and exit (for cron)')

@@ -1,0 +1,172 @@
+{
+  "meta": {
+    "id": "c2-distancing-hedging",
+    "level": "C2",
+    "order": 5,
+    "title": "Distancing and hedging: reporting passives, seem / appear",
+    "titleUz": "Masofa saqlash va ehtiyotkor ifoda: It is said that…, He is thought to…, seem / appear",
+    "summary": "Akademik va rasmiy matnlarda ma'lumotni ehtiyotkorlik bilan, manbadan uzoqlashib berish.",
+    "minutes": 25,
+    "tags": ["distancing", "hedging", "reporting passive", "it is said", "is thought to", "seem", "appear", "academic", "formal"]
+  },
+  "intro": {
+    "en": "In academic, journalistic and formal English we often present information carefully, without claiming it is certainly true or saying who believes it. It is believed that the painting is a fake. The painting is believed to be a fake. The results appear to confirm the theory.",
+    "uz": "Akademik, jurnalistik va rasmiy ingliz tilida ma'lumot ko'pincha ehtiyotkorlik bilan, uning aniq haqiqat ekanini da'vo qilmasdan va kim shunday deb hisoblashini aytmasdan beriladi. Rasm qalbaki deb hisoblanadi. Natijalar nazariyani tasdiqlayotganga o'xshaydi."
+  },
+  "explanationUz": [
+    "Reporting passive — \"aytiladi, hisoblanadi, ma'lum qilinmoqda\" ma'nosidagi tuzilmalar. 1-shakl: It + is/was + said / believed / thought / reported / expected / known + that + gap: \"It is said that the castle is haunted.\" 2-shakl: Ega + is / was + said / believed… + to + infinitiv: \"The castle is said to be haunted.\" Ikkalasi bir xil ma'no beradi.",
+    "Infinitiv shakli voqea vaqtiga qarab o'zgaradi: bir vaqtda — to + fe'l (He is thought to live in Paris); hozir davom etayotgan — to be + -ing (She is reported to be recovering); avvalroq bo'lgan — to have + 3-shakl (The thieves are believed to have escaped abroad). Bu farq C2 darajasida aniq ishlatilishi kerak.",
+    "Seem / appear — \"…ga o'xshaydi, …ko'rinadi\": \"The economy seems to be recovering.\" \"It appears that the files were deleted.\" \"There seems to have been a mistake\" (xatolik bo'lganga o'xshaydi). Bu fe'llar gapiruvchining ishonchsizligini yumshoq ifodalaydi.",
+    "Hedging (ehtiyotkor ifoda) vositalari: modal fe'llar (may, might, could), ravishlar (possibly, probably, apparently, arguably, seemingly, to some extent), iboralar (it is likely that, there is evidence to suggest that, tend to): \"Students who sleep more tend to perform better.\" \"This may be due to…\" Akademik insholarda mutlaq da'volar (\"This proves that…\") o'rniga shular afzal.",
+    "Diqqat: \"It is said that he is…\" va \"He is said to be…\" — ikkalasi to'g'ri, lekin \"He is said that…\" yoki \"It is said to…\" — xato. Shuningdek, \"say\" bu tuzilmada faqat majhulda: \"People say him to be…\" — xato."
+  ],
+  "rules": [
+    "It + passive reporting verb + that-clause: It is believed that…, It was reported that…",
+    "Subject + passive reporting verb + to-infinitive: He is believed to be…",
+    "Same time: to + verb; in progress: to be + -ing; earlier: to have + past participle.",
+    "Common reporting verbs: say, believe, think, consider, report, know, expect, claim, allege, estimate, understand.",
+    "seem / appear + to-infinitive, or It seems / appears that…, or There seems to be / to have been…",
+    "Hedge claims with may / might / could, tend to, it is likely that, possibly, arguably, to some extent.",
+    "Do not mix the patterns: not \"He is said that…\" and not \"It is said to be…\" (with a different subject)."
+  ],
+  "formulas": [
+    { "label": "It + passive", "pattern": "It is / was + said / believed / reported + that + clause", "example": "It is estimated that 40% of the forest has disappeared." },
+    { "label": "Subject + passive + infinitive", "pattern": "Subject + is / was + said / believed + to + verb", "example": "The minister is expected to resign." },
+    { "label": "Earlier action", "pattern": "Subject + is / was + believed + to have + past participle", "example": "The ship is thought to have sunk in 1820." },
+    { "label": "Ongoing action", "pattern": "Subject + is + reported + to be + verb-ing", "example": "The president is reported to be considering the offer." },
+    { "label": "Seem / appear", "pattern": "Subject + seems / appears + to (have) + verb · It seems that …", "example": "There appears to have been a misunderstanding." }
+  ],
+  "forms": [],
+  "examples": [
+    { "en": "It is said that the Silk Road passed through this valley.", "uz": "Aytishlaricha, Buyuk Ipak yo'li shu vodiydan o'tgan." },
+    { "en": "The manuscript is believed to date from the 11th century.", "uz": "Qo'lyozma XI asrga tegishli deb hisoblanadi." },
+    { "en": "The suspect is thought to have left the country.", "uz": "Gumondor mamlakatni tark etgan deb taxmin qilinmoqda.", "note": "to have + 3-shakl — avvalroq bo'lgan harakat." },
+    { "en": "The company is reported to be planning major job cuts.", "uz": "Xabarlarga ko'ra, kompaniya katta qisqartirishlarni rejalashtirmoqda." },
+    { "en": "It is expected that prices will rise next year.", "uz": "Kelasi yil narxlar oshishi kutilmoqda." },
+    { "en": "The new policy appears to have had little effect.", "uz": "Yangi siyosat deyarli ta'sir ko'rsatmaganga o'xshaydi." },
+    { "en": "There seems to be a problem with your account.", "uz": "Hisobingizda muammo borga o'xshaydi." },
+    { "en": "These findings may suggest that diet plays a larger role than previously thought.", "uz": "Bu natijalar ovqatlanish avval o'ylanganidan kattaroq rol o'ynashini ko'rsatishi mumkin.", "note": "Hedging: may suggest." }
+  ],
+  "mistakes": [
+    { "wrong": "He is said that he is very rich.", "right": "It is said that he is very rich. / He is said to be very rich.", "whyUz": "Ikki tuzilmani aralashtirib bo'lmaydi: It is said that… yoki He is said to…" },
+    { "wrong": "The painting is believed to be stolen in 1990.", "right": "The painting is believed to have been stolen in 1990.", "whyUz": "O'g'irlik avvalroq bo'lgan va majhul: to have been + 3-shakl." },
+    { "wrong": "She is thought to working on a new novel.", "right": "She is thought to be working on a new novel.", "whyUz": "Davom etayotgan harakat: to be + -ing." },
+    { "wrong": "It seems that there is been an error.", "right": "It seems that there has been an error. / There seems to have been an error.", "whyUz": "Present Perfect: has been; yoki seem + to have been." },
+    { "wrong": "This research proves that coffee causes cancer.", "right": "This research suggests that coffee may increase the risk of cancer.", "whyUz": "Akademik uslubda mutlaq da'volar o'rniga ehtiyotkor ifoda (hedging) ishlatiladi." }
+  ],
+  "practice": [
+    {
+      "id": "p1", "type": "mc",
+      "prompt": "The tower ___ to be the oldest building in the city.",
+      "options": [
+        { "text": "is said" },
+        { "text": "is said that", "why": "Ega (the tower) bilan: is said + to-infinitiv; \"that\" — It is said that… tuzilmasida." },
+        { "text": "says", "why": "Minora hech narsa demaydi — majhul kerak: is said." }
+      ],
+      "answer": 0,
+      "explainUz": "Ega + is said + to + fe'l."
+    },
+    {
+      "id": "p2", "type": "gap",
+      "prompt": "The explorers are believed ___ (die) in the storm in 1912.",
+      "answers": ["to have died"],
+      "traps": [{ "answer": "to die", "why": "O'lim avvalroq (1912-yilda) bo'lgan — to have + 3-shakl." }, { "answer": "to have dead", "why": "\"Die\" ning 3-shakli — died." }],
+      "explainUz": "Avvalroq bo'lgan harakat: to have died."
+    },
+    {
+      "id": "p3", "type": "correct",
+      "prompt": "The actor is reported that he is in hospital.",
+      "answers": ["The actor is reported to be in hospital.", "It is reported that the actor is in hospital."],
+      "explainUz": "Ikki tuzilmani aralashtirmang: The actor is reported to be… / It is reported that…"
+    },
+    {
+      "id": "p4", "type": "build",
+      "prompt": "Rewrite starting with the subject.",
+      "cue": "It is thought that the thieves entered through the roof.",
+      "answers": ["The thieves are thought to have entered through the roof."],
+      "traps": [{ "answer": "The thieves are thought to enter through the roof.", "why": "Kirish avvalroq bo'lgan — to have entered." }],
+      "explainUz": "It is thought that … entered → are thought to have entered."
+    },
+    {
+      "id": "p5", "type": "order",
+      "words": ["There", "appears", "to", "have", "been", "a", "mistake."],
+      "explainUz": "There + appears + to have been + …"
+    },
+    {
+      "id": "p6", "type": "translate",
+      "uz": "Narxlar kelasi oyda oshishi kutilmoqda.",
+      "answers": ["Prices are expected to rise next month.", "It is expected that prices will rise next month.", "Prices are expected to increase next month.", "It is expected that prices will increase next month.", "Prices are expected to go up next month.", "It is expected that prices will go up next month."],
+      "explainUz": "Prices are expected to rise / It is expected that prices will rise."
+    },
+    {
+      "id": "p7", "type": "error",
+      "parts": ["She", "is", "known", "to", "speaking", "six", "languages."],
+      "wrong": 4, "fix": "speak",
+      "explainUz": "is known + to + asl fe'l: to speak."
+    },
+    {
+      "id": "p8", "type": "mc",
+      "prompt": "Which sentence is the most appropriately HEDGED for an academic essay?",
+      "options": [
+        { "text": "The data suggest that social media may affect sleep quality." },
+        { "text": "The data prove that social media destroys sleep.", "why": "Mutlaq da'vo — akademik uslubda ehtiyotkor ifoda afzal." },
+        { "text": "Everyone knows social media ruins sleep.", "why": "Umumlashtirish va dalilsiz da'vo." }
+      ],
+      "answer": 0,
+      "explainUz": "Hedging: suggest, may."
+    }
+  ],
+  "assessment": [
+    {
+      "id": "t1", "type": "mc",
+      "prompt": "___ that the earthquake killed over 200 people.",
+      "options": [{ "text": "It is estimated" }, { "text": "It estimates", "why": "Majhul kerak: It is estimated that…" }, { "text": "The earthquake is estimated", "why": "Bu ega bilan to-infinitiv talab qiladi, \"that\" emas." }],
+      "answer": 0,
+      "explainUz": "It is estimated that + gap."
+    },
+    {
+      "id": "t2", "type": "gap",
+      "prompt": "The government is said ___ (consider) new tax laws at the moment.",
+      "answers": ["to be considering"],
+      "traps": [{ "answer": "to consider", "why": "\"At the moment\" — davom etayotgan harakat: to be considering." }, { "answer": "to have considered", "why": "Bu tugagan harakatni bildiradi; \"at the moment\" — jarayon." }],
+      "explainUz": "Hozir davom etayotgan: to be + -ing."
+    },
+    {
+      "id": "t3", "type": "correct",
+      "prompt": "The ancient city is believed to be destroyed by an earthquake.",
+      "answers": ["The ancient city is believed to have been destroyed by an earthquake."],
+      "explainUz": "Avvalroq bo'lgan majhul harakat: to have been destroyed."
+    },
+    {
+      "id": "t4", "type": "build",
+      "prompt": "Rewrite starting with \"It\".",
+      "cue": "The CEO is expected to announce her resignation tomorrow.",
+      "answers": ["It is expected that the CEO will announce her resignation tomorrow."],
+      "explainUz": "It is expected that + ega + will + fe'l."
+    },
+    {
+      "id": "t5", "type": "order",
+      "words": ["The", "results", "seem", "to", "support", "the", "hypothesis."],
+      "explainUz": "seem + to + fe'l — ehtiyotkor ifoda."
+    },
+    {
+      "id": "t6", "type": "translate",
+      "uz": "Bu rasm XVI asrda chizilgan deb hisoblanadi.",
+      "answers": ["This painting is believed to have been painted in the 16th century.", "It is believed that this painting was painted in the 16th century.", "This picture is believed to have been painted in the 16th century.", "The painting is believed to have been painted in the 16th century.", "This painting is thought to have been painted in the 16th century.", "It is thought that this painting was painted in the 16th century.", "This painting is believed to date from the 16th century."],
+      "explainUz": "is believed + to have been painted (avvalroq, majhul)."
+    },
+    {
+      "id": "t7", "type": "error",
+      "parts": ["He", "is", "said", "that", "he", "has", "left", "the", "country."],
+      "wrong": 3, "fix": "to have left (He is said to have left…)",
+      "explainUz": "He is said to have left the country / It is said that he has left the country."
+    },
+    {
+      "id": "t8", "type": "mc",
+      "prompt": "\"The minister is alleged to have accepted bribes.\" This means…",
+      "options": [{ "text": "People claim, without proof, that he accepted bribes in the past." }, { "text": "It has been proved that he accepts bribes.", "why": "\"Alleged\" — isbotlanmagan da'vo." }, { "text": "He will accept bribes in the future.", "why": "\"To have accepted\" — o'tmishdagi harakat." }],
+      "answer": 0,
+      "explainUz": "be alleged to have done — isbotlanmagan, o'tmishga oid da'vo."
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "meta": {
+    "id": "c1-past-modals-deduction",
+    "level": "C1",
+    "order": 4,
+    "title": "Past modals of deduction and criticism",
+    "titleUz": "O'tmish haqida taxmin va tanqid: must have, can't have, might have, should have",
+    "summary": "O'tmishda nima bo'lganini taxmin qilish va bo'lmagan ishlar uchun afsus bildirish.",
+    "minutes": 25,
+    "tags": ["modals", "must have", "can't have", "might have", "could have", "should have", "deduction", "taxmin", "past"]
+  },
+  "intro": {
+    "en": "We use modal + have + past participle to make deductions about the past (She must have forgotten; He can't have seen us) and to talk about past possibilities and criticism (You should have told me; We could have won).",
+    "uz": "Modal fe'l + have + 3-shakl o'tmish haqida xulosa chiqarish (U unutgan bo'lsa kerak; U bizni ko'rgan bo'lishi mumkin emas) va o'tmishdagi imkoniyat va tanqid haqida gapirish uchun ishlatiladi (Menga aytishing kerak edi; Biz yutishimiz mumkin edi)."
+  },
+  "explanationUz": [
+    "Taxmin qanchalik ishonchli ekaniga qarab modal tanlanadi. \"Must have done\" — deyarli aniq ishonaman (…gan bo'lsa kerak, aniq): \"The ground is wet. It must have rained.\" \"Can't have / couldn't have done\" — bo'lishi mumkin emas, ishonaman: \"She can't have finished already — she only started ten minutes ago.\"",
+    "\"Might have / may have / could have done\" — ehtimol, balki (…gan bo'lishi mumkin): \"He's late. He might have missed the bus.\" Bu uchalasi taxmin ma'nosida deyarli bir xil. Diqqat: \"must have\" ning inkori — \"can't have\", \"mustn't have\" emas!",
+    "\"Should have done\" — o'tmishda qilinishi kerak bo'lgan, lekin qilinmagan ish (tanqid yoki afsus): \"You should have told me earlier\" (aytmading — yomon). \"Shouldn't have done\" — qilingan, lekin qilmaslik kerak edi: \"I shouldn't have eaten so much.\"",
+    "\"Could have done\" — o'tmishda imkoniyat bo'lgan, lekin amalga oshmagan: \"We could have won if we had played better.\" Shuningdek, tanqid: \"You could have called me!\" (qo'ng'iroq qilsang bo'lardi-ku!). \"Needn't have done\" — qilingan, lekin keragi yo'q edi: \"You needn't have brought a gift\" (sovg'a olib kelibsan, keragi yo'q edi).",
+    "Davomli shakl ham bor: modal + have been + -ing: \"She must have been sleeping when I called\" (qo'ng'iroq qilganimda u uxlayotgan bo'lsa kerak)."
+  ],
+  "rules": [
+    "Form: modal + have + past participle (must have gone, can't have known).",
+    "must have = I'm almost certain it happened.",
+    "can't have / couldn't have = I'm almost certain it did not happen (not mustn't have).",
+    "might / may / could have = it possibly happened.",
+    "should have / ought to have = it was the right thing to do, but it didn't happen (criticism, regret).",
+    "could have = a past possibility that didn't happen; also criticism (You could have warned me!).",
+    "needn't have = it happened but was not necessary. Continuous: must have been + -ing."
+  ],
+  "formulas": [
+    { "label": "Certain (yes)", "pattern": "must have + past participle", "example": "You must have been exhausted after the trip." },
+    { "label": "Certain (no)", "pattern": "can't / couldn't have + past participle", "example": "He can't have stolen it — he was with me." },
+    { "label": "Possible", "pattern": "might / may / could have + past participle", "example": "They may have taken the wrong road." },
+    { "label": "Criticism / regret", "pattern": "should / shouldn't have + past participle", "example": "I should have studied harder." },
+    { "label": "Unnecessary", "pattern": "needn't have + past participle", "example": "You needn't have waited for me." }
+  ],
+  "forms": [],
+  "examples": [
+    { "en": "The lights are off. They must have gone to bed.", "uz": "Chiroqlar o'chiq. Ular yotib qolgan bo'lsa kerak." },
+    { "en": "She can't have heard the news — she looks so relaxed.", "uz": "U yangilikni eshitgan bo'lishi mumkin emas — juda xotirjam ko'rinyapti." },
+    { "en": "I can't find my wallet. I might have left it in the taxi.", "uz": "Hamyonimni topa olmayapman. Taksida qoldirgan bo'lishim mumkin." },
+    { "en": "You should have seen his face!", "uz": "Uning yuzini ko'rsang edi!", "note": "Idiomatik: juda qiziq/ajoyib edi." },
+    { "en": "I shouldn't have said that. I'm sorry.", "uz": "Buni aytmasligim kerak edi. Kechirasiz." },
+    { "en": "We could have gone to the beach, but it rained.", "uz": "Plyajga borishimiz mumkin edi, lekin yomg'ir yog'di." },
+    { "en": "You needn't have cooked — we've already eaten.", "uz": "Ovqat pishirishing shart emas edi — biz allaqachon ovqatlandik." },
+    { "en": "He must have been driving too fast.", "uz": "U juda tez haydayotgan bo'lsa kerak.", "note": "Davomli shakl." }
+  ],
+  "mistakes": [
+    { "wrong": "He mustn't have seen me.", "right": "He can't have seen me.", "whyUz": "O'tmish haqidagi salbiy aniq xulosa — can't have (mustn't have emas)." },
+    { "wrong": "She must have went home.", "right": "She must have gone home.", "whyUz": "have dan keyin 3-shakl: go — went — gone." },
+    { "wrong": "You should told me.", "right": "You should have told me.", "whyUz": "O'tmish tanqidi: should + have + 3-shakl." },
+    { "wrong": "I should of called you.", "right": "I should have called you.", "whyUz": "\"Should've\" talaffuzi \"should of\" ga o'xshaydi, lekin yozuvda faqat \"have\"." },
+    { "wrong": "They might missed the train.", "right": "They might have missed the train.", "whyUz": "O'tmish taxmini: might + have + 3-shakl." }
+  ],
+  "practice": [
+    {
+      "id": "p1", "type": "mc",
+      "prompt": "Her eyes are red. She ___ crying.",
+      "options": [
+        { "text": "must have been" },
+        { "text": "mustn't have been", "why": "Bu inkor; bundan tashqari o'tmishdagi salbiy xulosa \"can't have\" bilan beriladi." },
+        { "text": "should have been", "why": "\"Should have\" — tanqid/afsus, taxmin emas." }
+      ],
+      "answer": 0,
+      "explainUz": "Dalil (qizil ko'zlar) → kuchli taxmin: must have been crying."
+    },
+    {
+      "id": "p2", "type": "gap",
+      "prompt": "He ___ have taken the money. He was in Samarkand that day.",
+      "answers": ["can't", "couldn't", "cannot", "could not"],
+      "traps": [{ "answer": "mustn't", "why": "O'tmish haqida \"bo'lishi mumkin emas\" — can't / couldn't have." }, { "answer": "might not", "why": "U boshqa shaharda edi — bu ehtimol emas, aniq xulosa: can't have." }],
+      "explainUz": "Aniq salbiy xulosa — can't / couldn't have."
+    },
+    {
+      "id": "p3", "type": "correct",
+      "prompt": "You should of asked me first.",
+      "answers": ["You should have asked me first.", "You should've asked me first."],
+      "explainUz": "Yozuvda: should have (should've), \"should of\" — xato."
+    },
+    {
+      "id": "p4", "type": "build",
+      "prompt": "Express regret about the past.",
+      "cue": "I / not / spend / so much money",
+      "answers": ["I shouldn't have spent so much money.", "I should not have spent so much money."],
+      "traps": [{ "answer": "I mustn't have spent so much money.", "why": "Afsus/tanqid — shouldn't have." }],
+      "explainUz": "Afsus: shouldn't have + 3-shakl."
+    },
+    {
+      "id": "p5", "type": "order",
+      "words": ["They", "may", "have", "got", "lost", "in", "the", "old", "city."],
+      "explainUz": "Ehtimol: may + have + 3-shakl."
+    },
+    {
+      "id": "p6", "type": "translate",
+      "uz": "Sen menga oldinroq aytishing kerak edi.",
+      "answers": ["You should have told me earlier.", "You should've told me earlier.", "You should have told me before.", "You ought to have told me earlier."],
+      "explainUz": "Tanqid: should have + told."
+    },
+    {
+      "id": "p7", "type": "error",
+      "parts": ["She", "must", "have", "forgot", "about", "the", "meeting."],
+      "wrong": 3, "fix": "forgotten",
+      "explainUz": "have + 3-shakl: forget — forgot — forgotten."
+    },
+    {
+      "id": "p8", "type": "mc",
+      "prompt": "\"You needn't have bought milk.\" What does it mean?",
+      "options": [
+        { "text": "You bought milk, but it wasn't necessary." },
+        { "text": "You didn't buy milk, and that was fine.", "why": "Bu \"didn't need to buy\" ma'nosiga yaqin; \"needn't have bought\" — sotib olingan." },
+        { "text": "You should have bought milk.", "why": "Ma'no teskari." }
+      ],
+      "answer": 0,
+      "explainUz": "needn't have done — qilingan, lekin keragi yo'q edi."
+    }
+  ],
+  "assessment": [
+    {
+      "id": "t1", "type": "mc",
+      "prompt": "Nobody answered the door. They ___ out.",
+      "options": [{ "text": "must have gone" }, { "text": "must go", "why": "Bu hozirgi majburiyat; o'tmish taxmini — must have gone." }, { "text": "should have gone", "why": "Bu tanqid, taxmin emas." }],
+      "answer": 0,
+      "explainUz": "O'tmish haqida kuchli taxmin: must have gone."
+    },
+    {
+      "id": "t2", "type": "gap",
+      "prompt": "I'm not sure where Jasur is. He ___ have gone to the gym.",
+      "answers": ["might", "may", "could"],
+      "traps": [{ "answer": "must", "why": "\"Not sure\" — ishonch yo'q, ehtimol: might / may / could have." }],
+      "explainUz": "Ehtimol: might / may / could have."
+    },
+    {
+      "id": "t3", "type": "correct",
+      "prompt": "She mustn't have understood the question — her answer was completely wrong.",
+      "answers": ["She can't have understood the question — her answer was completely wrong.", "She couldn't have understood the question — her answer was completely wrong.", "She can't have understood the question - her answer was completely wrong.", "She couldn't have understood the question - her answer was completely wrong."],
+      "explainUz": "O'tmish haqida salbiy aniq xulosa: can't / couldn't have."
+    },
+    {
+      "id": "t4", "type": "build",
+      "prompt": "Talk about a missed possibility.",
+      "cue": "we / win / the match (but we didn't)",
+      "answers": ["We could have won the match.", "We might have won the match."],
+      "explainUz": "Amalga oshmagan imkoniyat: could have won."
+    },
+    {
+      "id": "t5", "type": "order",
+      "words": ["You", "shouldn't", "have", "driven", "so", "fast."],
+      "explainUz": "Tanqid: shouldn't have + 3-shakl."
+    },
+    {
+      "id": "t6", "type": "translate",
+      "uz": "U uyda bo'lgan bo'lishi mumkin emas — chiroqlar o'chiq edi.",
+      "answers": ["He can't have been at home — the lights were off.", "She can't have been at home — the lights were off.", "He couldn't have been at home — the lights were off.", "She couldn't have been at home — the lights were off.", "He can't have been home — the lights were off.", "She can't have been home — the lights were off.", "He can't have been at home - the lights were off.", "She can't have been at home - the lights were off.", "He can't have been at home, the lights were off.", "She can't have been at home, the lights were off."],
+      "explainUz": "can't have been."
+    },
+    {
+      "id": "t7", "type": "error",
+      "parts": ["You", "could", "called", "me", "—", "I", "was", "worried!"],
+      "wrong": 2, "fix": "have called",
+      "explainUz": "O'tmish tanqidi: could have called."
+    },
+    {
+      "id": "t8", "type": "mc",
+      "prompt": "Which sentence shows CRITICISM?",
+      "options": [{ "text": "You should have checked the address." }, { "text": "You must have checked the address.", "why": "Bu taxmin: tekshirgan bo'lsang kerak." }, { "text": "You might have checked the address.", "why": "Bu odatda ehtimolni bildiradi." }],
+      "answer": 0,
+      "explainUz": "Tanqid / afsus — should have."
+    }
+  ]
+}

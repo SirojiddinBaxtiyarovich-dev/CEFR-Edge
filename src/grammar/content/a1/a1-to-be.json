@@ -1,0 +1,220 @@
+{
+  "meta": {
+    "id": "a1-to-be",
+    "level": "A1",
+    "order": 1,
+    "title": "The verb \"to be\": am / is / are",
+    "titleUz": "\"to be\" fe'li: am / is / are",
+    "summary": "Kim, nima, qayerda va qanday ekanini aytish uchun eng asosiy fe'l.",
+    "minutes": 15,
+    "tags": ["to be", "am", "is", "are", "present", "verb", "bo'lmoq"]
+  },
+  "intro": {
+    "en": "\"To be\" is the most important verb in English. We use it to say who or what someone is, where they are, how they feel and what something is like.",
+    "uz": "\"To be\" ingliz tilidagi eng muhim fe'l. U orqali kimdir kim ekanini, qayerdaligini, o'zini qanday his qilayotganini va narsa qanday ekanini aytamiz."
+  },
+  "explanationUz": [
+    "O'zbek tilida \"Men talabaman\" deganda alohida fe'l kerak emas: \"-man\" qo'shimchasi yetarli. Ingliz tilida esa gapda albatta fe'l bo'lishi shart. Shuning uchun \"Men talabaman\" — \"I am a student\" bo'ladi. Bu yerdagi \"am\" — \"to be\" fe'lining shakli.",
+    "Hozirgi zamonda \"to be\" uch xil shaklda keladi: \"I\" bilan faqat \"am\"; \"he, she, it\" va bitta odam yoki narsa bilan \"is\"; \"you, we, they\" va ko'plik bilan \"are\".",
+    "Inkor qilish uchun fe'ldan keyin \"not\" qo'yamiz: \"I am not tired\". Savol berish uchun esa fe'lni egadan oldinga chiqaramiz: \"You are ready\" → \"Are you ready?\". Boshqa yordamchi fe'l (do/does) kerak emas.",
+    "Og'zaki nutqda qisqa shakllar juda ko'p ishlatiladi: I'm, you're, he's, she's, it's, we're, they're; inkorda isn't, aren't. \"I am not\" ning qisqa shakli faqat \"I'm not\" (\"I amn't\" degan shakl yo'q)."
+  ],
+  "rules": [
+    "Use \"am\" only with \"I\".",
+    "Use \"is\" with he, she, it and with one person or thing (my sister, the book, London).",
+    "Use \"are\" with you, we, they and with plural nouns (my parents, the books).",
+    "Every English sentence needs a verb: use \"to be\" before nouns, adjectives, ages and places (I am 20. She is at home).",
+    "Negative: put \"not\" after am / is / are.",
+    "Question: put am / is / are before the subject. Do not use \"do\" or \"does\" with \"to be\".",
+    "Short forms: I'm, he's, she's, it's, we're, you're, they're; isn't, aren't. There is no short form \"amn't\": say \"I'm not\"."
+  ],
+  "formulas": [
+    { "label": "Positive", "pattern": "Subject + am / is / are + noun / adjective / place", "example": "She is a doctor." },
+    { "label": "Negative", "pattern": "Subject + am / is / are + not + …", "example": "We are not late." },
+    { "label": "Question", "pattern": "Am / Is / Are + subject + …?", "example": "Is he your brother?" },
+    { "label": "Wh- question", "pattern": "Wh-word + am / is / are + subject?", "example": "Where are you from?" }
+  ],
+  "forms": [
+    {
+      "kind": "positive",
+      "label": "Positive",
+      "pattern": "I am · you are · he / she / it is · we are · they are",
+      "examples": [
+        { "en": "I am a student.", "uz": "Men talabaman." },
+        { "en": "It is cold today.", "uz": "Bugun sovuq." },
+        { "en": "They are in the classroom.", "uz": "Ular sinfda." }
+      ]
+    },
+    {
+      "kind": "negative",
+      "label": "Negative",
+      "pattern": "I am not (I'm not) · he is not (isn't) · they are not (aren't)",
+      "examples": [
+        { "en": "I'm not hungry.", "uz": "Men och emasman." },
+        { "en": "My phone isn't new.", "uz": "Mening telefonim yangi emas." },
+        { "en": "We aren't at school.", "uz": "Biz maktabda emasmiz." }
+      ]
+    },
+    {
+      "kind": "question",
+      "label": "Question",
+      "pattern": "Am I …? · Is she …? · Are they …?",
+      "examples": [
+        { "en": "Are you a teacher?", "uz": "Siz o'qituvchimisiz?" },
+        { "en": "Is it expensive?", "uz": "Bu qimmatmi?" },
+        { "en": "Where is your bag?", "uz": "Sumkang qayerda?" }
+      ]
+    },
+    {
+      "kind": "short-answer",
+      "label": "Short answers",
+      "pattern": "Yes, I am. / No, I'm not. · Yes, she is. / No, she isn't.",
+      "examples": [
+        { "en": "Are you tired? — Yes, I am.", "uz": "Charchadingmi? — Ha, charchadim.", "note": "Ijobiy qisqa javobda qisqa shakl ishlatilmaydi: \"Yes, I'm\" emas." },
+        { "en": "Is he married? — No, he isn't.", "uz": "U uylanganmi? — Yo'q, uylanmagan." }
+      ]
+    }
+  ],
+  "examples": [
+    { "en": "My name is Aziz.", "uz": "Mening ismim Aziz." },
+    { "en": "I am 19 years old.", "uz": "Men 19 yoshdaman.", "note": "Yosh \"to be\" bilan aytiladi: \"I have 19 years\" emas." },
+    { "en": "Tashkent is the capital of Uzbekistan.", "uz": "Toshkent — O'zbekistonning poytaxti." },
+    { "en": "Our teacher is very kind.", "uz": "Bizning o'qituvchimiz juda mehribon." },
+    { "en": "The children are in the garden.", "uz": "Bolalar bog'da." },
+    { "en": "I'm not from Samarkand. I'm from Bukhara.", "uz": "Men Samarqanddan emasman. Men Buxorodanman." },
+    { "en": "Is your sister a nurse?", "uz": "Opangiz hamshirami?" },
+    { "en": "Why are you late?", "uz": "Nega kechikding?" }
+  ],
+  "mistakes": [
+    { "wrong": "I student.", "right": "I am a student.", "whyUz": "Ingliz tilida gapda fe'l bo'lishi shart. O'zbekchadagi \"-man\" qo'shimchasi o'rniga \"am\" ishlatiladi; birlikdagi kasb oldidan \"a\" ham kerak." },
+    { "wrong": "She are my friend.", "right": "She is my friend.", "whyUz": "\"She\" — uchinchi shaxs birlik, u bilan faqat \"is\" ishlatiladi." },
+    { "wrong": "Do you are happy?", "right": "Are you happy?", "whyUz": "\"To be\" bilan savolda \"do/does\" ishlatilmaydi: \"are\" ning o'zi egadan oldinga chiqadi." },
+    { "wrong": "I have 20 years.", "right": "I am 20 (years old).", "whyUz": "Yosh ingliz tilida \"have\" bilan emas, \"to be\" bilan aytiladi." },
+    { "wrong": "My parents is at work.", "right": "My parents are at work.", "whyUz": "\"Parents\" — ko'plik, shuning uchun \"are\" kerak." }
+  ],
+  "practice": [
+    {
+      "id": "p1", "type": "mc",
+      "prompt": "My brother ___ a footballer.",
+      "options": [
+        { "text": "am", "why": "\"Am\" faqat \"I\" bilan ishlatiladi." },
+        { "text": "is" },
+        { "text": "are", "why": "\"My brother\" — bitta odam (he), \"are\" esa ko'plik va \"you\" uchun." }
+      ],
+      "answer": 1,
+      "explainUz": "\"My brother\" = \"he\". Uchinchi shaxs birlik bilan \"is\" ishlatiladi."
+    },
+    {
+      "id": "p2", "type": "gap",
+      "prompt": "We ___ from Uzbekistan.",
+      "answers": ["are"],
+      "traps": [
+        { "answer": "is", "why": "\"We\" — ko'plik (biz), \"is\" esa faqat bitta odam yoki narsa uchun." },
+        { "answer": "am", "why": "\"Am\" faqat \"I\" bilan keladi." }
+      ],
+      "explainUz": "\"We\" bilan doim \"are\" ishlatiladi: \"We are…\""
+    },
+    {
+      "id": "p3", "type": "correct",
+      "prompt": "He not is at home.",
+      "answers": ["He is not at home.", "He isn't at home."],
+      "traps": [{ "answer": "He not at home.", "why": "Fe'l tushib qolgan: inkorda ham \"is\" kerak, \"not\" undan keyin keladi." }],
+      "explainUz": "Inkorda \"not\" fe'ldan KEYIN keladi: is + not → \"He is not (isn't) at home\"."
+    },
+    {
+      "id": "p4", "type": "build",
+      "prompt": "Make a question.",
+      "cue": "you / a student",
+      "answers": ["Are you a student?"],
+      "traps": [
+        { "answer": "Do you a student?", "why": "\"To be\" bilan savolda \"do\" ishlatilmaydi. \"Are\" ni egadan oldinga chiqaring." },
+        { "answer": "You are a student?", "why": "Bu og'zaki nutqda ajablanish ohangida aytilishi mumkin, lekin to'g'ri savol tartibi: fe'l egadan oldin — \"Are you…?\"" }
+      ],
+      "explainUz": "Savolda \"are\" egadan (you) oldin keladi: Are + you + a student?"
+    },
+    {
+      "id": "p5", "type": "order",
+      "words": ["Where", "is", "your", "school?"],
+      "explainUz": "Wh- savolda: so'roq so'zi + is/are + ega. \"Where is your school?\""
+    },
+    {
+      "id": "p6", "type": "translate",
+      "uz": "Ular charchagan emas.",
+      "answers": ["They are not tired.", "They aren't tired.", "They're not tired."],
+      "hint": "tired = charchagan",
+      "traps": [{ "answer": "They not tired.", "why": "Fe'l yo'q: \"They\" bilan \"are\" kerak, keyin \"not\"." }],
+      "explainUz": "\"They\" bilan \"are\", inkorda \"are not / aren't\"."
+    },
+    {
+      "id": "p7", "type": "error",
+      "parts": ["My", "friends", "is", "very", "funny."],
+      "wrong": 2, "fix": "are",
+      "explainUz": "\"My friends\" — ko'plik, shuning uchun \"is\" emas, \"are\" ishlatiladi."
+    },
+    {
+      "id": "p8", "type": "mc",
+      "prompt": "\"Are you hungry?\" — \"Yes, ___.\"",
+      "options": [
+        { "text": "I'm", "why": "Ijobiy qisqa javob qisqartirilgan shakl bilan tugamaydi: \"Yes, I'm\" deb bo'lmaydi." },
+        { "text": "I am" },
+        { "text": "I are", "why": "\"I\" bilan faqat \"am\" ishlatiladi." }
+      ],
+      "answer": 1,
+      "explainUz": "Qisqa ijobiy javobda to'liq shakl ishlatiladi: \"Yes, I am.\""
+    }
+  ],
+  "assessment": [
+    {
+      "id": "t1", "type": "mc",
+      "prompt": "The books ___ on the table.",
+      "options": [{ "text": "is", "why": "\"The books\" — ko'plik, \"is\" birlik uchun." }, { "text": "are" }, { "text": "am", "why": "\"Am\" faqat \"I\" bilan." }],
+      "answer": 1,
+      "explainUz": "Ko'plikdagi ot (books) bilan \"are\"."
+    },
+    {
+      "id": "t2", "type": "gap",
+      "prompt": "I ___ not ready yet.",
+      "answers": ["am"],
+      "traps": [{ "answer": "is", "why": "\"I\" bilan \"is\" emas, \"am\" ishlatiladi." }, { "answer": "are", "why": "\"I\" bilan \"are\" emas, \"am\" ishlatiladi." }],
+      "explainUz": "\"I\" bilan doim \"am\": \"I am not ready\"."
+    },
+    {
+      "id": "t3", "type": "correct",
+      "prompt": "Does she is your teacher?",
+      "answers": ["Is she your teacher?"],
+      "explainUz": "\"To be\" bilan \"does\" ishlatilmaydi. Savolda \"is\" egadan oldinga chiqadi."
+    },
+    {
+      "id": "t4", "type": "build",
+      "prompt": "Make a negative sentence.",
+      "cue": "it / expensive",
+      "answers": ["It is not expensive.", "It isn't expensive.", "It's not expensive."],
+      "explainUz": "\"It\" bilan \"is\", inkorda \"is not / isn't\"."
+    },
+    {
+      "id": "t5", "type": "order",
+      "words": ["How", "old", "are", "you?"],
+      "explainUz": "Yosh haqida savol: How old + are + you?"
+    },
+    {
+      "id": "t6", "type": "translate",
+      "uz": "Mening onam shifokor.",
+      "answers": ["My mother is a doctor.", "My mum is a doctor.", "My mom is a doctor."],
+      "hint": "shifokor = doctor",
+      "explainUz": "\"My mother\" = \"she\" → \"is\"; kasb oldidan \"a\": \"a doctor\"."
+    },
+    {
+      "id": "t7", "type": "error",
+      "parts": ["I", "have", "twenty", "years", "old."],
+      "wrong": 1, "fix": "am",
+      "explainUz": "Yosh \"to be\" bilan aytiladi: \"I am twenty years old\"."
+    },
+    {
+      "id": "t8", "type": "mc",
+      "prompt": "\"Is Tom at work?\" — \"No, he ___.\"",
+      "options": [{ "text": "isn't" }, { "text": "doesn't", "why": "Savol \"is\" bilan berilgan, javob ham \"is\" bilan bo'ladi, \"does\" bilan emas." }, { "text": "aren't", "why": "\"He\" bilan \"aren't\" emas, \"isn't\"." }],
+      "answer": 0,
+      "explainUz": "Qisqa javob savoldagi fe'lni takrorlaydi: Is…? → No, he isn't."
+    }
+  ]
+}

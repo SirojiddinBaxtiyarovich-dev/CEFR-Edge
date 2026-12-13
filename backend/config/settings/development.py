@@ -9,6 +9,10 @@ DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.sqlite3',
         'NAME': BASE_DIR / 'db.sqlite3',
+        # Write transactions take the lock up front and wait for it, instead of failing with
+        # "database is locked" when two requests (e.g. React StrictMode's double effect)
+        # read and then write at the same time
+        'OPTIONS': {'transaction_mode': 'IMMEDIATE', 'timeout': 20},
     }
 }
 

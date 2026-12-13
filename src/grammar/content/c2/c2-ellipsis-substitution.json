@@ -1,0 +1,173 @@
+{
+  "meta": {
+    "id": "c2-ellipsis-substitution",
+    "level": "C2",
+    "order": 3,
+    "title": "Ellipsis and substitution",
+    "titleUz": "Ellipsis va almashtirish: so, not, do so, one, too / neither",
+    "summary": "Takrorlanishdan qochish: I think so, I hope not, So do I, Neither can she, the red one.",
+    "minutes": 25,
+    "tags": ["ellipsis", "substitution", "so", "not", "do so", "one", "ones", "so do I", "neither", "takrorlanish"]
+  },
+  "intro": {
+    "en": "Fluent speakers avoid repeating words. Substitution replaces words with short forms (so, not, one, do so); ellipsis leaves words out completely when the meaning is clear. \"Will it rain?\" \"I hope not.\" \"I've finished.\" \"So have I.\" \"I wanted to come, but I couldn't.\"",
+    "uz": "Ravon gapiradiganlar so'zlarni takrorlamaydi. Almashtirishda (substitution) so'zlar qisqa shakllar bilan almashtiriladi (so, not, one, do so); ellipsisda esa ma'no tushunarli bo'lsa, so'zlar butunlay tushirib qoldiriladi."
+  },
+  "explanationUz": [
+    "\"So\" va \"not\" butun ergash gapni almashtiradi: \"Is she coming?\" — \"I think so\" (= I think she is coming). \"I hope not\" (= I hope she isn't). Bu fe'llar bilan ishlaydi: think, hope, expect, suppose, believe, guess, be afraid, imagine. Inkorda: \"I don't think so\" (I think not — juda rasmiy), lekin hope va be afraid bilan faqat \"I hope not\", \"I'm afraid not\".",
+    "\"One / ones\" sanaladigan otni almashtiradi: \"I don't like the blue shirt. I prefer the white one.\" \"These shoes are nicer than the old ones.\" Sanalmaydigan otlar bilan \"one\" ishlatilmaydi: \"I prefer white wine to red\" (\"red one\" emas).",
+    "\"So / Neither / Nor + yordamchi fe'l + ega\" — rozilik bildirish: \"I love jazz.\" — \"So do I.\" \"I can't swim.\" — \"Neither can I\" / \"Nor can I\". Yordamchi fe'l birinchi gapdagiga mos bo'lishi kerak: \"She has been to Paris.\" — \"So have I.\" \"He didn't call.\" — \"Neither did she.\"",
+    "Ellipsis — yordamchi fe'ldan keyin asosiy fe'l takrorlanmaydi: \"I wanted to help, but I couldn't (help).\" \"He said he would call, and he did (call).\" \"Have you finished?\" — \"Yes, I have.\" Infinitiv \"to\" ham yolg'iz qolishi mumkin: \"You can borrow my car if you want to.\" \"I'd love to.\"",
+    "\"Do so\" — rasmiy uslubda harakatni almashtiradi: \"The minister promised to resign, and she did so the next day.\" Shuningdek, \"do that / do it\" kundalik nutqda. Bular orqali matn tabiiyroq va ixchamroq bo'ladi — C2 darajasidagi nutq va yozuvning muhim belgisi."
+  ],
+  "rules": [
+    "so / not replace a whole clause after think, hope, expect, suppose, believe, be afraid: I hope so / I hope not.",
+    "With think / believe / expect the usual negative is I don't think so; with hope and be afraid use I hope not / I'm afraid not.",
+    "one / ones replace singular / plural countable nouns: the big one, the red ones. Not with uncountable nouns.",
+    "So + auxiliary + subject agrees with a positive statement; Neither / Nor + auxiliary + subject with a negative one.",
+    "The auxiliary must match the first sentence (do / does / did / have / can / will …).",
+    "Ellipsis after auxiliaries and modals: I can't come, but she can.",
+    "Keep \"to\" when the infinitive is left out: I'd like to. / You don't have to."
+  ],
+  "formulas": [
+    { "label": "Clause substitution", "pattern": "I think / hope / expect so · I hope / I'm afraid not · I don't think so", "example": "\"Is the shop open?\" \"I'm afraid not.\"" },
+    { "label": "Agreement", "pattern": "So + auxiliary + subject · Neither / Nor + auxiliary + subject", "example": "\"I didn't enjoy it.\" \"Neither did I.\"" },
+    { "label": "Noun substitution", "pattern": "adjective / this / that / which + one / ones", "example": "Which one do you want?" },
+    { "label": "Verb ellipsis", "pattern": "auxiliary / modal / to (with the rest left out)", "example": "\"Can you come?\" \"I'd love to, but I can't.\"" }
+  ],
+  "forms": [],
+  "examples": [
+    { "en": "\"Will the flight be delayed?\" \"I don't think so.\"", "uz": "\"Reys kechiktiriladimi?\" \"Menimcha, yo'q.\"" },
+    { "en": "\"Is there any bread left?\" \"I'm afraid not.\"", "uz": "\"Non qoldimi?\" \"Afsuski, yo'q.\"" },
+    { "en": "\"Are you coming to the party?\" \"I hope so.\"", "uz": "\"Ziyofatga kelasanmi?\" \"Umid qilaman.\"" },
+    { "en": "\"I've never been to Japan.\" \"Neither have I.\"", "uz": "\"Men hech qachon Yaponiyada bo'lmaganman.\" \"Men ham.\"" },
+    { "en": "\"My brother works in IT.\" \"So does mine.\"", "uz": "\"Akam IT sohasida ishlaydi.\" \"Meniki ham.\"" },
+    { "en": "This phone is too expensive. Have you got a cheaper one?", "uz": "Bu telefon juda qimmat. Arzonrog'i bormi?" },
+    { "en": "She promised to call, but she didn't.", "uz": "U qo'ng'iroq qilishga va'da berdi, lekin qilmadi.", "note": "didn't (call) — ellipsis." },
+    { "en": "The government said it would lower taxes, and it did so last month.", "uz": "Hukumat soliqlarni kamaytirishini aytgan edi va o'tgan oyda shunday qildi.", "note": "Rasmiy \"do so\"." }
+  ],
+  "mistakes": [
+    { "wrong": "\"Is it going to rain?\" \"I don't hope so.\"", "right": "\"Is it going to rain?\" \"I hope not.\"", "whyUz": "\"Hope\" bilan inkor: I hope not." },
+    { "wrong": "\"I like coffee.\" \"So I do.\"", "right": "\"I like coffee.\" \"So do I.\"", "whyUz": "Rozilik: So + yordamchi + ega (inversiya)." },
+    { "wrong": "\"I can't drive.\" \"Neither I can.\"", "right": "\"I can't drive.\" \"Neither can I.\"", "whyUz": "Neither + yordamchi + ega." },
+    { "wrong": "\"She went to the concert.\" \"So do I.\"", "right": "\"She went to the concert.\" \"So did I.\"", "whyUz": "Yordamchi fe'l zamoni birinchi gapga mos: went → did." },
+    { "wrong": "I prefer black coffee to white one.", "right": "I prefer black coffee to white.", "whyUz": "\"Coffee\" (ichimlik sifatida) sanalmaydi — \"one\" ishlatilmaydi." }
+  ],
+  "practice": [
+    {
+      "id": "p1", "type": "mc",
+      "prompt": "\"Will Javlon pass the exam?\" \"I ___. He hasn't studied at all.\"",
+      "options": [
+        { "text": "don't think so" },
+        { "text": "don't hope so", "why": "\"Hope\" bilan inkor: I hope not." },
+        { "text": "think not so", "why": "Bunday tartib yo'q; \"I don't think so\" yoki rasmiy \"I think not\"." }
+      ],
+      "answer": 0,
+      "explainUz": "think bilan odatiy inkor — I don't think so."
+    },
+    {
+      "id": "p2", "type": "gap",
+      "prompt": "\"I've already seen that film.\" \"So ___ I.\"",
+      "answers": ["have"],
+      "traps": [{ "answer": "do", "why": "Birinchi gapda \"have\" (Present Perfect) — javobda ham \"have\"." }, { "answer": "did", "why": "Zamon Present Perfect: So have I." }],
+      "explainUz": "So + birinchi gapdagi yordamchi (have) + ega."
+    },
+    {
+      "id": "p3", "type": "correct",
+      "prompt": "\"I didn't like the ending.\" \"Neither I did.\"",
+      "answers": ["\"I didn't like the ending.\" \"Neither did I.\"", "I didn't like the ending. Neither did I.", "\"I didn't like the ending.\" \"Nor did I.\"", "I didn't like the ending. Nor did I."],
+      "explainUz": "Neither + did + I (inversiya)."
+    },
+    {
+      "id": "p4", "type": "build",
+      "prompt": "Replace the repeated noun with \"one\" or \"ones\".",
+      "cue": "I don't want these shoes. I want the black shoes.",
+      "answers": ["I don't want these shoes. I want the black ones.", "I don't want these. I want the black ones."],
+      "traps": [{ "answer": "I don't want these shoes. I want the black one.", "why": "\"Shoes\" — ko'plik: ones." }],
+      "explainUz": "Ko'plik sanaladigan ot — ones."
+    },
+    {
+      "id": "p5", "type": "order",
+      "words": ["I", "wanted", "to", "go,", "but", "I", "couldn't."],
+      "explainUz": "couldn't (go) — asosiy fe'l tushirilgan."
+    },
+    {
+      "id": "p6", "type": "translate",
+      "uz": "\"Do'kon ochiqmi?\" \"Afsuski, yo'q.\"",
+      "answers": ["\"Is the shop open?\" \"I'm afraid not.\"", "Is the shop open? I'm afraid not.", "\"Is the shop open?\" \"I am afraid not.\"", "\"Is the store open?\" \"I'm afraid not.\"", "Is the store open? I'm afraid not."],
+      "hint": "Afsuski, yo'q = I'm afraid not",
+      "traps": [{ "answer": "Is the shop open? I'm afraid no.", "why": "\"Be afraid\" + not (\"no\" emas)." }],
+      "explainUz": "I'm afraid not — salbiy javobni muloyim aytish."
+    },
+    {
+      "id": "p7", "type": "error",
+      "parts": ["\"My", "sister", "lives", "in", "Seoul.\"", "\"So", "lives", "mine.\""],
+      "wrong": 6, "fix": "does",
+      "explainUz": "Present Simple'da yordamchi fe'l — does: So does mine."
+    },
+    {
+      "id": "p8", "type": "mc",
+      "prompt": "\"Would you like to join us for dinner?\" \"I'd love ___.\"",
+      "options": [
+        { "text": "to" },
+        { "text": "it", "why": "\"Love\" dan keyin infinitiv tushirilganda \"to\" qoladi." },
+        { "text": "so", "why": "\"So\" think/hope bilan ishlaydi, \"would love\" bilan emas." }
+      ],
+      "answer": 0,
+      "explainUz": "I'd love to (join you) — \"to\" qoladi."
+    }
+  ],
+  "assessment": [
+    {
+      "id": "t1", "type": "mc",
+      "prompt": "\"Is the museum open on Mondays?\" \"I ___. Let me check.\"",
+      "options": [{ "text": "don't think so" }, { "text": "don't think", "why": "Ergash gap o'rnida \"so\" kerak: I don't think so." }, { "text": "not think so", "why": "Inkor: I don't think so." }],
+      "answer": 0,
+      "explainUz": "I don't think so."
+    },
+    {
+      "id": "t2", "type": "gap",
+      "prompt": "\"He won't come to the meeting.\" \"Neither ___ she.\"",
+      "answers": ["will"],
+      "traps": [{ "answer": "won't", "why": "\"Neither\" o'zi inkor — yordamchi fe'l tasdiq shaklida: will." }, { "answer": "does", "why": "Birinchi gapda \"will\" — javobda ham \"will\"." }],
+      "explainUz": "Neither + will + she."
+    },
+    {
+      "id": "t3", "type": "correct",
+      "prompt": "\"Do you think it will snow?\" \"I don't hope so.\"",
+      "answers": ["\"Do you think it will snow?\" \"I hope not.\"", "Do you think it will snow? I hope not."],
+      "explainUz": "\"Hope\" bilan inkor: I hope not."
+    },
+    {
+      "id": "t4", "type": "build",
+      "prompt": "Agree using \"So\" or \"Neither\".",
+      "cue": "\"I was born in 2001.\" (you too)",
+      "answers": ["So was I."],
+      "explainUz": "\"was\" — So was I."
+    },
+    {
+      "id": "t5", "type": "order",
+      "words": ["Which", "one", "would", "you", "like?"],
+      "explainUz": "Which one — sanaladigan birlik otni almashtiradi."
+    },
+    {
+      "id": "t6", "type": "translate",
+      "uz": "\"Men suza olmayman.\" \"Men ham.\"",
+      "answers": ["\"I can't swim.\" \"Neither can I.\"", "I can't swim. Neither can I.", "\"I can't swim.\" \"Nor can I.\"", "I can't swim. Nor can I.", "\"I cannot swim.\" \"Neither can I.\"", "I cannot swim. Neither can I.", "\"I can't swim.\" \"Me neither.\"", "I can't swim. Me neither."],
+      "explainUz": "Inkor gapga rozilik: Neither / Nor + can + I (og'zaki: Me neither)."
+    },
+    {
+      "id": "t7", "type": "error",
+      "parts": ["She", "said", "she", "would", "help", "us,", "and", "she", "did", "it", "so."],
+      "wrong": 9, "fix": "(she did / she did so)",
+      "explainUz": "\"did so\" yoki shunchaki \"did\": … and she did so / and she did."
+    },
+    {
+      "id": "t8", "type": "mc",
+      "prompt": "\"Tom has finished his project.\" \"___.\" (Anna has too.)",
+      "options": [{ "text": "So has Anna" }, { "text": "So Anna has", "why": "Rozilikda inversiya: So + has + Anna." }, { "text": "So does Anna", "why": "Birinchi gapda \"has\" (Present Perfect) — javobda ham \"has\"." }],
+      "answer": 0,
+      "explainUz": "So + has + Anna."
+    }
+  ]
+}

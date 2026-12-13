@@ -380,6 +380,61 @@ Return ONLY JSON in this shape:
         return result
 
     # -------------------------------------------------------------------------
+    # GRAMMAR ACADEMY TUTOR
+    # -------------------------------------------------------------------------
+
+    GRAMMAR_MODES = {
+        'ask': 'Answer the learner\'s question about this grammar topic.',
+        'simpler': 'Explain the topic again, much more simply, mainly in Uzbek, with 3 very easy English examples.',
+        'examples': 'Give 5 new, natural example sentences for this topic. After each one give its Uzbek translation.',
+        'why': 'The learner answered an exercise incorrectly. Explain in Uzbek WHY their answer is wrong '
+               '(which rule it breaks) and why the correct answer is right. Do not just repeat the correct answer. '
+               'Talk about the learner\'s actual answer; be consistent and never call the correct answer wrong.',
+        'practice': 'Write 5 short practice tasks on this exact topic (mix gap-fill and sentence correction). '
+                    'Number them. Put the answer key with a one-line Uzbek reason for each under the heading "Javoblar".',
+    }
+
+    def _build_grammar_system_prompt(self, level: str, lesson: Dict[str, str]) -> str:
+        return f"""You are the CEFR Edge Grammar Tutor, a patient English grammar teacher for learners from Uzbekistan.
+The learner's CEFR level is {level}. Explain at that level: short sentences, vocabulary the learner knows, no jargon above {level}.
+Current lesson: {lesson['title']} ({lesson['level']}).
+Lesson rules (the source of truth; never contradict them):
+{lesson['rules']}
+Rules for your answer:
+- Explanations in Uzbek (Latin script); keep English examples in English and put grammar words in quotes.
+- Be accurate. If something has exceptions or depends on register (formal / informal, British / American), say so.
+- Stay on English grammar. If the question is unrelated, gently bring the learner back to the lesson.
+- Plain text only. You may use "- " bullet lines and **bold** for key words. No tables, no headings with #.
+- At most about 180 words unless you are asked for practice tasks."""
+
+    def generate_grammar_reply(self, mode: str, level: str, lesson: Dict[str, str], question: str,
+                               history: Any, exercise: Optional[Dict[str, str]] = None) -> Dict[str, Any]:
+        """Grammar tutor reply as plain text. Raises AIServiceError on failure."""
+        parts = [f"Task: {self.GRAMMAR_MODES[mode]}"]
+        history_text = self._format_history(history)
+        if history_text:
+            parts.append(f"Conversation so far:\n{history_text}")
+        if exercise:
+            parts.append(
+                'Exercise:\n'
+                f"Question: {exercise.get('prompt', '')}\n"
+                f"Learner's answer: {exercise.get('studentAnswer', '')}\n"
+                f"Correct answer: {exercise.get('correctAnswer', '')}"
+            )
+            if exercise.get('explanation'):
+                parts.append(
+                    "The lesson's own explanation of this question (correct; build on it, never contradict it):\n"
+                    f"{exercise['explanation']}"
+                )
+        if question:
+            parts.append(f"Learner: {question}")
+        raw = generate_text(self._build_grammar_system_prompt(level, lesson), '\n\n'.join(parts))
+        reply = raw.strip()
+        if not reply:
+            raise AIServiceError('Empty grammar tutor reply')
+        return {'reply': reply, 'isDemo': False}
+
+    # -------------------------------------------------------------------------
     # SPEAKING MOCK EXAM
     # -------------------------------------------------------------------------
 

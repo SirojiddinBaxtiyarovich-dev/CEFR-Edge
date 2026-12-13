@@ -1,0 +1,172 @@
+{
+  "meta": {
+    "id": "a2-countable-uncountable",
+    "level": "A2",
+    "order": 5,
+    "title": "Countable and uncountable nouns: much, many, a lot of, a few, a little",
+    "titleUz": "Sanaladigan va sanalmaydigan otlar: much, many, a lot of, a few, a little",
+    "summary": "Miqdorni to'g'ri aytish: how much, how many, a few, a little.",
+    "minutes": 20,
+    "tags": ["countable", "uncountable", "much", "many", "a lot of", "a few", "a little", "how much", "how many"]
+  },
+  "intro": {
+    "en": "Some nouns can be counted (one apple, two apples) and some cannot (water, money, information). The type of noun decides which words we use for quantity: many apples, but much water.",
+    "uz": "Ba'zi otlarni sanash mumkin (bitta olma, ikkita olma), ba'zilarini esa sanab bo'lmaydi (suv, pul, ma'lumot). Miqdor so'zlari otning turiga qarab tanlanadi: many apples, lekin much water."
+  },
+  "explanationUz": [
+    "Sanaladigan otlarning birlik va ko'plik shakli bor: a book — books, a person — people. Sanalmaydigan otlar esa doim birlikda turadi va \"a/an\" olmaydi: water, milk, rice, money, time, information, advice, furniture, news, homework.",
+    "Ehtiyot bo'ling: o'zbek tilida sanaladigan ba'zi otlar ingliz tilida sanalmaydi: ma'lumot — information (informations emas), maslahat — advice, mebel — furniture, yangilik — news, uy vazifasi — homework. Ularni sanash uchun \"a piece of\" ishlatiladi: a piece of advice, two pieces of furniture.",
+    "\"Many\" — sanaladigan ko'plik bilan, \"much\" — sanalmaydigan bilan. Ular ko'proq savol va inkor gaplarda ishlatiladi: How many books? I don't have much time. Tasdiq gaplarda odatda \"a lot of / lots of\" ishlatiladi va u ikkala tur bilan ham keladi: a lot of books, a lot of time.",
+    "\"A few\" (bir nechta) — sanaladigan, \"a little\" (biroz) — sanalmaydigan bilan: a few friends, a little sugar. Bular ijobiy ma'noda — \"yetarli darajada bor\". \"Few\" va \"little\" (a siz) esa \"juda kam, deyarli yo'q\" degan salbiy ma'noni beradi.",
+    "Savol: \"How many…?\" (nechta) — sanaladigan ko'plik bilan; \"How much…?\" (qancha) — sanalmaydigan bilan va narx haqida: How much is this?"
+  ],
+  "rules": [
+    "Countable nouns have plurals and can take a / an: a chair, chairs.",
+    "Uncountable nouns have no plural and no a / an: water, advice, information, furniture, news.",
+    "many + plural countable; much + uncountable (mostly in questions and negatives).",
+    "a lot of / lots of + both types, especially in positive sentences.",
+    "a few + plural countable; a little + uncountable (= some, enough).",
+    "few / little without \"a\" = not enough, almost none.",
+    "How many + plural noun? · How much + uncountable noun? · How much is it? (price)"
+  ],
+  "formulas": [
+    { "label": "Countable", "pattern": "many / a few / a lot of + plural noun", "example": "a few friends, many cars" },
+    { "label": "Uncountable", "pattern": "much / a little / a lot of + uncountable noun", "example": "a little money, much time" },
+    { "label": "Questions", "pattern": "How many + plural? · How much + uncountable?", "example": "How much sugar do you take?" },
+    { "label": "Counting uncountables", "pattern": "a piece / a cup / a bottle / a kilo + of + noun", "example": "a piece of advice, two bottles of water" }
+  ],
+  "forms": [],
+  "examples": [
+    { "en": "How many brothers and sisters do you have?", "uz": "Nechta aka-uka, opa-singling bor?" },
+    { "en": "How much water do you drink a day?", "uz": "Kuniga qancha suv ichasiz?" },
+    { "en": "I don't have much free time.", "uz": "Mening bo'sh vaqtim ko'p emas." },
+    { "en": "There are a lot of tourists in Khiva in spring.", "uz": "Bahorda Xivada turistlar ko'p bo'ladi." },
+    { "en": "Can I give you a piece of advice?", "uz": "Sizga bir maslahat bersam bo'ladimi?", "note": "\"advice\" sanalmaydi — \"an advice\" emas." },
+    { "en": "I have a few friends in London.", "uz": "Londonda bir nechta do'stim bor.", "note": "Ijobiy: bor, yetarli." },
+    { "en": "Very few people know the answer.", "uz": "Javobni juda kam odam biladi.", "note": "\"few\" — salbiy ma'no." },
+    { "en": "Add a little salt to the soup.", "uz": "Sho'rvaga biroz tuz qo'shing." }
+  ],
+  "mistakes": [
+    { "wrong": "I need some informations.", "right": "I need some information.", "whyUz": "\"Information\" sanalmaydi, ko'plik shakli yo'q." },
+    { "wrong": "How much books do you have?", "right": "How many books do you have?", "whyUz": "\"Books\" sanaladigan ko'plik — \"how many\"." },
+    { "wrong": "She gave me an advice.", "right": "She gave me some advice. / a piece of advice.", "whyUz": "\"Advice\" sanalmaydi, \"an\" olmaydi." },
+    { "wrong": "I have a little friends.", "right": "I have a few friends.", "whyUz": "\"Friends\" sanaladigan — \"a few\"." },
+    { "wrong": "The news are good.", "right": "The news is good.", "whyUz": "\"News\" -s bilan tugasa ham sanalmaydigan birlik ot: is." }
+  ],
+  "practice": [
+    {
+      "id": "p1", "type": "mc",
+      "prompt": "How ___ money do you need?",
+      "options": [
+        { "text": "many", "why": "\"Money\" sanalmaydi — \"many\" faqat sanaladigan ko'plik bilan." },
+        { "text": "much" },
+        { "text": "lot", "why": "\"How lot\" degan qurilma yo'q." }
+      ],
+      "answer": 1,
+      "explainUz": "Sanalmaydigan ot — How much."
+    },
+    {
+      "id": "p2", "type": "gap",
+      "prompt": "There are only ___ eggs left. Let's buy more.",
+      "answers": ["a few"],
+      "traps": [{ "answer": "a little", "why": "\"Eggs\" sanaladigan ko'plik — a few." }, { "answer": "much", "why": "\"Much\" sanalmaydigan otlar bilan ishlatiladi." }],
+      "explainUz": "Sanaladigan ko'plik — a few (\"only a few\" = faqat bir nechta)."
+    },
+    {
+      "id": "p3", "type": "correct",
+      "prompt": "We bought some new furnitures.",
+      "answers": ["We bought some new furniture."],
+      "explainUz": "\"Furniture\" sanalmaydi, \"-s\" olmaydi."
+    },
+    {
+      "id": "p4", "type": "build",
+      "prompt": "Make a question about quantity.",
+      "cue": "how / students / be / in your group",
+      "answers": ["How many students are there in your group?", "How many students are in your group?"],
+      "traps": [{ "answer": "How much students are there in your group?", "why": "\"Students\" sanaladigan — how many." }],
+      "explainUz": "How many + ko'plik ot + are there…?"
+    },
+    {
+      "id": "p5", "type": "order",
+      "words": ["I", "don't", "have", "much", "time", "today."],
+      "explainUz": "Inkor + sanalmaydigan ot — much."
+    },
+    {
+      "id": "p6", "type": "translate",
+      "uz": "Choyga biroz shakar qo'sh.",
+      "answers": ["Add a little sugar to the tea.", "Put a little sugar in the tea.", "Add some sugar to the tea.", "Put some sugar in the tea."],
+      "hint": "biroz = a little; qo'shmoq = add / put",
+      "explainUz": "Sanalmaydigan ot (sugar) — a little."
+    },
+    {
+      "id": "p7", "type": "error",
+      "parts": ["The", "teacher", "gave", "us", "a", "lot", "of", "homeworks."],
+      "wrong": 7, "fix": "homework",
+      "explainUz": "\"Homework\" sanalmaydi, \"-s\" olmaydi."
+    },
+    {
+      "id": "p8", "type": "mc",
+      "prompt": "\"Is there any coffee?\" \"Yes, there's ___.\"",
+      "options": [
+        { "text": "a little" },
+        { "text": "a few", "why": "\"Coffee\" sanalmaydi — a little." },
+        { "text": "many", "why": "\"Many\" sanaladigan ko'plik bilan ishlatiladi." }
+      ],
+      "answer": 0,
+      "explainUz": "Sanalmaydigan — a little."
+    }
+  ],
+  "assessment": [
+    {
+      "id": "t1", "type": "mc",
+      "prompt": "There isn't ___ traffic today.",
+      "options": [{ "text": "many", "why": "\"Traffic\" sanalmaydi." }, { "text": "much" }, { "text": "a few", "why": "\"A few\" sanaladigan ko'plik bilan." }],
+      "answer": 1,
+      "explainUz": "Inkor + sanalmaydigan — much."
+    },
+    {
+      "id": "t2", "type": "gap",
+      "prompt": "How ___ is this jacket? — It's 300,000 sum.",
+      "answers": ["much"],
+      "traps": [{ "answer": "many", "why": "Narx so'raganda \"How much\" ishlatiladi." }],
+      "explainUz": "Narx: How much is …?"
+    },
+    {
+      "id": "t3", "type": "correct",
+      "prompt": "Can you give me an information about the course?",
+      "answers": ["Can you give me some information about the course?", "Can you give me information about the course?", "Can you give me a piece of information about the course?"],
+      "explainUz": "\"Information\" sanalmaydi — \"an\" bo'lmaydi; \"some\" yoki artikl siz."
+    },
+    {
+      "id": "t4", "type": "build",
+      "prompt": "Write a positive sentence with \"a lot of\".",
+      "cue": "there / people / at the concert",
+      "answers": ["There were a lot of people at the concert.", "There are a lot of people at the concert.", "There were lots of people at the concert.", "There are lots of people at the concert."],
+      "explainUz": "Tasdiq gap — a lot of + ko'plik ot."
+    },
+    {
+      "id": "t5", "type": "order",
+      "words": ["She", "has", "a", "few", "good", "ideas."],
+      "explainUz": "a few + sanaladigan ko'plik."
+    },
+    {
+      "id": "t6", "type": "translate",
+      "uz": "Sizda nechta kitob bor?",
+      "answers": ["How many books do you have?", "How many books have you got?"],
+      "explainUz": "How many + ko'plik ot."
+    },
+    {
+      "id": "t7", "type": "error",
+      "parts": ["The", "news", "are", "very", "surprising."],
+      "wrong": 2, "fix": "is",
+      "explainUz": "\"News\" — sanalmaydigan birlik ot: The news is…"
+    },
+    {
+      "id": "t8", "type": "mc",
+      "prompt": "Which sentence means \"almost no time\"?",
+      "options": [{ "text": "We have little time." }, { "text": "We have a little time.", "why": "\"A little\" — biroz bor (ijobiy)." }, { "text": "We have a lot of time.", "why": "Bu \"ko'p vaqt\" degani." }],
+      "answer": 0,
+      "explainUz": "\"Little\" (a siz) — juda kam, deyarli yo'q."
+    }
+  ]
+}

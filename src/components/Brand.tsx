@@ -1,15 +1,20 @@
-import { AudioLines, Monitor, Moon, Sun } from 'lucide-react';
+import { Monitor, Moon, Sun } from 'lucide-react';
+import logoMark from '@/assets/logo-mark.png';
 import { useTheme, type ThemePreference } from '@/context/ThemeContext';
 
 export function Logo({ subtitle = true }: { subtitle?: boolean }) {
   return (
     <div className="flex items-center gap-2.5">
-      <div className="flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-brand-500 to-brand-700 text-white shadow-glow">
-        <AudioLines className="h-5 w-5" />
-      </div>
+      <img
+        src={logoMark}
+        alt="CEFR Edge"
+        width={40}
+        height={40}
+        className="h-10 w-10 rounded-xl object-cover shadow-glow ring-1 ring-brand-500/30"
+      />
       <div className="leading-tight">
-        <p className="text-sm font-extrabold tracking-tight text-navy-800">
-          SpeakUz <span className="text-brand-600">AI</span>
+        <p className="text-sm font-extrabold uppercase tracking-tight text-navy-800">
+          CEFR <span className="italic text-brand-500">Edge</span>
         </p>
         {subtitle && <p className="text-[11px] text-navy-500">English for Uzbekistan</p>}
       </div>

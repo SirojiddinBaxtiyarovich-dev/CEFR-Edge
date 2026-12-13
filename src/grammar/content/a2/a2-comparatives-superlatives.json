@@ -1,0 +1,172 @@
+{
+  "meta": {
+    "id": "a2-comparatives-superlatives",
+    "level": "A2",
+    "order": 4,
+    "title": "Comparatives and superlatives",
+    "titleUz": "Sifatlarning qiyosiy va orttirma darajasi",
+    "summary": "Narsalarni solishtirish: bigger, more expensive, the best.",
+    "minutes": 20,
+    "tags": ["comparative", "superlative", "-er", "-est", "more", "most", "than", "solishtirish"]
+  },
+  "intro": {
+    "en": "We use comparatives to compare two things (Tashkent is bigger than Samarkand) and superlatives to say that one thing is the most in a group (Tashkent is the biggest city in Uzbekistan).",
+    "uz": "Qiyosiy daraja ikki narsani solishtirish uchun (Toshkent Samarqanddan kattaroq), orttirma daraja esa guruhdagi eng zo'rini aytish uchun ishlatiladi (Toshkent — O'zbekistondagi eng katta shahar)."
+  },
+  "explanationUz": [
+    "O'zbek tilida \"-roq\" va \"eng\" ishlatamiz: katta — kattaroq — eng katta. Ingliz tilida qisqa sifatlarga \"-er\" va \"-est\" qo'shiladi: big — bigger — the biggest. Uzun sifatlar oldidan \"more\" va \"the most\" qo'yiladi: expensive — more expensive — the most expensive.",
+    "Qisqa sifat — bir bo'g'inli (cold, fast, tall). Ikki bo'g'inli va -y bilan tugaganlar -ier / -iest oladi: happy — happier — the happiest, easy — easier. Boshqa ikki va undan ortiq bo'g'inli sifatlar more / most bilan: modern — more modern, beautiful — the most beautiful.",
+    "Yozilish: -e bilan tugasa faqat -r / -st (nice — nicer — nicest); bitta unli + bitta undosh — undosh ikkilanadi (hot — hotter — hottest, big — bigger).",
+    "Qiyosiy darajadan keyin \"than\" (-dan) keladi: \"My car is older than yours.\" Orttirma daraja oldidan odatda \"the\" qo'yiladi: \"the tallest building\". Guruhni ko'rsatishda \"in\" (joy/guruh) yoki \"of\" ishlatiladi: the best student in the class, the best day of my life.",
+    "Noto'g'ri sifatlar: good — better — the best; bad — worse — the worst; far — farther/further — the farthest/furthest. Ikki narsa teng bo'lsa: \"as … as\": \"She is as tall as her brother.\""
+  ],
+  "rules": [
+    "One-syllable adjectives: add -er / -est (cold → colder → the coldest).",
+    "Adjectives ending in consonant + y: -ier / -iest (busy → busier → the busiest).",
+    "Most adjectives with two or more syllables: more / the most (more interesting, the most interesting).",
+    "Spelling: nice → nicer; big → bigger → the biggest.",
+    "Use \"than\" after a comparative; use \"the\" before a superlative.",
+    "Irregular: good → better → the best; bad → worse → the worst; far → further / farther → the furthest / farthest.",
+    "Never use both: not \"more bigger\", not \"the most biggest\"."
+  ],
+  "formulas": [
+    { "label": "Comparative (short)", "pattern": "A + be + adjective-er + than + B", "example": "This bag is cheaper than that one." },
+    { "label": "Comparative (long)", "pattern": "A + be + more + adjective + than + B", "example": "Maths is more difficult than art for me." },
+    { "label": "Superlative", "pattern": "the + adjective-est / the most + adjective (+ in / of …)", "example": "It's the most popular song of the year." },
+    { "label": "Equality", "pattern": "as + adjective + as · not as + adjective + as", "example": "My phone isn't as fast as yours." }
+  ],
+  "forms": [],
+  "examples": [
+    { "en": "Today is hotter than yesterday.", "uz": "Bugun kechagidan issiqroq.", "note": "hot → hotter (t ikkilanadi)" },
+    { "en": "The metro is faster than the bus.", "uz": "Metro avtobusdan tezroq." },
+    { "en": "This exercise is easier than the last one.", "uz": "Bu mashq oldingisidan osonroq.", "note": "easy → easier" },
+    { "en": "A laptop is more expensive than a tablet.", "uz": "Noutbuk planshetdan qimmatroq." },
+    { "en": "Mount Everest is the highest mountain in the world.", "uz": "Everest — dunyodagi eng baland tog'." },
+    { "en": "She is the best student in our group.", "uz": "U guruhimizdagi eng yaxshi talaba.", "note": "good → better → the best" },
+    { "en": "That was the worst film I've ever seen.", "uz": "Bu men ko'rgan eng yomon film edi." },
+    { "en": "My brother is as tall as my father.", "uz": "Akam otam bilan bir xil bo'yli." }
+  ],
+  "mistakes": [
+    { "wrong": "She is more taller than me.", "right": "She is taller than me.", "whyUz": "\"-er\" va \"more\" birga ishlatilmaydi." },
+    { "wrong": "This is the most biggest house.", "right": "This is the biggest house.", "whyUz": "\"-est\" va \"most\" birga ishlatilmaydi." },
+    { "wrong": "My car is gooder than yours.", "right": "My car is better than yours.", "whyUz": "\"Good\" noto'g'ri: better, the best." },
+    { "wrong": "He is taller that his brother.", "right": "He is taller than his brother.", "whyUz": "Solishtirishda \"than\" ishlatiladi, \"that\" emas." },
+    { "wrong": "It's the more expensive hotel in the city.", "right": "It's the most expensive hotel in the city.", "whyUz": "Guruhda eng — orttirma daraja: the most." }
+  ],
+  "practice": [
+    {
+      "id": "p1", "type": "mc",
+      "prompt": "Russia is ___ than Uzbekistan.",
+      "options": [
+        { "text": "bigger" },
+        { "text": "more big", "why": "\"Big\" — qisqa sifat, \"-er\" oladi: bigger." },
+        { "text": "biger", "why": "Bitta unli + bitta undosh: g ikkilanadi — bigger." }
+      ],
+      "answer": 0,
+      "explainUz": "big → bigger (undosh ikkilanadi) + than."
+    },
+    {
+      "id": "p2", "type": "gap",
+      "prompt": "This is ___ (interesting) book I have ever read.",
+      "answers": ["the most interesting"],
+      "traps": [{ "answer": "the interestingest", "why": "Uzun sifatlar \"-est\" olmaydi: the most interesting." }, { "answer": "more interesting", "why": "\"Ever read\" — eng zo'ri haqida, orttirma daraja kerak." }],
+      "explainUz": "Uzun sifat + orttirma: the most + sifat."
+    },
+    {
+      "id": "p3", "type": "correct",
+      "prompt": "My English is more better now.",
+      "answers": ["My English is better now."],
+      "explainUz": "\"Better\" allaqachon qiyosiy daraja, \"more\" kerak emas."
+    },
+    {
+      "id": "p4", "type": "build",
+      "prompt": "Compare the two things.",
+      "cue": "a plane / fast / a train",
+      "answers": ["A plane is faster than a train."],
+      "traps": [{ "answer": "A plane is more fast than a train.", "why": "\"Fast\" qisqa sifat: faster." }],
+      "explainUz": "Qisqa sifat + -er + than."
+    },
+    {
+      "id": "p5", "type": "order",
+      "words": ["It", "is", "the", "coldest", "month", "of", "the", "year."],
+      "explainUz": "the + sifat-est + of the year."
+    },
+    {
+      "id": "p6", "type": "translate",
+      "uz": "Bu ko'ylak o'sha ko'ylakdan arzonroq.",
+      "answers": ["This dress is cheaper than that dress.", "This dress is cheaper than that one.", "This shirt is cheaper than that shirt.", "This shirt is cheaper than that one."],
+      "hint": "ko'ylak = dress / shirt; arzon = cheap",
+      "explainUz": "cheap → cheaper + than."
+    },
+    {
+      "id": "p7", "type": "error",
+      "parts": ["Today", "is", "the", "worse", "day", "of", "my", "life."],
+      "wrong": 3, "fix": "worst",
+      "explainUz": "\"Eng yomon\" — orttirma daraja: the worst."
+    },
+    {
+      "id": "p8", "type": "mc",
+      "prompt": "My sister is ___ my mother. (They are the same height.)",
+      "options": [
+        { "text": "as tall as" },
+        { "text": "taller as", "why": "Teng bo'lsa \"as … as\" ishlatiladi; qiyosiy darajadan keyin \"than\" bo'lardi." },
+        { "text": "as taller as", "why": "\"As … as\" orasida oddiy sifat bo'ladi: as tall as." }
+      ],
+      "answer": 0,
+      "explainUz": "Tenglik: as + oddiy sifat + as."
+    }
+  ],
+  "assessment": [
+    {
+      "id": "t1", "type": "mc",
+      "prompt": "Who is ___ person in your family?",
+      "options": [{ "text": "the oldest" }, { "text": "older", "why": "Guruh ichida eng — orttirma daraja kerak." }, { "text": "the most old", "why": "\"Old\" qisqa sifat: the oldest." }],
+      "answer": 0,
+      "explainUz": "Guruhda eng — the + -est."
+    },
+    {
+      "id": "t2", "type": "gap",
+      "prompt": "Driving is ___ (dangerous) than flying.",
+      "answers": ["more dangerous"],
+      "traps": [{ "answer": "dangerouser", "why": "Uzun sifat: more dangerous." }],
+      "explainUz": "Uzun sifat + than: more + sifat."
+    },
+    {
+      "id": "t3", "type": "correct",
+      "prompt": "Samarkand is more old than Tashkent.",
+      "answers": ["Samarkand is older than Tashkent."],
+      "explainUz": "\"Old\" qisqa sifat: older."
+    },
+    {
+      "id": "t4", "type": "build",
+      "prompt": "Write a superlative sentence.",
+      "cue": "the Nile / long / river / in the world",
+      "answers": ["The Nile is the longest river in the world."],
+      "explainUz": "the + longest + in the world."
+    },
+    {
+      "id": "t5", "type": "order",
+      "words": ["My", "flat", "isn't", "as", "big", "as", "yours."],
+      "explainUz": "not as + sifat + as."
+    },
+    {
+      "id": "t6", "type": "translate",
+      "uz": "U sinfdagi eng yaxshi o'quvchi.",
+      "answers": ["He is the best student in the class.", "She is the best student in the class.", "He is the best pupil in the class.", "She is the best pupil in the class.", "He's the best student in the class.", "She's the best student in the class."],
+      "explainUz": "good → the best; guruh — in the class."
+    },
+    {
+      "id": "t7", "type": "error",
+      "parts": ["This", "test", "was", "easyer", "than", "the", "last", "one."],
+      "wrong": 3, "fix": "easier",
+      "explainUz": "Undosh + y → -ier: easier."
+    },
+    {
+      "id": "t8", "type": "mc",
+      "prompt": "Her cooking is ___ mine.",
+      "options": [{ "text": "better than" }, { "text": "more good than", "why": "\"Good\" noto'g'ri: better." }, { "text": "best than", "why": "\"Best\" — orttirma daraja; \"than\" bilan qiyosiy daraja keladi." }],
+      "answer": 0,
+      "explainUz": "good → better than."
+    }
+  ]
+}

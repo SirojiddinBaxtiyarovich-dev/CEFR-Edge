@@ -1,0 +1,173 @@
+{
+  "meta": {
+    "id": "c1-wishes-regrets",
+    "level": "C1",
+    "order": 5,
+    "title": "Wishes and regrets: wish, if only, would rather, it's time",
+    "titleUz": "Istak va afsus: wish, if only, would rather, it's (high) time",
+    "summary": "Hozirgi va o'tmishdagi istaklar, afsus va boshqalarning harakatlari haqidagi norozilik.",
+    "minutes": 25,
+    "tags": ["wish", "if only", "would rather", "it's time", "regret", "afsus", "istak", "unreal past"]
+  },
+  "intro": {
+    "en": "After wish, if only, would rather and it's time we use past forms to talk about situations that are unreal. I wish I knew the answer (I don't). If only I had listened (I didn't). I'd rather you didn't smoke here. It's time we left.",
+    "uz": "Wish, if only, would rather va it's time dan keyin real bo'lmagan vaziyatlar uchun o'tgan zamon shakllari ishlatiladi. Javobni bilsam edi (bilmayman). Quloq solganimda edi (solmadim). Bu yerda chekmasangiz yaxshi bo'lardi. Ketish vaqti keldi."
+  },
+  "explanationUz": [
+    "\"Wish\" o'zbekchadagi \"…sa edi\" ga to'g'ri keladi, lekin zamon bir qadam orqaga suriladi. Hozirgi holatga istak — wish + Past Simple: \"I wish I had a car\" (mashinam bo'lsa edi — hozir yo'q). \"Be\" bilan rasmiy uslubda \"were\": \"I wish I were taller.\"",
+    "O'tmishdagi afsus — wish + Past Perfect: \"I wish I had studied harder\" (ko'proq o'qiganimda edi — o'qimadim). \"If only\" — \"wish\" ning kuchliroq, his-hayajonli shakli: \"If only I hadn't said that!\"",
+    "Boshqa birovning harakatidan norozilik yoki o'zgarish istagi — wish + would: \"I wish you would stop interrupting me\" (gapimni bo'lishni to'xtatsang edi). \"Would\" odatda o'zingiz haqida ishlatilmaydi (\"I wish I would…\" emas) — o'zingiz haqida \"could\": \"I wish I could come.\"",
+    "\"Would rather\" (afzal ko'rmoq): o'zi haqida — would rather + asl fe'l (I'd rather stay at home); boshqa birov haqida — would rather + kishi + Past Simple (I'd rather you stayed at home — sen uyda qolganingni afzal ko'rardim).",
+    "\"It's time / It's high time / It's about time\" + ega + Past Simple — biror ish allaqachon qilinishi kerak edi degan ma'no: \"It's time we went home.\" \"It's high time you found a job\" (ish topish vaqting allaqachon keldi — tanqid). Shuningdek, \"It's time to go\" (infinitiv) — umumiy ma'noda."
+  ],
+  "rules": [
+    "wish / if only + past simple: a wish about the present (I wish I lived nearer).",
+    "wish / if only + past perfect: a regret about the past (I wish I hadn't lied).",
+    "wish + would: annoyance or a desire for someone else to change (I wish he would call).",
+    "wish + could: ability you would like to have (I wish I could swim).",
+    "would rather + base verb (same subject); would rather + subject + past simple (different subject).",
+    "It's (high / about) time + subject + past simple: something should already be happening.",
+    "Use \"were\" for all persons in formal style: I wish he were here."
+  ],
+  "formulas": [
+    { "label": "Present wish", "pattern": "wish / if only + subject + past simple / were", "example": "I wish I were on holiday." },
+    { "label": "Past regret", "pattern": "wish / if only + subject + had (not) + past participle", "example": "If only we had left earlier!" },
+    { "label": "Annoyance", "pattern": "wish + other person + would (not) + base verb", "example": "I wish the neighbours wouldn't make so much noise." },
+    { "label": "Would rather", "pattern": "would rather + base verb · would rather + person + past simple", "example": "I'd rather you didn't tell her." },
+    { "label": "It's time", "pattern": "It's (high) time + subject + past simple", "example": "It's high time the government acted." }
+  ],
+  "forms": [],
+  "examples": [
+    { "en": "I wish I spoke Arabic.", "uz": "Arabcha gapirsam edi.", "note": "Hozirgi holat: arabcha gapirmayman." },
+    { "en": "I wish I had brought an umbrella.", "uz": "Soyabon olib kelganimda edi.", "note": "O'tmishdagi afsus." },
+    { "en": "If only I hadn't missed that chance!", "uz": "O'sha imkoniyatni qo'ldan boy bermaganimda edi!" },
+    { "en": "I wish you would listen to me for once.", "uz": "Bir marta bo'lsa ham menga quloq solsang edi.", "note": "Norozilik." },
+    { "en": "I wish I could help you, but I can't.", "uz": "Senga yordam bera olsam edi, lekin qo'limdan kelmaydi." },
+    { "en": "I'd rather walk than take the bus.", "uz": "Avtobusga chiqqandan ko'ra piyoda yurishni afzal ko'raman." },
+    { "en": "I'd rather you didn't mention this to anyone.", "uz": "Bu haqda hech kimga aytmasang yaxshi bo'lardi." },
+    { "en": "It's high time you started taking your studies seriously.", "uz": "O'qishingga jiddiy qarashni boshlash vaqti allaqachon keldi." }
+  ],
+  "mistakes": [
+    { "wrong": "I wish I have more money.", "right": "I wish I had more money.", "whyUz": "Hozirgi holatga istak — wish + Past Simple." },
+    { "wrong": "I wish I didn't eat so much yesterday.", "right": "I wish I hadn't eaten so much yesterday.", "whyUz": "O'tmishdagi afsus — wish + Past Perfect." },
+    { "wrong": "I wish I would be taller.", "right": "I wish I were (was) taller.", "whyUz": "O'zi haqida \"would\" ishlatilmaydi; holat uchun Past Simple." },
+    { "wrong": "I'd rather you stay here.", "right": "I'd rather you stayed here.", "whyUz": "Boshqa kishi haqida — would rather + kishi + Past Simple." },
+    { "wrong": "It's time we go home.", "right": "It's time we went home.", "whyUz": "It's time + ega + Past Simple." }
+  ],
+  "practice": [
+    {
+      "id": "p1", "type": "mc",
+      "prompt": "I wish I ___ the answer. It would make this much easier.",
+      "options": [
+        { "text": "know", "why": "\"Wish\" dan keyin hozirgi holat uchun Past Simple: knew." },
+        { "text": "knew" },
+        { "text": "would know", "why": "O'zi haqida \"wish … would\" ishlatilmaydi." }
+      ],
+      "answer": 1,
+      "explainUz": "Hozirgi istak: wish + Past Simple."
+    },
+    {
+      "id": "p2", "type": "gap",
+      "prompt": "If only I ___ (not / sell) my old car. I really need it now.",
+      "answers": ["hadn't sold", "had not sold"],
+      "traps": [{ "answer": "didn't sell", "why": "Sotish o'tmishda bo'lgan — afsus uchun Past Perfect: hadn't sold." }],
+      "explainUz": "O'tmishdagi afsus: if only + Past Perfect."
+    },
+    {
+      "id": "p3", "type": "correct",
+      "prompt": "I'd rather you don't call me so late.",
+      "answers": ["I'd rather you didn't call me so late.", "I would rather you didn't call me so late."],
+      "explainUz": "would rather + kishi + Past Simple: didn't call."
+    },
+    {
+      "id": "p4", "type": "build",
+      "prompt": "Complain about someone's behaviour with \"wish … would\".",
+      "cue": "my brother / stop / borrowing my clothes",
+      "answers": ["I wish my brother would stop borrowing my clothes."],
+      "traps": [{ "answer": "I wish my brother stops borrowing my clothes.", "why": "Norozilik — wish + kishi + would + asl fe'l." }],
+      "explainUz": "wish + kishi + would + asl fe'l."
+    },
+    {
+      "id": "p5", "type": "order",
+      "words": ["It's", "high", "time", "we", "booked", "our", "tickets."],
+      "explainUz": "It's high time + ega + Past Simple."
+    },
+    {
+      "id": "p6", "type": "translate",
+      "uz": "Kecha unga qo'ng'iroq qilganimda edi.",
+      "answers": ["I wish I had called her yesterday.", "I wish I had called him yesterday.", "If only I had called her yesterday.", "If only I had called him yesterday.", "I wish I'd called her yesterday.", "I wish I'd called him yesterday."],
+      "traps": [{ "answer": "I wish I called her yesterday.", "why": "O'tmishdagi afsus — Past Perfect: had called." }],
+      "explainUz": "O'tmish afsusi: wish + had called."
+    },
+    {
+      "id": "p7", "type": "error",
+      "parts": ["I", "wish", "I", "would", "be", "better", "at", "maths."],
+      "wrong": 3, "fix": "were (I wish I were…)",
+      "explainUz": "O'zi haqida holat: I wish I were better at maths."
+    },
+    {
+      "id": "p8", "type": "mc",
+      "prompt": "Which sentence is a regret about the PAST?",
+      "options": [
+        { "text": "I wish I had gone to university." },
+        { "text": "I wish I went to university.", "why": "Bu hozirgi holat haqida (hozir universitetda o'qisam edi)." },
+        { "text": "I wish I could go to university.", "why": "Bu hozirgi/kelajakdagi imkoniyat haqida istak." }
+      ],
+      "answer": 0,
+      "explainUz": "O'tmish afsusi — wish + had + 3-shakl."
+    }
+  ],
+  "assessment": [
+    {
+      "id": "t1", "type": "mc",
+      "prompt": "I wish it ___ raining. I want to go out.",
+      "options": [{ "text": "would stop" }, { "text": "stops", "why": "\"Wish\" dan keyin hozirgi zamon ishlatilmaydi." }, { "text": "had stopped", "why": "Bu o'tmish haqidagi afsus bo'lib qoladi; bu yerda hozirgi o'zgarish istagi." }],
+      "answer": 0,
+      "explainUz": "Biror narsa o'zgarishi istagi — wish + would."
+    },
+    {
+      "id": "t2", "type": "gap",
+      "prompt": "I'd rather ___ (stay) in tonight, if you don't mind.",
+      "answers": ["stay"],
+      "traps": [{ "answer": "stayed", "why": "Ega bir xil (I) — would rather + asl fe'l." }, { "answer": "to stay", "why": "\"Would rather\" dan keyin \"to\" bo'lmaydi." }],
+      "explainUz": "O'zi haqida: would rather + asl fe'l."
+    },
+    {
+      "id": "t3", "type": "correct",
+      "prompt": "It's about time you get a haircut.",
+      "answers": ["It's about time you got a haircut.", "It is about time you got a haircut."],
+      "explainUz": "It's about time + ega + Past Simple: got."
+    },
+    {
+      "id": "t4", "type": "build",
+      "prompt": "Express a present wish.",
+      "cue": "I / live / closer to the sea",
+      "answers": ["I wish I lived closer to the sea.", "If only I lived closer to the sea."],
+      "explainUz": "wish + Past Simple: lived."
+    },
+    {
+      "id": "t5", "type": "order",
+      "words": ["If", "only", "you", "had", "told", "me", "the", "truth!"],
+      "explainUz": "If only + Past Perfect."
+    },
+    {
+      "id": "t6", "type": "translate",
+      "uz": "Sen bu haqda hech kimga aytmasang yaxshi bo'lardi (would rather bilan).",
+      "answers": ["I'd rather you didn't tell anyone about this.", "I would rather you didn't tell anyone about this.", "I'd rather you didn't tell anybody about this.", "I would rather you didn't tell anybody about this."],
+      "explainUz": "would rather + kishi + Past Simple (didn't tell)."
+    },
+    {
+      "id": "t7", "type": "error",
+      "parts": ["I", "wish", "I", "didn't", "shout", "at", "him", "yesterday."],
+      "wrong": 3, "fix": "hadn't shouted",
+      "explainUz": "\"Yesterday\" — o'tmish afsusi: I wish I hadn't shouted."
+    },
+    {
+      "id": "t8", "type": "mc",
+      "prompt": "\"It's high time you found a job.\" The speaker thinks…",
+      "options": [{ "text": "you should have found a job already." }, { "text": "you found a job a long time ago.", "why": "Past Simple bu yerda o'tmishni emas, \"allaqachon bo'lishi kerak edi\" degan ma'noni beradi." }, { "text": "finding a job is not important.", "why": "Ma'no teskari: bu tanqid/undov." }],
+      "answer": 0,
+      "explainUz": "It's high time + Past Simple — kech qolindi, allaqachon qilinishi kerak edi."
+    }
+  ]
+}

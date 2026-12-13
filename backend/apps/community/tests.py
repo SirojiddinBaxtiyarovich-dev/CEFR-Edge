@@ -1,4 +1,4 @@
-"""Gamification, classrooms and Telegram bot tests (Telegram and Gemini are faked)."""
+"""Gamification and Telegram bot tests (Telegram and Gemini are faked)."""
 import os
 from datetime import date, datetime, timedelta
 from unittest import mock
@@ -11,7 +11,7 @@ from accounts.models import User
 from evaluations.models import WritingEvaluation
 from speaking.models import MockExam, SpeakingSession
 from . import progress, telegram_bot
-from .models import Classroom, TelegramChat, TelegramLinkCode
+from .models import TelegramChat, TelegramLinkCode
 
 
 def make_user(name, **kw):
@@ -85,45 +85,6 @@ class CommunityApiTests(TestCase):
         body = self.as_(self.teacher).get('/api/v1/community/leaderboard/').json()
         self.assertEqual([r['name'] for r in body['top']], ['Student', 'Other'])
         self.assertEqual(body['me']['rank'], None)
-
-    def test_class_flow(self):
-        t = self.as_(self.teacher)
-        cls = t.post('/api/v1/community/classes/', {'name': 'IELTS 7+ guruh'}, format='json').json()
-        self.assertEqual(len(cls['code']), 6)
-        # a student joins with the code (case-insensitive)
-        s = self.as_(self.student)
-        r = s.post('/api/v1/community/classes/join/', {'code': cls['code'].lower()}, format='json')
-        self.assertEqual(r.status_code, 200)
-        self.assertIsNone(r.json()['code'])  # students do not see the code
-        self.assertEqual(s.post('/api/v1/community/classes/join/', {'code': 'NOPE00'}, format='json').status_code, 404)
-        # teacher sets homework, student does it
-        t = self.as_(self.teacher)
-        a = t.post(f"/api/v1/community/classes/{cls['id']}/assignments/",
-                   {'title': 'Talk about your city', 'kind': 'speaking', 'dueDate': '2026-12-20'}, format='json')
-        self.assertEqual(a.status_code, 201, a.content)
-        speak(self.student, 90)
-        detail = t.get(f"/api/v1/community/classes/{cls['id']}/").json()
-        self.assertEqual(detail['studentsDetail'][0]['username'], 'student')
-        self.assertEqual(detail['assignments'][0]['doneCount'], 1)
-        # the student sees the homework as done, outsiders get 404
-        sd = self.as_(self.student).get(f"/api/v1/community/classes/{cls['id']}/").json()
-        self.assertTrue(sd['assignments'][0]['done'])
-        self.assertNotIn('studentsDetail', sd)
-        self.assertEqual(self.as_(self.other).get(f"/api/v1/community/classes/{cls['id']}/").status_code, 404)
-        # teacher removes the student
-        r = self.as_(self.teacher).post(f"/api/v1/community/classes/{cls['id']}/remove/", {'username': 'student'}, format='json')
-        self.assertEqual(r.status_code, 204)
-        self.assertEqual(Classroom.objects.get().memberships.count(), 0)
-
-    def test_class_validation(self):
-        t = self.as_(self.teacher)
-        self.assertEqual(t.post('/api/v1/community/classes/', {'name': 'x'}, format='json').status_code, 400)
-        cid = t.post('/api/v1/community/classes/', {'name': 'Group'}, format='json').json()['id']
-        bad = t.post(f'/api/v1/community/classes/{cid}/assignments/', {'title': 'Hi there', 'kind': 'dance'}, format='json')
-        self.assertEqual(bad.status_code, 400)
-        # only the teacher can add homework
-        s = self.as_(self.student).post(f'/api/v1/community/classes/{cid}/assignments/', {'title': 'Hi', 'kind': 'speaking'}, format='json')
-        self.assertEqual(s.status_code, 404)
 
     @mock.patch.dict(os.environ, {'TELEGRAM_BOT_TOKEN': 'x', 'TELEGRAM_BOT_USERNAME': 'SpeakUzBot'})
     def test_telegram_link(self):
@@ -222,3 +183,29 @@ class TelegramBotTests(TestCase):
         self.assertEqual(len(self.api.sent), 1)
         morning = timezone.make_aware(datetime(2026, 12, 10, 8, 0))
         self.assertEqual(telegram_bot.run_due_jobs(self.api, now=morning), 0)  # before reminder hour
+
+
+class VocabularyBoundsTests(TestCase):
+    def test_words_learned_has_an_upper_bound(self):
+        user = User.objects.create_user('vocab1', 'v1@example.com', 'Passw0rd!123')
+        client = APIClient()
+        client.force_authenticate(user)
+        r = client.post('/api/v1/vocabulary/update/', {'level': 'A1', 'words_learned': 10**12}, format='json')
+        self.assertEqual(r.status_code, 400)
+        ok = client.post('/api/v1/vocabulary/update/', {'level': 'A1', 'words_learned': 50}, format='json')
+        self.assertEqual(ok.status_code, 200)
+
+
+class DashboardStatsTests(TestCase):
+    """The dashboard stats live in the community layer but keep their /auth/ URL."""
+
+    def test_stats_are_served_at_the_original_url_and_count_practice(self):
+        user = User.objects.create_user('stats1', 's1@example.com', 'Passw0rd!123')
+        SpeakingSession.objects.create(user=user, topic='t', level='A1', score=80, word_count=20)
+        client = APIClient()
+        client.force_authenticate(user)
+        data = client.get('/api/v1/auth/stats/').json()
+        self.assertEqual(data['speakingSessions'], 1)
+        self.assertEqual(data['avgSpeakingScore'], 80)
+        self.assertEqual(len(data['weekly']), 7)
+        self.assertEqual(APIClient().get('/api/v1/auth/stats/').status_code, 401)

@@ -1,3 +1,4 @@
+import '@/services/storageMigration'; // must run before anything reads storage
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import App from './App.tsx';

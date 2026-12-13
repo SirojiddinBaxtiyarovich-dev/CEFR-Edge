@@ -1,0 +1,196 @@
+{
+  "meta": {
+    "id": "a2-present-continuous",
+    "level": "A2",
+    "order": 1,
+    "title": "Present Continuous vs Present Simple",
+    "titleUz": "Hozirgi davomli zamon va hozirgi oddiy zamon",
+    "summary": "Hozir bo'layotgan ishlar va odatlar o'rtasidagi farq.",
+    "minutes": 20,
+    "tags": ["present continuous", "present simple", "-ing", "now", "hozir", "davomli"]
+  },
+  "intro": {
+    "en": "We use the Present Continuous (am / is / are + -ing) for actions happening now or around now. We use the Present Simple for habits and facts. Compare: I usually drink tea, but today I'm drinking coffee.",
+    "uz": "Present Continuous (am / is / are + -ing) hozir yoki shu kunlarda bo'layotgan ishlar uchun ishlatiladi. Present Simple esa odatlar va faktlar uchun. Solishtiring: Men odatda choy ichaman, lekin bugun qahva ichyapman."
+  },
+  "explanationUz": [
+    "O'zbek tilidagi \"-yapman, -yapti\" qo'shimchalari ko'pincha Present Continuous'ga to'g'ri keladi: \"Men kitob o'qiyapman\" — \"I am reading a book\". Bu zamon \"to be\" (am/is/are) va fe'lning \"-ing\" shaklidan yasaladi.",
+    "Present Continuous ishlatiladigan holatlar: (1) aynan hozir bo'layotgan ish — \"Look! It's raining\"; (2) shu kunlarda, vaqtincha bo'layotgan ish — \"I'm learning to drive this month\"; (3) aniq rejalashtirilgan kelajak — \"We're flying to Istanbul on Friday\".",
+    "Present Simple esa odat, jadval va doimiy holatlar uchun: \"I work in a bank\" (doimiy ish), \"I'm working from home this week\" (vaqtincha). Signal so'zlar: now, at the moment, today, this week, Look!, Listen! → Continuous; always, usually, every day, often → Simple.",
+    "Ba'zi fe'llar holat bildiradi va odatda Continuous'da ishlatilmaydi: like, love, hate, want, need, know, understand, believe, remember, belong, own. \"I know the answer\" deymiz, \"I'm knowing\" emas.",
+    "-ing yozilishi: ko'p fe'llarga shunchaki -ing (read → reading); oxiridagi -e tushadi (write → writing); bitta unli + bitta undosh bilan tugagan qisqa fe'llarda undosh ikkilanadi (run → running, sit → sitting); -ie → -ying (lie → lying)."
+  ],
+  "rules": [
+    "Present Continuous = am / is / are + verb-ing.",
+    "Use it for actions happening now, temporary situations, and fixed future arrangements.",
+    "Use the Present Simple for habits, routines, permanent situations and facts.",
+    "Stative verbs (know, like, want, need, understand, believe, belong) are not normally used in the continuous.",
+    "Spelling: write → writing; run → running; lie → lying.",
+    "Negative: am not / isn't / aren't + -ing. Question: Am / Is / Are + subject + -ing?"
+  ],
+  "formulas": [
+    { "label": "Positive", "pattern": "Subject + am / is / are + verb-ing", "example": "She is cooking dinner." },
+    { "label": "Negative", "pattern": "Subject + am not / isn't / aren't + verb-ing", "example": "They aren't listening." },
+    { "label": "Question", "pattern": "Am / Is / Are + subject + verb-ing?", "example": "Are you studying now?" },
+    { "label": "Simple vs Continuous", "pattern": "habit → Present Simple · now / temporary → Present Continuous", "example": "He usually walks, but today he is taking a taxi." }
+  ],
+  "forms": [
+    {
+      "kind": "positive", "label": "Positive",
+      "pattern": "I'm working · she's working · they're working",
+      "examples": [
+        { "en": "I'm waiting for the bus.", "uz": "Men avtobus kutyapman." },
+        { "en": "The children are playing outside.", "uz": "Bolalar tashqarida o'ynashyapti." }
+      ]
+    },
+    {
+      "kind": "negative", "label": "Negative",
+      "pattern": "I'm not working · he isn't working · we aren't working",
+      "examples": [
+        { "en": "She isn't sleeping. She's reading.", "uz": "U uxlamayapti. U kitob o'qiyapti." },
+        { "en": "We aren't watching this film.", "uz": "Biz bu filmni ko'rmayapmiz." }
+      ]
+    },
+    {
+      "kind": "question", "label": "Question",
+      "pattern": "Are you working? · What is he doing?",
+      "examples": [
+        { "en": "Is it raining?", "uz": "Yomg'ir yog'yaptimi?" },
+        { "en": "What are you doing?", "uz": "Nima qilyapsan?" }
+      ]
+    }
+  ],
+  "examples": [
+    { "en": "Listen! Someone is singing.", "uz": "Quloq sol! Kimdir qo'shiq aytyapti." },
+    { "en": "I'm staying with my aunt this week.", "uz": "Bu hafta xolamnikida turibman.", "note": "Vaqtincha holat." },
+    { "en": "She works in a hospital, but today she's working at home.", "uz": "U kasalxonada ishlaydi, lekin bugun uyda ishlayapti." },
+    { "en": "We're having a party on Saturday.", "uz": "Shanba kuni bizda ziyofat bo'ladi.", "note": "Aniq reja — kelajak ma'nosi." },
+    { "en": "I don't understand this word.", "uz": "Men bu so'zni tushunmayapman.", "note": "\"Understand\" — holat fe'li, Continuous'da ishlatilmaydi." },
+    { "en": "Why are you laughing?", "uz": "Nega kulyapsan?" },
+    { "en": "The population of the city is growing.", "uz": "Shahar aholisi o'syapti.", "note": "O'zgarayotgan holat." },
+    { "en": "He always gets up early.", "uz": "U doim erta turadi." }
+  ],
+  "mistakes": [
+    { "wrong": "I reading a book now.", "right": "I am reading a book now.", "whyUz": "Present Continuous'da \"am/is/are\" tushib qolmasligi kerak." },
+    { "wrong": "I am knowing the answer.", "right": "I know the answer.", "whyUz": "\"Know\" — holat fe'li, Continuous'da ishlatilmaydi." },
+    { "wrong": "Look! It rains.", "right": "Look! It's raining.", "whyUz": "\"Look!\" — hozir bo'layotgan ish, Present Continuous kerak." },
+    { "wrong": "She is go to school every day.", "right": "She goes to school every day.", "whyUz": "\"Every day\" — odat, Present Simple ishlatiladi." },
+    { "wrong": "He is runing.", "right": "He is running.", "whyUz": "Bitta unli + bitta undosh bilan tugagan qisqa fe'lda undosh ikkilanadi: running." }
+  ],
+  "practice": [
+    {
+      "id": "p1", "type": "mc",
+      "prompt": "Be quiet! The baby ___.",
+      "options": [
+        { "text": "sleeps", "why": "Bu odat haqida emas: chaqaloq aynan hozir uxlayapti." },
+        { "text": "is sleeping" },
+        { "text": "sleeping", "why": "\"Is\" tushib qolgan: Continuous = is + -ing." }
+      ],
+      "answer": 1,
+      "explainUz": "\"Be quiet!\" — hozirgi holat: is sleeping."
+    },
+    {
+      "id": "p2", "type": "gap",
+      "prompt": "I ___ (not / like) horror films.",
+      "answers": ["don't like", "do not like"],
+      "traps": [{ "answer": "am not liking", "why": "\"Like\" — holat fe'li, Continuous'da ishlatilmaydi." }],
+      "explainUz": "Holat fe'llari (like, want, know) Present Simple'da qoladi."
+    },
+    {
+      "id": "p3", "type": "correct",
+      "prompt": "What you are doing?",
+      "answers": ["What are you doing?"],
+      "explainUz": "Savolda \"are\" egadan oldin keladi: What + are + you + doing?"
+    },
+    {
+      "id": "p4", "type": "build",
+      "prompt": "Make a sentence in the Present Continuous.",
+      "cue": "they / sit / in the garden",
+      "answers": ["They are sitting in the garden.", "They're sitting in the garden."],
+      "traps": [{ "answer": "They are siting in the garden.", "why": "\"Sit\" da undosh ikkilanadi: sitting." }],
+      "explainUz": "They + are + sitting (sit → sitting)."
+    },
+    {
+      "id": "p5", "type": "order",
+      "words": ["Is", "your", "brother", "working", "today?"],
+      "explainUz": "Savol: Is + ega + -ing?"
+    },
+    {
+      "id": "p6", "type": "translate",
+      "uz": "Hozir yomg'ir yog'yapti.",
+      "answers": ["It is raining now.", "It's raining now.", "It is raining at the moment.", "It's raining at the moment."],
+      "traps": [{ "answer": "It rains now.", "why": "\"Hozir\" — aynan shu daqiqa, Present Continuous kerak." }],
+      "explainUz": "Hozir bo'layotgan ish: It is raining."
+    },
+    {
+      "id": "p7", "type": "error",
+      "parts": ["She", "is", "wanting", "a", "new", "phone."],
+      "wrong": 2, "fix": "wants (She wants)",
+      "explainUz": "\"Want\" — holat fe'li: She wants a new phone."
+    },
+    {
+      "id": "p8", "type": "mc",
+      "prompt": "My father usually ___ by car, but this week he's taking the metro.",
+      "options": [
+        { "text": "goes" },
+        { "text": "is going", "why": "\"Usually\" — odat, shuning uchun Present Simple." },
+        { "text": "go", "why": "\"My father\" = he: fe'lga \"-es\" kerak (goes)." }
+      ],
+      "answer": 0,
+      "explainUz": "Odat — Present Simple (goes); vaqtincha holat — Continuous (is taking)."
+    }
+  ],
+  "assessment": [
+    {
+      "id": "t1", "type": "mc",
+      "prompt": "Water ___ at 0 °C.",
+      "options": [{ "text": "is freezing", "why": "Bu doimiy ilmiy fakt, hozirgi jarayon emas." }, { "text": "freezes" }, { "text": "freezing", "why": "Fe'l to'liq emas, va fakt uchun Present Simple kerak." }],
+      "answer": 1,
+      "explainUz": "Faktlar — Present Simple."
+    },
+    {
+      "id": "t2", "type": "gap",
+      "prompt": "Look! The bus ___ (come).",
+      "answers": ["is coming", "'s coming"],
+      "traps": [{ "answer": "comes", "why": "\"Look!\" hozirgi daqiqani bildiradi — Continuous kerak." }, { "answer": "is comeing", "why": "\"-e\" bilan tugagan fe'lda e tushadi: coming." }],
+      "explainUz": "Hozir: is coming (come → coming)."
+    },
+    {
+      "id": "t3", "type": "correct",
+      "prompt": "I am needing some help.",
+      "answers": ["I need some help."],
+      "explainUz": "\"Need\" — holat fe'li, Present Simple'da: I need."
+    },
+    {
+      "id": "t4", "type": "build",
+      "prompt": "Make a negative sentence in the Present Continuous.",
+      "cue": "he / listen / to the teacher",
+      "answers": ["He isn't listening to the teacher.", "He is not listening to the teacher.", "He's not listening to the teacher."],
+      "explainUz": "He + isn't + listening."
+    },
+    {
+      "id": "t5", "type": "order",
+      "words": ["We", "are", "flying", "to", "Dubai", "on", "Monday."],
+      "explainUz": "Aniq rejalashtirilgan kelajak — Present Continuous."
+    },
+    {
+      "id": "t6", "type": "translate",
+      "uz": "Sen nima qilyapsan?",
+      "answers": ["What are you doing?"],
+      "explainUz": "What + are + you + doing?"
+    },
+    {
+      "id": "t7", "type": "error",
+      "parts": ["They", "are", "playing", "football", "every", "Sunday."],
+      "wrong": 1, "fix": "play (They play)",
+      "explainUz": "\"Every Sunday\" — odat, Present Simple: They play football every Sunday."
+    },
+    {
+      "id": "t8", "type": "mc",
+      "prompt": "Choose the correct spelling.",
+      "options": [{ "text": "swiming", "why": "\"Swim\" — bitta unli + bitta undosh: m ikkilanadi." }, { "text": "swimming" }, { "text": "swimeing", "why": "\"Swim\" e bilan tugamaydi; m ikkilanadi." }],
+      "answer": 1,
+      "explainUz": "swim → swimming (undosh ikkilanadi)."
+    }
+  ]
+}

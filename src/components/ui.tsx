@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react';
 import { AlertTriangle } from 'lucide-react';
+import { SeasonIcon, useSeason } from '@/seasons';
 
 export function Card({ children, className = '' }: { children: ReactNode; className?: string }) {
   return <div className={`card p-5 ${className}`}>{children}</div>;
@@ -90,8 +91,10 @@ export function Spinner({ className = '' }: { className?: string }) {
 }
 
 export function EmptyState({ title, hint }: { title: string; hint?: string }) {
+  const { season } = useSeason();
   return (
     <div className="rounded-xl border border-dashed border-navy-100 bg-navy-50/40 p-8 text-center">
+      <SeasonIcon season={season} className="season-empty-icon mx-auto mb-3 h-7 w-7" />
       <p className="text-sm font-semibold text-navy-700">{title}</p>
       {hint && <p className="mt-1 text-xs text-navy-500">{hint}</p>}
     </div>

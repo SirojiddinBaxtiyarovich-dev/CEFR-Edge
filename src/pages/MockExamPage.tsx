@@ -25,6 +25,7 @@ import { speak, stopSpeaking } from '@/services/tts';
 import { makeShareCard, shareOrDownload } from '@/services/shareCard';
 import { useAuth } from '@/context/AuthContext';
 import { Confetti } from '@/components/Confetti';
+import { useExamFocus } from '@/seasons';
 
 // ---------------------------------------------------------------------------
 // Exam steps
@@ -88,6 +89,7 @@ export function MockExamPage() {
   const [report, setReport] = useState<MockExamReport | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [starting, setStarting] = useState(false);
+  useExamFocus(stage === 'running'); // seasonal motion pauses during the timed exam
 
   const start = async () => {
     setStarting(true);
@@ -533,8 +535,8 @@ function Report({ report, answers, onRestart }: { report: MockExamReport; answer
   const share = async () => {
     setSharing(true);
     try {
-      const blob = await makeShareCard(report, user?.name || 'SpeakUz learner');
-      await shareOrDownload(blob, `speakuz-band-${report.band.toFixed(1)}.png`);
+      const blob = await makeShareCard(report, user?.name || 'CEFR Edge learner');
+      await shareOrDownload(blob, `cefr-edge-band-${report.band.toFixed(1)}.png`);
     } finally {
       setSharing(false);
     }

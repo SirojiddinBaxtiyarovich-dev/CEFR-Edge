@@ -8,6 +8,7 @@ import { SKILL_LABEL } from '@/components/mock/utils';
 import { SpeakingRunner } from '@/components/mock/SpeakingRunner';
 import { WritingRunner } from '@/components/mock/WritingRunner';
 import { useAuth } from '@/context/AuthContext';
+import { useExamFocus } from '@/seasons';
 import { ApiError } from '@/services/api';
 import {
   isPending,
@@ -37,6 +38,7 @@ export function LevelsPage() {
   const [overview, setOverview] = useState<LevelOverview | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [view, setView] = useState<View>({ name: 'overview' });
+  useExamFocus(view.name === 'run'); // seasonal motion pauses while a level exam is running
   const [busy, setBusy] = useState<Skill | null>(null);
   const levelRef = useRef<number | null>(null);
 

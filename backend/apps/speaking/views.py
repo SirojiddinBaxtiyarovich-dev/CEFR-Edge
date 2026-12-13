@@ -5,6 +5,7 @@ from rest_framework.permissions import AllowAny, IsAuthenticated
 from rest_framework.response import Response
 from rest_framework.throttling import ScopedRateThrottle
 
+from ai_engine.throttles import AI_THROTTLES
 from ai_engine.services import AIServiceError, GeminiService
 from ai_engine.views import ai_failure, parse_speaking_request
 from .mock_bank import build_exam
@@ -15,6 +16,7 @@ gemini = GeminiService()
 
 @api_view(['POST'])
 @permission_classes([AllowAny])
+@throttle_classes(AI_THROTTLES)
 def submit_speaking(request):
     """Submit speaking practice and get AI feedback.
 

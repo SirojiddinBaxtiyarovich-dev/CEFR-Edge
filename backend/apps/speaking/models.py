@@ -1,12 +1,12 @@
 """Speaking session model - tracks user progress."""
 from django.db import models
-from accounts.models import User
+from django.conf import settings
 
 
 class SpeakingSession(models.Model):
     """Model for tracking speaking practice sessions."""
     user = models.ForeignKey(
-        User,
+        settings.AUTH_USER_MODEL,
         on_delete=models.CASCADE,
         related_name='speaking_sessions',
     )
@@ -29,7 +29,7 @@ class SpeakingSession(models.Model):
 
 class MockExam(models.Model):
     """A finished speaking mock exam with the AI examiner's report."""
-    user = models.ForeignKey(User, on_delete=models.CASCADE, related_name='mock_exams')
+    user = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.CASCADE, related_name='mock_exams')
     band = models.DecimalField('IELTS band', max_digits=2, decimal_places=1)
     cefr_level = models.CharField('CEFR', max_length=2)
     fluency = models.DecimalField(max_digits=2, decimal_places=1)

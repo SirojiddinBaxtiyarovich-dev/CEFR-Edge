@@ -1,7 +1,8 @@
-import { useCallback, useEffect, useState } from 'react';
-import { Loader2, Menu } from 'lucide-react';
+import { lazy, Suspense, useCallback, useEffect, useState } from 'react';
+import { Menu } from 'lucide-react';
 import { AuthProvider, useAuth } from '@/context/AuthContext';
 import { ThemeProvider } from '@/context/ThemeContext';
+import { SeasonProvider, SeasonalBackdrop, SeasonalLoader } from '@/seasons';
 import { Sidebar } from '@/components/Sidebar';
 import { Logo, ThemeToggle } from '@/components/Brand';
 import type { PageKey } from '@/types';
@@ -9,21 +10,27 @@ import { LandingPage } from '@/pages/LandingPage';
 import { AuthPage, type AuthMode } from '@/pages/AuthPage';
 import { DashboardPage } from '@/pages/DashboardPage';
 import { SpeakingPage } from '@/pages/SpeakingPage';
+import { LevelsPage } from '@/pages/LevelsPage';
 import { MockExamPage } from '@/pages/MockExamPage';
 import { LeaderboardPage } from '@/pages/LeaderboardPage';
-import { ClassesPage } from '@/pages/ClassesPage';
 import { PronunciationPage } from '@/pages/PronunciationPage';
 import { WritingPage } from '@/pages/WritingPage';
 import { CefrPage } from '@/pages/CefrPage';
 import { ProgressPage } from '@/pages/ProgressPage';
 import { SettingsPage } from '@/pages/SettingsPage';
+import { Spinner } from '@/components/ui';
+
+// The Academy carries the lesson catalogue: load it only when it is opened
+const GrammarPage = lazy(() => import('@/pages/GrammarPage').then((m) => ({ default: m.GrammarPage })));
 
 // Hash routes (#/dashboard, #/login …) keep the page on reload and work on GitHub Pages
 type Route = PageKey | 'login' | 'register';
-const APP_PAGES: PageKey[] = ['dashboard', 'speaking', 'exam', 'leaderboard', 'classes', 'pronunciation', 'writing', 'cefr', 'progress', 'settings'];
+const APP_PAGES: PageKey[] = ['dashboard', 'speaking', 'exam', 'leaderboard', 'pronunciation', 'writing', 'cefr', 'progress', 'levels', 'grammar', 'settings'];
 
 function readRoute(): Route {
   const r = window.location.hash.replace(/^#\/?/, '');
+  // #/grammar/<lesson-id> is a lesson inside the Grammar Academy
+  if (/^grammar\/[a-z0-9-]+$/.test(r)) return 'grammar';
   if (r === 'login' || r === 'register' || (APP_PAGES as string[]).includes(r)) return r as Route;
   return 'landing';
 }
@@ -53,6 +60,12 @@ function Shell() {
   const [route, navigate] = useHashRoute();
   const [drawerOpen, setDrawerOpen] = useState(false);
 
+  // Which kind of screen is showing, so the seasonal backdrop can veil it appropriately
+  const view = route === 'login' || route === 'register' ? 'auth' : route === 'landing' || !user ? 'landing' : 'app';
+  useEffect(() => {
+    document.documentElement.dataset.view = view;
+  }, [view]);
+
   // Leaving the app (logout / session expiry) returns to the landing page
   useEffect(() => {
     if (!loading && !user && (APP_PAGES as string[]).includes(route)) navigate('landing');
@@ -60,8 +73,8 @@ function Shell() {
 
   if (loading) {
     return (
-      <div className="flex h-screen items-center justify-center bg-canvas">
-        <Loader2 className="h-6 w-6 animate-spin text-brand-600" />
+      <div className="season-root flex h-screen items-center justify-center bg-canvas">
+        <SeasonalLoader />
       </div>
     );
   }
@@ -104,10 +117,10 @@ function Shell() {
   };
 
   return (
-    <div className="flex h-screen w-full overflow-hidden bg-canvas print:block print:h-auto print:overflow-visible">
+    <div className="season-root flex h-screen w-full overflow-hidden bg-canvas print:block print:h-auto print:overflow-visible">
       <Sidebar current={route} onNavigate={go} open={drawerOpen} onClose={() => setDrawerOpen(false)} />
       <div className="flex min-w-0 flex-1 flex-col">
-        <header className="flex items-center justify-between border-b border-navy-100 bg-surface px-4 py-3 lg:hidden print:hidden">
+        <header className="app-chrome season-glass flex items-center justify-between border-b border-navy-100 bg-surface px-4 py-3 lg:hidden print:hidden">
           <button onClick={() => setDrawerOpen(true)} aria-label="Open menu" className="flex h-9 w-9 items-center justify-center rounded-xl border border-navy-100 text-navy-600">
             <Menu className="h-4 w-4" />
           </button>
@@ -120,10 +133,15 @@ function Shell() {
             {route === 'speaking' && <SpeakingPage />}
             {route === 'exam' && <MockExamPage />}
             {route === 'leaderboard' && <LeaderboardPage />}
-            {route === 'classes' && <ClassesPage onNavigate={go} />}
             {route === 'pronunciation' && <PronunciationPage />}
             {route === 'writing' && <WritingPage />}
             {route === 'cefr' && <CefrPage />}
+            {route === 'levels' && <LevelsPage />}
+            {route === 'grammar' && (
+              <Suspense fallback={<div className="flex justify-center py-20"><Spinner className="h-6 w-6" /></div>}>
+                <GrammarPage />
+              </Suspense>
+            )}
             {route === 'progress' && <ProgressPage onNavigate={go} />}
             {route === 'settings' && <SettingsPage />}
           </div>
@@ -136,9 +154,14 @@ function Shell() {
 export default function App() {
   return (
     <ThemeProvider>
-      <AuthProvider>
-        <Shell />
-      </AuthProvider>
+      <SeasonProvider>
+        <SeasonalBackdrop />
+        <div className="season-app h-full">
+          <AuthProvider>
+            <Shell />
+          </AuthProvider>
+        </div>
+      </SeasonProvider>
     </ThemeProvider>
   );
 }

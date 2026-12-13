@@ -1,0 +1,208 @@
+{
+  "meta": {
+    "id": "a1-present-simple",
+    "level": "A1",
+    "order": 2,
+    "title": "Present Simple",
+    "titleUz": "Hozirgi oddiy zamon (Present Simple)",
+    "summary": "Odatlar, kundalik ishlar va doimiy haqiqatlar haqida gapirish.",
+    "minutes": 20,
+    "tags": ["present simple", "hozirgi zamon", "do", "does", "habits", "routine", "-s"]
+  },
+  "intro": {
+    "en": "We use the Present Simple for habits, routines, facts that are always true and permanent situations: I drink tea every morning. Water boils at 100 °C.",
+    "uz": "Present Simple odatlar, kundalik ishlar, har doim to'g'ri bo'lgan faktlar va doimiy holatlar uchun ishlatiladi: Men har kuni ertalab choy ichaman. Suv 100 darajada qaynaydi."
+  },
+  "explanationUz": [
+    "Present Simple — \"odatda nima qilamiz\" degan savolga javob beradigan zamon. U hozir aynan shu daqiqada bo'layotgan ishni emas, umuman, muntazam bo'ladigan ishni bildiradi: \"I work in a bank\" — men bankda ishlayman (bu mening doimiy ishim).",
+    "Eng muhim qoida: \"he, she, it\" (va bitta odam yoki narsa) bilan fe'lga \"-s\" yoki \"-es\" qo'shiladi: I work → she works, I watch → he watches. Boshqa egalar (I, you, we, they) bilan fe'l o'zgarmaydi.",
+    "Inkor va savol uchun yordamchi fe'l kerak: \"do\" yoki \"does\". \"He, she, it\" bilan \"does\" ishlatiladi va asosiy fe'l \"-s\" ni yo'qotadi: She works → She doesn't work → Does she work? \"Does\" ning o'zida \"-s\" bor, shuning uchun fe'lda ikkinchi marta \"-s\" bo'lmaydi.",
+    "Bu zamon ko'pincha always, usually, often, sometimes, never, every day kabi so'zlar bilan keladi. Always, usually, often, sometimes, never asosiy fe'ldan oldin, lekin \"to be\" dan keyin turadi: \"I often read\", \"She is always late\"."
+  ],
+  "rules": [
+    "Use the base form of the verb with I, you, we, they: I live, they play.",
+    "With he, she, it add -s: works, lives. Add -es after -s, -ss, -sh, -ch, -x, -o: watches, goes, does, fixes.",
+    "Consonant + y → -ies: study → studies. Vowel + y → just -s: play → plays.",
+    "Irregular: have → has (he has).",
+    "Negative: do not (don't) / does not (doesn't) + base verb. After does/doesn't the verb has NO -s.",
+    "Question: Do / Does + subject + base verb? Short answers: Yes, I do. / No, she doesn't.",
+    "Adverbs of frequency (always, usually, often, sometimes, never) go before the main verb but after \"be\"."
+  ],
+  "formulas": [
+    { "label": "Positive", "pattern": "I / you / we / they + verb · he / she / it + verb-s", "example": "They live in Andijan. He lives in Fergana." },
+    { "label": "Negative", "pattern": "Subject + don't / doesn't + base verb", "example": "She doesn't eat meat." },
+    { "label": "Question", "pattern": "Do / Does + subject + base verb?", "example": "Does your brother play chess?" },
+    { "label": "Wh- question", "pattern": "Wh-word + do / does + subject + base verb?", "example": "Where do you work?" }
+  ],
+  "forms": [
+    {
+      "kind": "positive", "label": "Positive",
+      "pattern": "I work · she works · they work",
+      "examples": [
+        { "en": "I get up at seven o'clock.", "uz": "Men soat yettida turaman." },
+        { "en": "My father drives a taxi.", "uz": "Otam taksi haydaydi." }
+      ]
+    },
+    {
+      "kind": "negative", "label": "Negative",
+      "pattern": "I don't work · she doesn't work",
+      "examples": [
+        { "en": "We don't watch TV in the morning.", "uz": "Biz ertalab televizor ko'rmaymiz." },
+        { "en": "He doesn't like coffee.", "uz": "U qahvani yoqtirmaydi." }
+      ]
+    },
+    {
+      "kind": "question", "label": "Question",
+      "pattern": "Do you work? · Does she work?",
+      "examples": [
+        { "en": "Do you speak Russian?", "uz": "Siz ruscha gapirasizmi?" },
+        { "en": "What time does the shop open?", "uz": "Do'kon soat nechada ochiladi?" }
+      ]
+    },
+    {
+      "kind": "short-answer", "label": "Short answers",
+      "pattern": "Yes, I do. / No, I don't. · Yes, he does. / No, he doesn't.",
+      "examples": [
+        { "en": "Do they live here? — Yes, they do.", "uz": "Ular shu yerda yashaydimi? — Ha." },
+        { "en": "Does she work on Sundays? — No, she doesn't.", "uz": "U yakshanba kunlari ishlaydimi? — Yo'q." }
+      ]
+    }
+  ],
+  "examples": [
+    { "en": "I usually walk to school.", "uz": "Men odatda maktabga piyoda boraman." },
+    { "en": "My sister studies medicine.", "uz": "Singlim tibbiyotni o'qiydi.", "note": "study → studies (undosh + y → -ies)" },
+    { "en": "The sun rises in the east.", "uz": "Quyosh sharqdan chiqadi.", "note": "Doimiy haqiqat." },
+    { "en": "We have English lessons on Mondays.", "uz": "Dushanba kunlari bizda ingliz tili darsi bor." },
+    { "en": "He never eats breakfast.", "uz": "U hech qachon nonushta qilmaydi.", "note": "\"never\" o'zi inkor ma'noda, \"doesn't\" kerak emas." },
+    { "en": "Does your mother cook plov on Fridays?", "uz": "Onangiz juma kunlari palov pishiradimi?" },
+    { "en": "They don't go to the gym.", "uz": "Ular sport zaliga bormaydi." },
+    { "en": "What do you do?", "uz": "Siz nima ish qilasiz?", "note": "Kasb haqida savol." }
+  ],
+  "mistakes": [
+    { "wrong": "She work in a hospital.", "right": "She works in a hospital.", "whyUz": "\"She\" bilan fe'lga \"-s\" qo'shiladi." },
+    { "wrong": "He doesn't works.", "right": "He doesn't work.", "whyUz": "\"Does/doesn't\" dan keyin fe'l asl shaklda bo'ladi; \"-s\" faqat bir marta, \"does\" da turadi." },
+    { "wrong": "Do she like music?", "right": "Does she like music?", "whyUz": "\"She\" bilan savolda \"does\" ishlatiladi." },
+    { "wrong": "I am work every day.", "right": "I work every day.", "whyUz": "Present Simple'da asosiy fe'l bilan \"am/is/are\" ishlatilmaydi." },
+    { "wrong": "She goes always to bed late.", "right": "She always goes to bed late.", "whyUz": "\"Always, usually, often\" asosiy fe'ldan oldin turadi." }
+  ],
+  "practice": [
+    {
+      "id": "p1", "type": "mc",
+      "prompt": "My uncle ___ in Tashkent.",
+      "options": [
+        { "text": "live", "why": "\"My uncle\" = \"he\": uchinchi shaxs birlikda fe'lga \"-s\" kerak." },
+        { "text": "lives" },
+        { "text": "is live", "why": "Present Simple'da \"is\" va asosiy fe'l birga ishlatilmaydi." }
+      ],
+      "answer": 1,
+      "explainUz": "\"He/she/it\" bilan fe'l \"-s\" oladi: live → lives."
+    },
+    {
+      "id": "p2", "type": "gap",
+      "prompt": "___ you like football?",
+      "answers": ["Do"],
+      "traps": [
+        { "answer": "Does", "why": "\"Does\" faqat he/she/it bilan. \"You\" bilan \"do\" ishlatiladi." },
+        { "answer": "Are", "why": "\"Like\" — asosiy fe'l, unga savol \"do\" bilan tuziladi, \"are\" bilan emas." }
+      ],
+      "explainUz": "Savol: Do + you + asosiy fe'l?"
+    },
+    {
+      "id": "p3", "type": "correct",
+      "prompt": "She don't speak English.",
+      "answers": ["She doesn't speak English.", "She does not speak English."],
+      "explainUz": "\"She\" bilan inkorda \"doesn't\" ishlatiladi, \"don't\" emas."
+    },
+    {
+      "id": "p4", "type": "build",
+      "prompt": "Make a negative sentence.",
+      "cue": "my brother / play / computer games",
+      "answers": ["My brother doesn't play computer games.", "My brother does not play computer games."],
+      "traps": [{ "answer": "My brother doesn't plays computer games.", "why": "\"Doesn't\" dan keyin fe'l \"-s\" siz: play." }],
+      "explainUz": "He/she/it + doesn't + asl fe'l: \"doesn't play\"."
+    },
+    {
+      "id": "p5", "type": "order",
+      "words": ["She", "usually", "drinks", "green", "tea."],
+      "explainUz": "Chastota ravishi (usually) asosiy fe'ldan oldin turadi."
+    },
+    {
+      "id": "p6", "type": "translate",
+      "uz": "U har kuni ishlaydi.",
+      "answers": ["He works every day.", "She works every day."],
+      "hint": "U = he yoki she; har kuni = every day",
+      "traps": [{ "answer": "He work every day.", "why": "\"He\" bilan fe'lga \"-s\" qo'shilishi kerak: works." }],
+      "explainUz": "Uchinchi shaxs birlik: works. \"Every day\" odatda gap oxirida."
+    },
+    {
+      "id": "p7", "type": "error",
+      "parts": ["Does", "your", "sister", "studies", "French?"],
+      "wrong": 3, "fix": "study",
+      "explainUz": "Savolda \"does\" bor, shuning uchun asosiy fe'l asl shaklda: study."
+    },
+    {
+      "id": "p8", "type": "mc",
+      "prompt": "Which spelling is correct for \"he\"?",
+      "options": [
+        { "text": "he watchs", "why": "\"-ch\" bilan tugagan fe'lga \"-es\" qo'shiladi." },
+        { "text": "he watches" },
+        { "text": "he watchies", "why": "\"-ies\" faqat undosh + y bilan tugagan fe'llar uchun (study → studies)." }
+      ],
+      "answer": 1,
+      "explainUz": "-s, -ss, -sh, -ch, -x, -o bilan tugasa \"-es\": watch → watches."
+    }
+  ],
+  "assessment": [
+    {
+      "id": "t1", "type": "mc",
+      "prompt": "Water ___ at 100 degrees Celsius.",
+      "options": [{ "text": "boil", "why": "\"Water\" = \"it\", fe'lga \"-s\" kerak." }, { "text": "boils" }, { "text": "is boil", "why": "\"Is\" va asosiy fe'l birga kelmaydi." }],
+      "answer": 1,
+      "explainUz": "Doimiy haqiqat — Present Simple; \"it\" bilan \"boils\"."
+    },
+    {
+      "id": "t2", "type": "gap",
+      "prompt": "My parents ___ not live in the city.",
+      "answers": ["do"],
+      "traps": [{ "answer": "does", "why": "\"My parents\" — ko'plik (they), shuning uchun \"do\"." }, { "answer": "are", "why": "\"Live\" asosiy fe'l: inkor \"do not\" bilan tuziladi." }],
+      "explainUz": "They + do not (don't) + asl fe'l."
+    },
+    {
+      "id": "t3", "type": "correct",
+      "prompt": "Where does he works?",
+      "answers": ["Where does he work?"],
+      "explainUz": "\"Does\" dan keyin asl fe'l: work."
+    },
+    {
+      "id": "t4", "type": "build",
+      "prompt": "Make a question.",
+      "cue": "your father / drink / coffee",
+      "answers": ["Does your father drink coffee?"],
+      "explainUz": "\"Your father\" = he → Does + ega + asl fe'l?"
+    },
+    {
+      "id": "t5", "type": "order",
+      "words": ["We", "never", "eat", "fast", "food."],
+      "explainUz": "\"Never\" asosiy fe'ldan oldin; u o'zi inkor, \"don't\" kerak emas."
+    },
+    {
+      "id": "t6", "type": "translate",
+      "uz": "Men qahva ichmayman.",
+      "answers": ["I don't drink coffee.", "I do not drink coffee."],
+      "explainUz": "I + don't + asl fe'l."
+    },
+    {
+      "id": "t7", "type": "error",
+      "parts": ["My", "friend", "have", "two", "brothers."],
+      "wrong": 2, "fix": "has",
+      "explainUz": "\"My friend\" = he/she: have → has."
+    },
+    {
+      "id": "t8", "type": "mc",
+      "prompt": "\"Does Kamola like music?\" — \"Yes, she ___.\"",
+      "options": [{ "text": "does" }, { "text": "likes", "why": "Qisqa javobda asosiy fe'l emas, yordamchi fe'l takrorlanadi." }, { "text": "is", "why": "Savol \"does\" bilan berilgan, javob ham \"does\" bilan." }],
+      "answer": 0,
+      "explainUz": "Qisqa javob: Yes, she does. / No, she doesn't."
+    }
+  ]
+}

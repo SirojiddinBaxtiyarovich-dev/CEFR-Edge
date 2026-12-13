@@ -1,0 +1,175 @@
+{
+  "id": "speaking",
+  "title": "Grammar for speaking",
+  "titleUz": "Gapirish uchun grammatika",
+  "introUz": "Kundalik suhbatning katta qismi bir nechta grammatik mavzuga tayanadi. Bu yerda ular gapirish uchun muhimlik tartibida berilgan: avval asos, keyin ravonlik, keyin boyroq nutq. Har bir mavzuda — nega u gapirishda kerak, tayyor suhbat iboralari va og'zaki topshiriq. Darsni o'ting, keyin iboralarni ovoz chiqarib ayting va AI Speaking Tutor bilan mashq qiling.",
+  "stages": [
+    {
+      "id": "foundation",
+      "title": "Foundation",
+      "titleUz": "Asos — bularsiz gapirib bo'lmaydi",
+      "steps": [
+        {
+          "lessonId": "a1-to-be",
+          "whyUz": "O'zingizni tanishtirish, odamlar, joylar va his-tuyg'ularni tasvirlash uchun. Suhbatdagi eng ko'p ishlatiladigan fe'l.",
+          "phrases": [
+            { "en": "I'm from Samarkand. I'm a student.", "uz": "Men Samarqanddanman. Men talabaman." },
+            { "en": "I'm a bit tired today.", "uz": "Bugun biroz charchaganman." },
+            { "en": "Is it far from here?", "uz": "Bu yerdan uzoqmi?" }
+          ],
+          "taskUz": "O'zingizni 5 ta gap bilan tanishtiring: ismingiz, qayerliksiz, kasbingiz, yoshingiz va bugungi kayfiyatingiz."
+        },
+        {
+          "lessonId": "a1-present-simple",
+          "whyUz": "Hayotingiz, odatlaringiz, ishingiz va qiziqishlaringiz haqida gapirish uchun. \"Tell me about yourself\" savoliga javob shu zamon bilan beriladi.",
+          "phrases": [
+            { "en": "I usually get up at seven.", "uz": "Odatda soat yettida turaman." },
+            { "en": "I work in IT, and I like football.", "uz": "IT sohasida ishlayman va futbolni yaxshi ko'raman." },
+            { "en": "My brother doesn't eat meat.", "uz": "Akam go'sht yemaydi." }
+          ],
+          "taskUz": "Oddiy ish kuningizni ertalabdan kechgacha aytib bering (kamida 6 ta gap)."
+        },
+        {
+          "lessonId": "a2-question-forms",
+          "whyUz": "Suhbat ikki tomonlama bo'ladi: faqat javob bermay, savol ham bera olsangiz, suhbat davom etadi. O'zbek o'quvchilari eng ko'p xato qiladigan joylardan biri — savoldagi so'z tartibi.",
+          "phrases": [
+            { "en": "Where are you from?", "uz": "Qayerliksiz?" },
+            { "en": "What do you do in your free time?", "uz": "Bo'sh vaqtingizda nima qilasiz?" },
+            { "en": "How long have you lived here?", "uz": "Bu yerda qancha vaqtdan beri yashaysiz?" }
+          ],
+          "taskUz": "Yangi tanishgan odamga beradigan 6 ta savol tuzing va ularni ovoz chiqarib ayting."
+        },
+        {
+          "lessonId": "a2-past-simple",
+          "whyUz": "Nima bo'lganini, dam olish kunlarini, sayohatlarni aytib berish — suhbatning eng katta qismi. \"How was your weekend?\" savoliga javob shu zamon bilan.",
+          "phrases": [
+            { "en": "I went to my grandmother's last weekend.", "uz": "O'tgan dam olish kuni buvimnikiga bordim." },
+            { "en": "We didn't have time, so we took a taxi.", "uz": "Vaqtimiz yo'q edi, shuning uchun taksiga chiqdik." },
+            { "en": "How was your trip?", "uz": "Sayohatingiz qanday o'tdi?" }
+          ],
+          "taskUz": "Kecha nima qilganingizni ertalabdan kechgacha aytib bering (kamida 6 ta gap)."
+        },
+        {
+          "lessonId": "a2-future-going-to-will",
+          "whyUz": "Rejalar, va'dalar va bashoratlar haqida gapirish uchun: dam olish kunlariga, kelajakka rejalar, taklifga javob.",
+          "phrases": [
+            { "en": "I'm going to visit my friends this weekend.", "uz": "Dam olish kunlari do'stlarimnikiga bormoqchiman." },
+            { "en": "Don't worry, I'll call you later.", "uz": "Xavotir olmang, keyinroq qo'ng'iroq qilaman." },
+            { "en": "What are you going to do after university?", "uz": "Universitetdan keyin nima qilmoqchisiz?" }
+          ],
+          "taskUz": "Kelasi hafta va kelasi yilgi rejalaringiz haqida gapiring (going to bilan 3 ta, will bilan 2 ta gap)."
+        },
+        {
+          "lessonId": "a1-can",
+          "whyUz": "Qobiliyat haqida gapirish, ruxsat va yordam so'rash uchun. Har kuni kerak bo'ladigan muloyim iboralar.",
+          "phrases": [
+            { "en": "Can you help me, please?", "uz": "Yordam bera olasizmi, iltimos?" },
+            { "en": "Can I ask you a question?", "uz": "Sizga savol bersam maylimi?" },
+            { "en": "I can't hear you very well.", "uz": "Sizni yaxshi eshitmayapman." }
+          ],
+          "taskUz": "Nimalarni qila olishingiz va qila olmasligingiz haqida 5 ta gap ayting, keyin 3 ta iltimos tuzing."
+        }
+      ]
+    },
+    {
+      "id": "fluency",
+      "title": "Fluency",
+      "titleUz": "Ravonlik — erkin suhbat uchun",
+      "steps": [
+        {
+          "lessonId": "a2-present-continuous",
+          "whyUz": "Hozir nima bo'layotganini va yaqin rejalarni aytish uchun: telefonda, chatda, uchrashuvni kelishishda.",
+          "phrases": [
+            { "en": "I'm on my way. I'm driving now.", "uz": "Yo'ldaman. Hozir mashina haydayapman." },
+            { "en": "What are you doing tonight?", "uz": "Bugun kechqurun nima qilyapsan?" },
+            { "en": "I'm working from home this week.", "uz": "Bu hafta uydan ishlayapman." }
+          ],
+          "taskUz": "Atrofingizda hozir nima bo'layotganini tasvirlang (kamida 5 ta gap)."
+        },
+        {
+          "lessonId": "a2-comparatives-superlatives",
+          "whyUz": "Fikr bildirish va solishtirish uchun: qaysi biri yaxshiroq, arzonroq, qulayroq — suhbat va Speaking imtihonida doim so'raladi.",
+          "phrases": [
+            { "en": "Tashkent is bigger than Bukhara, but Bukhara is more beautiful.", "uz": "Toshkent Buxorodan kattaroq, lekin Buxoro go'zalroq." },
+            { "en": "It's the best restaurant in town.", "uz": "Bu shahardagi eng yaxshi restoran." },
+            { "en": "Online lessons are not as good as real ones.", "uz": "Onlayn darslar haqiqiylari kabi yaxshi emas." }
+          ],
+          "taskUz": "Shahar va qishloq hayotini solishtiring (kamida 5 ta gap, solishtirma va orttirma daraja bilan)."
+        },
+        {
+          "lessonId": "b1-present-perfect",
+          "whyUz": "Tajriba va hayotiy yutuqlar haqida gapirish uchun: \"Have you ever…?\" — suhbatda eng ko'p beriladigan savollardan. O'zbek o'quvchilari uchun eng qiyin mavzulardan biri.",
+          "phrases": [
+            { "en": "Have you ever been abroad?", "uz": "Hech chet elda bo'lganmisiz?" },
+            { "en": "I've never tried sushi.", "uz": "Hech qachon sushi tatib ko'rmaganman." },
+            { "en": "I've lived here for five years.", "uz": "Bu yerda besh yildan beri yashayman." }
+          ],
+          "taskUz": "Hayotingizdagi 3 ta tajriba va hali qilmagan 2 ta narsangiz haqida gapiring."
+        },
+        {
+          "lessonId": "b1-modals-obligation",
+          "whyUz": "Maslahat berish, qoidalar va majburiyatlar haqida gapirish uchun: should, have to, must, don't have to.",
+          "phrases": [
+            { "en": "You should see a doctor.", "uz": "Shifokorga ko'rinishingiz kerak." },
+            { "en": "I have to finish this today.", "uz": "Buni bugun tugatishim shart." },
+            { "en": "You don't have to come if you're busy.", "uz": "Band bo'lsangiz, kelishingiz shart emas." }
+          ],
+          "taskUz": "Ingliz tilini o'rganayotgan do'stingizga 5 ta maslahat bering (should / have to bilan)."
+        },
+        {
+          "lessonId": "b1-first-conditional",
+          "whyUz": "Real shartlar, ogohlantirishlar va kelishuvlar uchun: \"Agar … bo'lsa, …\" — kundalik rejalashtirishda doim kerak.",
+          "phrases": [
+            { "en": "If it rains, we'll stay at home.", "uz": "Agar yomg'ir yog'sa, uyda qolamiz." },
+            { "en": "If you're free tomorrow, let's meet.", "uz": "Ertaga bo'sh bo'lsangiz, uchrashaylik." },
+            { "en": "I'll call you when I arrive.", "uz": "Yetib kelganimda qo'ng'iroq qilaman." }
+          ],
+          "taskUz": "Dam olish kunlari rejangiz haqida \"If…\" bilan 4 ta gap ayting."
+        }
+      ]
+    },
+    {
+      "id": "richer",
+      "title": "Richer speech",
+      "titleUz": "Boyroq nutq — fikrni chuqur ifodalash",
+      "steps": [
+        {
+          "lessonId": "b2-second-third-conditionals",
+          "whyUz": "Xayoliy vaziyatlar, orzular, afsus va maslahat uchun: \"If I were you…\" — Speaking imtihonida yuqori ball beradigan tuzilma.",
+          "phrases": [
+            { "en": "If I were you, I'd take the job.", "uz": "Men sizning o'rningizda bo'lsam, bu ishga rozi bo'lardim." },
+            { "en": "If I had more time, I'd learn to play the guitar.", "uz": "Ko'proq vaqtim bo'lsa, gitara chalishni o'rganardim." },
+            { "en": "If I'd known, I would have helped you.", "uz": "Bilganimda, sizga yordam bergan bo'lardim." }
+          ],
+          "taskUz": "\"Agar lotereyada yutsangiz nima qilardingiz?\" savoliga 5 ta gap bilan javob bering."
+        },
+        {
+          "lessonId": "b2-gerunds-infinitives",
+          "whyUz": "Nima yoqishi, nima xohlashi va rejalari haqida gapirish uchun: enjoy doing, want to do. Bu xatolar quloqqa tez chalinadi.",
+          "phrases": [
+            { "en": "I enjoy reading before bed.", "uz": "Uxlashdan oldin kitob o'qishni yaxshi ko'raman." },
+            { "en": "I'm thinking of changing my job.", "uz": "Ishimni o'zgartirishni o'ylayapman." },
+            { "en": "I decided to learn English last year.", "uz": "O'tgan yili ingliz tilini o'rganishga qaror qildim." }
+          ],
+          "taskUz": "Bo'sh vaqtingiz haqida gapiring: enjoy, like, want, decide, hate fe'llari bilan 5 ta gap."
+        },
+        {
+          "lessonId": "b2-relative-clauses",
+          "whyUz": "Qisqa gaplarni ulab, uzunroq va ravonroq gapirish uchun: odamlar, joylar va narsalarni aniq tasvirlash.",
+          "phrases": [
+            { "en": "She's the teacher who helped me most.", "uz": "U menga eng ko'p yordam bergan o'qituvchi." },
+            { "en": "That's the café where we first met.", "uz": "Bu biz birinchi marta uchrashgan kafe." },
+            { "en": "The book that I'm reading is really interesting.", "uz": "Men o'qiyotgan kitob juda qiziq." }
+          ],
+          "taskUz": "Sizga ta'sir qilgan bir odamni tasvirlang: who / which / where bilan kamida 4 ta gap."
+        }
+      ]
+    }
+  ],
+  "tipsUz": [
+    "Qoidani o'qish yetarli emas: iboralarni ovoz chiqarib, kamida 3 martadan ayting.",
+    "Har bir darsdan keyin AI Speaking Tutor bilan o'sha mavzuni ishlatib 5 daqiqa gaplashing.",
+    "Suhbatda tushunarli bo'lish mukammal grammatikadan muhimroq — xatodan qo'rqmang.",
+    "O'ylab olish uchun tayyor iboralardan foydalaning: \"Let me think…\", \"That's a good question.\", \"In my opinion…\""
+  ]
+}

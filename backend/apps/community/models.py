@@ -1,63 +1,13 @@
-"""Classrooms (teacher mode) and Telegram bot links."""
+"""Telegram bot links."""
 import secrets
 
 from django.conf import settings
 from django.db import models
 
-CODE_ALPHABET = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'  # no 0/O/1/I
-
 
 def new_class_code() -> str:
-    return ''.join(secrets.choice(CODE_ALPHABET) for _ in range(6))
-
-
-class Classroom(models.Model):
-    """A teacher's group: students join with a code, the teacher sees their progress."""
-    name = models.CharField(max_length=80)
-    teacher = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.CASCADE, related_name='classrooms_taught')
-    code = models.CharField(max_length=8, unique=True, default=new_class_code)
-    students = models.ManyToManyField(
-        settings.AUTH_USER_MODEL, through='ClassroomMember', related_name='classrooms_joined', blank=True,
-    )
-    created_at = models.DateTimeField(auto_now_add=True)
-
-    class Meta:
-        verbose_name = 'Classroom'
-        ordering = ['-created_at']
-
-    def __str__(self):
-        return f'{self.name} ({self.code})'
-
-
-class ClassroomMember(models.Model):
-    classroom = models.ForeignKey(Classroom, on_delete=models.CASCADE, related_name='memberships')
-    student = models.ForeignKey(settings.AUTH_USER_MODEL, on_delete=models.CASCADE, related_name='classroom_memberships')
-    joined_at = models.DateTimeField(auto_now_add=True)
-
-    class Meta:
-        unique_together = ['classroom', 'student']
-        ordering = ['joined_at']
-
-
-class Assignment(models.Model):
-    """Homework: done once the student practises that kind of task after it was set."""
-    KIND_CHOICES = [
-        ('speaking', 'Speaking practice'),
-        ('writing', 'Writing task'),
-        ('exam', 'Speaking mock exam'),
-    ]
-    classroom = models.ForeignKey(Classroom, on_delete=models.CASCADE, related_name='assignments')
-    title = models.CharField(max_length=120)
-    kind = models.CharField(max_length=10, choices=KIND_CHOICES)
-    instructions = models.TextField(blank=True, max_length=1000)
-    due_date = models.DateField(null=True, blank=True)
-    created_at = models.DateTimeField(auto_now_add=True)
-
-    class Meta:
-        ordering = ['-created_at']
-
-    def __str__(self):
-        return self.title
+    """Kept only because migration 0001 references it (classrooms were removed)."""
+    return ''.join(secrets.choice('ABCDEFGHJKLMNPQRSTUVWXYZ23456789') for _ in range(6))
 
 
 class TelegramChat(models.Model):

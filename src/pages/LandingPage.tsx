@@ -6,7 +6,6 @@ import {
   Languages,
   Send,
   Trophy,
-  Users,
   CheckCircle2,
   GraduationCap,
   Menu,
@@ -21,6 +20,7 @@ import {
 } from 'lucide-react';
 import { Logo, ThemeToggle } from '@/components/Brand';
 import { useAuth } from '@/context/AuthContext';
+import { SeasonBadge, SeasonPhotoCredit, useSeasonScrollVeil } from '@/seasons';
 import { apiRequest } from '@/services/api';
 import type { PlatformStats } from '@/types';
 
@@ -52,13 +52,6 @@ const FEATURES: { icon: React.ComponentType<{ className?: string }>; title: stri
   { icon: PenLine, title: 'Writing checker', desc: 'Essays scored for grammar, vocabulary and coherence, with a CEFR estimate.' },
   { icon: Trophy, title: 'Streaks, XP & leaderboard', desc: 'Earn XP for every practice, keep your streak alive and climb the weekly ranking.', isNew: true },
   { icon: GraduationCap, title: 'CEFR placement', desc: 'A short test that tells you where you stand from A1 to C2.' },
-  {
-    icon: Users,
-    title: 'Classes for teachers & learning centres',
-    desc: "Create a class, share a code, set homework and see every student's streak, scores and mock exam bands in one table.",
-    wide: true,
-    isNew: true,
-  },
   { icon: BarChart3, title: 'Progress you can see', desc: 'A 12-week activity map, score trends and your exam bands over time.' },
 ];
 
@@ -78,6 +71,7 @@ const LEVELS = [
 ];
 
 export function LandingPage({ onSignIn, onSignUp, onDemo, onOpenApp }: LandingPageProps) {
+  useSeasonScrollVeil(); // the season's photograph shows boldly behind the hero
   const { user } = useAuth();
   const [stats, setStats] = useState<PlatformStats | null>(null);
   const [offline, setOffline] = useState(false);
@@ -92,7 +86,7 @@ export function LandingPage({ onSignIn, onSignUp, onDemo, onOpenApp }: LandingPa
   const signedIn = Boolean(user && !user.isDemo);
 
   return (
-    <div className="min-h-screen overflow-x-hidden bg-canvas text-navy-700">
+    <div className="season-root min-h-screen overflow-x-hidden bg-canvas text-navy-700">
       {/* ---------- Header ---------- */}
       <header className="sticky top-0 z-30 border-b border-navy-100/70 bg-canvas/75 backdrop-blur-xl">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3.5 sm:px-6 lg:px-8">
@@ -149,7 +143,7 @@ export function LandingPage({ onSignIn, onSignUp, onDemo, onOpenApp }: LandingPa
 
       {/* ---------- Hero ---------- */}
       <section className="relative">
-        <div className="pointer-events-none absolute inset-0 overflow-hidden">
+        <div className="season-hero-glow pointer-events-none absolute inset-0 overflow-hidden">
           <div className="absolute -top-40 left-1/2 h-[520px] w-[900px] -translate-x-1/2 rounded-full bg-brand-400/20 blur-3xl" />
           <div className="absolute right-[-120px] top-40 h-72 w-72 rounded-full bg-emerald-400/10 blur-3xl" />
           <div
@@ -166,12 +160,15 @@ export function LandingPage({ onSignIn, onSignUp, onDemo, onOpenApp }: LandingPa
 
         <div className="relative mx-auto grid max-w-6xl items-center gap-14 px-4 pb-20 pt-14 sm:px-6 lg:grid-cols-[1.05fr_1fr] lg:px-8 lg:pb-28 lg:pt-24">
           <div className="animate-slide-up">
-            <AIStatusPill stats={stats} offline={offline} />
+            <div className="flex flex-wrap items-center gap-2">
+              <AIStatusPill stats={stats} offline={offline} />
+              <SeasonBadge withTagline />
+            </div>
             <h1 className="mt-6 text-4xl font-extrabold leading-[1.05] tracking-tight text-navy-900 sm:text-5xl lg:text-6xl">
               Speak English
               <br />
               with{' '}
-              <span className="bg-gradient-to-r from-brand-500 via-brand-600 to-amber-500 bg-clip-text text-transparent">confidence.</span>
+              <span className="bg-gradient-to-r from-brand-400 via-brand-500 to-[#38d0ff] bg-clip-text text-transparent">confidence.</span>
             </h1>
             <p className="mt-6 max-w-xl text-lg leading-relaxed text-navy-500">
               Talk with AI partners out loud, take IELTS-style mock exams and get feedback explained in Uzbek. Built for students in Uzbekistan.
@@ -289,7 +286,7 @@ export function LandingPage({ onSignIn, onSignUp, onDemo, onOpenApp }: LandingPa
 
       {/* ---------- CTA ---------- */}
       <section className="px-4 pb-24 sm:px-6 lg:px-8">
-        <div className="relative mx-auto max-w-6xl overflow-hidden rounded-3xl bg-gradient-to-br from-[#0e9aa7] via-[#0b6f7c] to-[#13294b] px-6 py-16 text-center sm:px-12">
+        <div className="relative mx-auto max-w-6xl overflow-hidden rounded-3xl bg-gradient-to-br from-[#1d7bff] via-[#0b3fb8] to-[#050b24] px-6 py-16 text-center sm:px-12">
           <div className="pointer-events-none absolute -left-20 -top-20 h-72 w-72 rounded-full bg-white/10 blur-3xl" />
           <div className="pointer-events-none absolute -bottom-24 -right-10 h-72 w-72 rounded-full bg-[#e0a526]/25 blur-3xl" />
           <h2 className="relative text-3xl font-extrabold tracking-tight text-white sm:text-4xl">Your next conversation starts now.</h2>
@@ -299,7 +296,7 @@ export function LandingPage({ onSignIn, onSignUp, onDemo, onOpenApp }: LandingPa
           <div className="relative mt-8 flex flex-col justify-center gap-3 sm:flex-row">
             <button
               onClick={signedIn ? onOpenApp : onSignUp}
-              className="inline-flex items-center justify-center gap-2 rounded-xl bg-white px-6 py-3.5 text-base font-semibold text-[#0d6670] transition hover:bg-[#edfafa] active:scale-[0.98]"
+              className="inline-flex items-center justify-center gap-2 rounded-xl bg-white px-6 py-3.5 text-base font-semibold text-[#0a48b2] transition hover:bg-[#edfafa] active:scale-[0.98]"
             >
               {signedIn ? 'Open dashboard' : 'Create free account'} <ArrowRight className="h-4 w-4" />
             </button>
@@ -320,8 +317,9 @@ export function LandingPage({ onSignIn, onSignUp, onDemo, onOpenApp }: LandingPa
           <p className="flex items-center gap-1.5 text-center">
             <ShieldCheck className="h-4 w-4 shrink-0 text-emerald-500" /> CEFR estimates are for practice, not official certification.
           </p>
-          <p>© {new Date().getFullYear()} SpeakUz AI</p>
+          <p>© {new Date().getFullYear()} CEFR Edge</p>
         </div>
+        <SeasonPhotoCredit className="mx-auto max-w-6xl px-4 pb-6 text-center text-navy-400 sm:px-6 lg:px-8" />
       </footer>
     </div>
   );

@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "id": "a2-past-simple",
+    "level": "A2",
+    "order": 2,
+    "title": "Past Simple: regular and irregular verbs",
+    "titleUz": "O'tgan oddiy zamon: to'g'ri va noto'g'ri fe'llar",
+    "summary": "O'tmishda tugagan ishlar haqida gapirish: worked, went, did.",
+    "minutes": 25,
+    "tags": ["past simple", "o'tgan zamon", "-ed", "irregular verbs", "did", "was", "were"]
+  },
+  "intro": {
+    "en": "We use the Past Simple for actions and situations that started and finished in the past: I visited Samarkand last year. She didn't come to the party.",
+    "uz": "Past Simple o'tmishda boshlanib, o'tmishda tugagan ish va holatlar uchun ishlatiladi: O'tgan yili Samarqandga bordim. U ziyofatga kelmadi."
+  },
+  "explanationUz": [
+    "Past Simple — o'zbek tilidagi \"-di\" (bordim, ko'rdi, ishladik) ga mos keladi. U tugagan ishni bildiradi va ko'pincha vaqt ko'rsatkichi bilan keladi: yesterday, last week, in 2020, two days ago.",
+    "To'g'ri fe'llarga \"-ed\" qo'shiladi: work → worked, play → played. Yozilish: -e bilan tugasa faqat -d (live → lived); undosh + y → -ied (study → studied); bitta unli + bitta undosh — undosh ikkilanadi (stop → stopped).",
+    "Noto'g'ri fe'llarni yodlash kerak: go → went, see → saw, have → had, do → did, make → made, buy → bought, come → came, take → took, eat → ate, write → wrote. Eng ko'p ishlatiladiganlarini avval o'rganing.",
+    "Inkor va savolda \"did\" ishlatiladi va asosiy fe'l ASL shaklga qaytadi: I went → I didn't go → Did you go? \"Did\" o'tgan zamonni o'zi ko'rsatadi, shuning uchun \"didn't went\" deyilmaydi.",
+    "\"To be\" ning o'tgan zamoni: I/he/she/it — was, you/we/they — were. Uning inkori va savolida \"did\" ishlatilmaydi: wasn't, weren't, Was he…? Were they…?"
+  ],
+  "rules": [
+    "Regular verbs: add -ed (worked); -e → -d (lived); consonant + y → -ied (studied); stop → stopped.",
+    "Irregular verbs have special forms that must be learnt: went, saw, had, did, bought, took.",
+    "The Past Simple form is the same for all subjects: I / she / they went.",
+    "Negative: didn't (did not) + base verb.",
+    "Question: Did + subject + base verb? Short answer: Yes, I did. / No, I didn't.",
+    "\"Be\": was (I / he / she / it), were (you / we / they). No \"did\" with be.",
+    "Typical time words: yesterday, last night / week / year, ago, in 2019, when I was a child."
+  ],
+  "formulas": [
+    { "label": "Positive", "pattern": "Subject + verb-ed / irregular past form", "example": "We watched a film. He went home." },
+    { "label": "Negative", "pattern": "Subject + didn't + base verb", "example": "She didn't call me." },
+    { "label": "Question", "pattern": "(Wh-) + did + subject + base verb?", "example": "Where did you go?" },
+    { "label": "Be", "pattern": "was / were · wasn't / weren't · Was / Were …?", "example": "Were you at home yesterday?" }
+  ],
+  "forms": [
+    {
+      "kind": "positive", "label": "Positive",
+      "pattern": "I worked · she went · they were",
+      "examples": [
+        { "en": "I cleaned my room on Saturday.", "uz": "Shanba kuni xonamni tozaladim." },
+        { "en": "We saw a great film last night.", "uz": "Kecha kechqurun ajoyib film ko'rdik." }
+      ]
+    },
+    {
+      "kind": "negative", "label": "Negative",
+      "pattern": "I didn't work · she didn't go · it wasn't",
+      "examples": [
+        { "en": "He didn't finish his homework.", "uz": "U uy vazifasini tugatmadi." },
+        { "en": "The test wasn't difficult.", "uz": "Test qiyin emas edi." }
+      ]
+    },
+    {
+      "kind": "question", "label": "Question",
+      "pattern": "Did you work? · Where did she go? · Was it …?",
+      "examples": [
+        { "en": "Did you enjoy the trip?", "uz": "Sayohat sizga yoqdimi?" },
+        { "en": "What did you buy?", "uz": "Nima sotib olding?" }
+      ]
+    },
+    {
+      "kind": "short-answer", "label": "Short answers",
+      "pattern": "Yes, I did. / No, I didn't. · Yes, it was. / No, it wasn't.",
+      "examples": [
+        { "en": "Did they win? — No, they didn't.", "uz": "Ular yutishdimi? — Yo'q." }
+      ]
+    }
+  ],
+  "examples": [
+    { "en": "I moved to Tashkent in 2021.", "uz": "Men 2021-yilda Toshkentga ko'chib keldim." },
+    { "en": "She studied all night.", "uz": "U tun bo'yi o'qidi.", "note": "study → studied" },
+    { "en": "We went to the mountains last summer.", "uz": "O'tgan yozda tog'larga bordik.", "note": "go → went" },
+    { "en": "My grandfather was a teacher.", "uz": "Bobom o'qituvchi edi." },
+    { "en": "They didn't have time for lunch.", "uz": "Ularda tushlik uchun vaqt bo'lmadi." },
+    { "en": "Did you see the match yesterday?", "uz": "Kecha o'yinni ko'rdingmi?" },
+    { "en": "The shop was closed, so I came back.", "uz": "Do'kon yopiq edi, shuning uchun qaytib keldim." },
+    { "en": "Two years ago, I couldn't speak English.", "uz": "Ikki yil oldin men inglizcha gapira olmasdim.", "note": "can → could" }
+  ],
+  "mistakes": [
+    { "wrong": "I didn't went to school.", "right": "I didn't go to school.", "whyUz": "\"Didn't\" dan keyin fe'l asl shaklda bo'ladi." },
+    { "wrong": "Did you saw him?", "right": "Did you see him?", "whyUz": "Savolda \"did\" o'tgan zamonni ko'rsatadi, asosiy fe'l asl shaklda." },
+    { "wrong": "I goed to the park.", "right": "I went to the park.", "whyUz": "\"Go\" noto'g'ri fe'l: went." },
+    { "wrong": "They was at home.", "right": "They were at home.", "whyUz": "\"They\" bilan \"were\" ishlatiladi." },
+    { "wrong": "Did you were tired?", "right": "Were you tired?", "whyUz": "\"Be\" bilan savolda \"did\" ishlatilmaydi." }
+  ],
+  "practice": [
+    {
+      "id": "p1", "type": "mc",
+      "prompt": "Yesterday we ___ a new car.",
+      "options": [
+        { "text": "buyed", "why": "\"Buy\" noto'g'ri fe'l, \"-ed\" olmaydi." },
+        { "text": "bought" },
+        { "text": "buy", "why": "\"Yesterday\" — o'tgan zamon kerak." }
+      ],
+      "answer": 1,
+      "explainUz": "buy → bought (noto'g'ri fe'l)."
+    },
+    {
+      "id": "p2", "type": "gap",
+      "prompt": "She ___ (not / call) me last night.",
+      "answers": ["didn't call", "did not call"],
+      "traps": [{ "answer": "didn't called", "why": "\"Didn't\" dan keyin asl fe'l: call." }, { "answer": "not called", "why": "Inkor uchun \"didn't\" kerak." }],
+      "explainUz": "Inkor: didn't + asl fe'l."
+    },
+    {
+      "id": "p3", "type": "correct",
+      "prompt": "Where did you went on holiday?",
+      "answers": ["Where did you go on holiday?"],
+      "explainUz": "\"Did\" bilan asosiy fe'l asl shaklda: go."
+    },
+    {
+      "id": "p4", "type": "build",
+      "prompt": "Make a question in the Past Simple.",
+      "cue": "you / finish / the book",
+      "answers": ["Did you finish the book?"],
+      "traps": [{ "answer": "Did you finished the book?", "why": "\"Did\" dan keyin asl fe'l: finish." }],
+      "explainUz": "Did + ega + asl fe'l?"
+    },
+    {
+      "id": "p5", "type": "order",
+      "words": ["I", "was", "very", "tired", "yesterday."],
+      "explainUz": "I + was (\"be\" ning o'tgan zamoni)."
+    },
+    {
+      "id": "p6", "type": "translate",
+      "uz": "Biz kecha kino ko'rdik.",
+      "answers": ["We watched a film yesterday.", "We saw a film yesterday.", "We watched a movie yesterday.", "We saw a movie yesterday.", "Yesterday we watched a film.", "Yesterday we saw a film.", "Yesterday we watched a movie.", "Yesterday we saw a movie."],
+      "hint": "kino = film / movie",
+      "explainUz": "watch → watched, see → saw."
+    },
+    {
+      "id": "p7", "type": "error",
+      "parts": ["My", "parents", "was", "in", "Bukhara", "last", "week."],
+      "wrong": 2, "fix": "were",
+      "explainUz": "\"My parents\" = they → were."
+    },
+    {
+      "id": "p8", "type": "mc",
+      "prompt": "Which is the correct past form of \"stop\"?",
+      "options": [
+        { "text": "stoped", "why": "Bitta unli + bitta undosh (o + p) bilan tugagan qisqa fe'lda undosh ikkilanadi." },
+        { "text": "stopped" },
+        { "text": "stopt", "why": "Bunday yozilish standart ingliz tilida yo'q." }
+      ],
+      "answer": 1,
+      "explainUz": "stop → stopped, plan → planned."
+    }
+  ],
+  "assessment": [
+    {
+      "id": "t1", "type": "mc",
+      "prompt": "I ___ my keys this morning.",
+      "options": [{ "text": "lose", "why": "\"This morning\" (o'tgan) — o'tgan zamon kerak." }, { "text": "losed", "why": "\"Lose\" noto'g'ri fe'l." }, { "text": "lost" }],
+      "answer": 2,
+      "explainUz": "lose → lost."
+    },
+    {
+      "id": "t2", "type": "gap",
+      "prompt": "___ you at the meeting yesterday?",
+      "answers": ["Were"],
+      "traps": [{ "answer": "Did", "why": "Gapda boshqa fe'l yo'q — bu \"be\" (bo'lmoq): Were you…?" }, { "answer": "Was", "why": "\"You\" bilan \"were\" ishlatiladi." }],
+      "explainUz": "\"Be\" savoli: Were you…?"
+    },
+    {
+      "id": "t3", "type": "correct",
+      "prompt": "He didn't knew the answer.",
+      "answers": ["He didn't know the answer.", "He did not know the answer."],
+      "explainUz": "didn't + asl fe'l: know."
+    },
+    {
+      "id": "t4", "type": "build",
+      "prompt": "Make a negative sentence in the Past Simple.",
+      "cue": "they / have / breakfast",
+      "answers": ["They didn't have breakfast.", "They did not have breakfast."],
+      "explainUz": "didn't + have."
+    },
+    {
+      "id": "t5", "type": "order",
+      "words": ["What", "did", "you", "eat", "for", "dinner?"],
+      "explainUz": "Wh- + did + ega + asl fe'l?"
+    },
+    {
+      "id": "t6", "type": "translate",
+      "uz": "U uy vazifasini qilmadi.",
+      "answers": ["He didn't do his homework.", "She didn't do her homework.", "He did not do his homework.", "She did not do her homework."],
+      "explainUz": "didn't + do (asl shakl)."
+    },
+    {
+      "id": "t7", "type": "error",
+      "parts": ["She", "studyed", "English", "in", "London."],
+      "wrong": 1, "fix": "studied",
+      "explainUz": "Undosh + y → -ied: studied."
+    },
+    {
+      "id": "t8", "type": "mc",
+      "prompt": "\"Did you like the film?\" — \"No, I ___.\"",
+      "options": [{ "text": "didn't" }, { "text": "don't", "why": "Savol o'tgan zamonda (did), javob ham o'tgan zamonda." }, { "text": "wasn't", "why": "Savol \"did\" bilan, javob ham \"did\" bilan." }],
+      "answer": 0,
+      "explainUz": "Did…? → Yes, I did. / No, I didn't."
+    }
+  ]
+}

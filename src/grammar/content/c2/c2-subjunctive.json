@@ -1,0 +1,173 @@
+{
+  "meta": {
+    "id": "c2-subjunctive",
+    "level": "C2",
+    "order": 1,
+    "title": "The subjunctive",
+    "titleUz": "Subjunktiv (istak-shart mayli): It is essential that he be…",
+    "summary": "Rasmiy talab, tavsiya va xayoliy vaziyatlarda fe'lning maxsus shakli.",
+    "minutes": 25,
+    "tags": ["subjunctive", "mandative subjunctive", "insist that", "suggest that", "were", "be", "formal", "subjunktiv"]
+  },
+  "intro": {
+    "en": "The subjunctive is a special verb form used in formal English. The mandative subjunctive uses the base form after verbs and adjectives of demand or importance: The committee recommended that she be promoted. The past subjunctive \"were\" is used for unreal situations: If I were you…",
+    "uz": "Subjunktiv — rasmiy ingliz tilida ishlatiladigan maxsus fe'l shakli. Talab yoki muhimlikni bildiruvchi fe'l va sifatlardan keyin fe'lning asl shakli keladi: Qo'mita uni lavozimga ko'tarishni tavsiya qildi. Xayoliy vaziyatlarda esa \"were\" ishlatiladi: Men sening o'rningda bo'lsam…"
+  },
+  "explanationUz": [
+    "Mandativ subjunktiv — talab, tavsiya, taklif, zarurat ma'nosidagi so'zlardan keyin \"that\" ergash gapida fe'lning ASL shakli ishlatiladi — barcha egalar bilan, \"-s\" siz va zamonga qaramay: \"The doctor insisted that he stop smoking\" (\"stops\" yoki \"stopped\" emas). \"It is essential that every student attend the meeting.\"",
+    "Bunday so'zlar: fe'llar — insist, demand, recommend, suggest, propose, request, require, ask, urge, advise; sifatlar — essential, vital, crucial, important, necessary, imperative, advisable; otlar — the recommendation that, the demand that, the requirement that.",
+    "Inkor shakl — \"not\" fe'ldan oldin, \"do\" siz: \"They recommended that he not travel alone\" (\"doesn't travel\" emas). \"Be\" fe'li o'zgarmaydi: \"The board requested that the report be submitted by Friday\" — bu majhul subjunktiv, rasmiy hujjatlarda juda keng tarqalgan.",
+    "Britaniya ingliz tilida ko'pincha \"should\" bilan ham aytiladi: \"The doctor insisted that he should stop smoking.\" Kundalik nutqda oddiy zamon ham uchraydi (that he stops), lekin rasmiy yozuvda, IELTS/CEFR Writing va akademik matnlarda subjunktiv yoki \"should\" afzal.",
+    "O'tgan subjunktiv (\"were\") xayoliy vaziyatlar uchun: \"If I were rich…\", \"I wish she were here\", \"He talks as if he were the boss.\" Qotib qolgan iboralar ham subjunktiv qoldig'i: \"God save the King\", \"Be that as it may\" (shunday bo'lsa-da), \"Come what may\" (nima bo'lsa ham), \"So be it\", \"If need be\" (zarur bo'lsa)."
+  ],
+  "rules": [
+    "After verbs of demand / recommendation (insist, demand, recommend, suggest, request, propose, require), use that + subject + base verb.",
+    "After adjectives such as essential, vital, crucial, important, necessary, imperative: It is … that + subject + base verb.",
+    "The base form never changes: he be, she go, they not stay (no -s, no tense change, no do).",
+    "Negative: subject + not + base verb (that he not be disturbed).",
+    "Passive subjunctive: that + subject + be + past participle (that the rules be followed).",
+    "British English often uses should + base verb instead: that he should leave.",
+    "Past subjunctive \"were\" for unreal situations: if I were, as if he were, I wish it were."
+  ],
+  "formulas": [
+    { "label": "Mandative (verb)", "pattern": "Subject + insist / recommend / demand + that + subject + base verb", "example": "She demanded that he apologise." },
+    { "label": "Mandative (adjective)", "pattern": "It is essential / vital / important + that + subject + base verb", "example": "It is vital that the patient rest." },
+    { "label": "Negative", "pattern": "… that + subject + not + base verb", "example": "We suggest that you not reply to the email." },
+    { "label": "Passive", "pattern": "… that + subject + be + past participle", "example": "They required that all bags be checked." },
+    { "label": "Past subjunctive", "pattern": "if / wish / as if + subject + were", "example": "She acts as if she were the director." }
+  ],
+  "forms": [],
+  "examples": [
+    { "en": "The teacher insisted that every student hand in the essay on time.", "uz": "O'qituvchi har bir talaba inshoni o'z vaqtida topshirishini talab qildi.", "note": "hands emas — hand." },
+    { "en": "It is essential that the contract be signed today.", "uz": "Shartnoma bugun imzolanishi shart." },
+    { "en": "The doctor recommended that she not lift anything heavy.", "uz": "Shifokor unga og'ir narsa ko'tarmaslikni tavsiya qildi." },
+    { "en": "We propose that the meeting be postponed until Monday.", "uz": "Uchrashuvni dushanbagacha qoldirishni taklif qilamiz." },
+    { "en": "It is imperative that he arrive before the ceremony begins.", "uz": "U marosim boshlanishidan oldin yetib kelishi juda zarur." },
+    { "en": "The committee demanded that the decision be reversed.", "uz": "Qo'mita qarorni bekor qilishni talab qildi." },
+    { "en": "If I were in your position, I would accept.", "uz": "Sizning o'rningizda bo'lganimda, rozi bo'lardim." },
+    { "en": "Be that as it may, we still need a solution.", "uz": "Shunday bo'lsa-da, bizga baribir yechim kerak.", "note": "Qotib qolgan ibora." }
+  ],
+  "mistakes": [
+    { "wrong": "The manager insisted that he comes early.", "right": "The manager insisted that he come early. / … that he should come early.", "whyUz": "Mandativ subjunktivda fe'l asl shaklda: come (\"comes\" emas)." },
+    { "wrong": "It is important that she is informed.", "right": "It is important that she be informed.", "whyUz": "Rasmiy subjunktivda \"be\" o'zgarmaydi." },
+    { "wrong": "They recommended that he doesn't drive.", "right": "They recommended that he not drive.", "whyUz": "Subjunktiv inkori: not + asl fe'l, \"do\" siz." },
+    { "wrong": "She suggested him to see a lawyer.", "right": "She suggested that he see a lawyer. / She suggested seeing a lawyer.", "whyUz": "\"Suggest + kishi + to\" — xato; that + ega + asl fe'l yoki suggest + -ing." },
+    { "wrong": "He behaves as if he is the owner. (formal, unreal)", "right": "He behaves as if he were the owner.", "whyUz": "Xayoliy (u egasi emas) vaziyat — rasmiy uslubda \"were\"." }
+  ],
+  "practice": [
+    {
+      "id": "p1", "type": "mc",
+      "prompt": "The judge ordered that the prisoner ___ released.",
+      "options": [
+        { "text": "is", "why": "Talabdan keyin subjunktiv: be (o'zgarmas)." },
+        { "text": "be" },
+        { "text": "was", "why": "Subjunktivda zamon o'zgarmaydi: be." }
+      ],
+      "answer": 1,
+      "explainUz": "Majhul subjunktiv: that + ega + be + 3-shakl."
+    },
+    {
+      "id": "p2", "type": "gap",
+      "prompt": "It is vital that everyone ___ (follow) the safety rules.",
+      "answers": ["follow", "should follow"],
+      "traps": [{ "answer": "follows", "why": "\"Vital that\" dan keyin asl fe'l: follow (\"-s\" siz)." }],
+      "explainUz": "It is vital that + ega + asl fe'l."
+    },
+    {
+      "id": "p3", "type": "correct",
+      "prompt": "The doctor advised that he doesn't eat salty food.",
+      "answers": ["The doctor advised that he not eat salty food.", "The doctor advised that he should not eat salty food.", "The doctor advised that he shouldn't eat salty food."],
+      "explainUz": "Subjunktiv inkori: not + asl fe'l (yoki should not)."
+    },
+    {
+      "id": "p4", "type": "build",
+      "prompt": "Write a formal recommendation with the subjunctive.",
+      "cue": "we / recommend / the company / hire / more staff",
+      "answers": ["We recommend that the company hire more staff.", "We recommend that the company should hire more staff."],
+      "traps": [{ "answer": "We recommend that the company hires more staff.", "why": "Rasmiy subjunktiv: hire (\"-s\" siz)." }, { "answer": "We recommend the company to hire more staff.", "why": "\"Recommend + kishi + to\" — standart emas; recommend that + ega + asl fe'l." }],
+      "explainUz": "recommend that + ega + asl fe'l."
+    },
+    {
+      "id": "p5", "type": "order",
+      "words": ["She", "requested", "that", "the", "door", "be", "left", "open."],
+      "explainUz": "request that + ega + be + 3-shakl."
+    },
+    {
+      "id": "p6", "type": "translate",
+      "uz": "Har bir talaba imtihonga pasport olib kelishi shart (rasmiy).",
+      "answers": ["It is essential that every student bring a passport to the exam.", "It is essential that each student bring a passport to the exam.", "It is necessary that every student bring a passport to the exam.", "It is required that every student bring a passport to the exam.", "It is essential that every student bring their passport to the exam.", "It is essential that every student should bring a passport to the exam.", "It is vital that every student bring a passport to the exam.", "It is imperative that every student bring a passport to the exam."],
+      "hint": "It is essential that … + asl fe'l",
+      "explainUz": "It is essential that + every student + bring (asl shakl)."
+    },
+    {
+      "id": "p7", "type": "error",
+      "parts": ["They", "demanded", "that", "he", "pays", "for", "the", "damage."],
+      "wrong": 4, "fix": "pay",
+      "explainUz": "demand that + ega + asl fe'l: pay."
+    },
+    {
+      "id": "p8", "type": "mc",
+      "prompt": "\"Come what may, I will finish this project.\" What does \"Come what may\" mean?",
+      "options": [
+        { "text": "Whatever happens" },
+        { "text": "Come here, please", "why": "Bu qotib qolgan subjunktiv ibora, buyruq emas." },
+        { "text": "Maybe it will come", "why": "\"May\" bu yerda ehtimol ma'nosida emas." }
+      ],
+      "answer": 0,
+      "explainUz": "Come what may = nima bo'lsa ham (subjunktiv qoldig'i)."
+    }
+  ],
+  "assessment": [
+    {
+      "id": "t1", "type": "mc",
+      "prompt": "It is crucial that she ___ the truth.",
+      "options": [{ "text": "know" }, { "text": "knows", "why": "Rasmiy subjunktiv: asl shakl, \"-s\" siz." }, { "text": "knew", "why": "Subjunktivda zamon o'zgarmaydi." }],
+      "answer": 0,
+      "explainUz": "It is crucial that + ega + asl fe'l."
+    },
+    {
+      "id": "t2", "type": "gap",
+      "prompt": "The regulations require that all visitors ___ (be) accompanied by staff.",
+      "answers": ["be", "should be"],
+      "traps": [{ "answer": "are", "why": "Rasmiy talabdan keyin \"be\" o'zgarmaydi." }],
+      "explainUz": "require that + ega + be + 3-shakl."
+    },
+    {
+      "id": "t3", "type": "correct",
+      "prompt": "I suggest that he goes to the police.",
+      "answers": ["I suggest that he go to the police.", "I suggest that he should go to the police."],
+      "explainUz": "suggest that + ega + asl fe'l (yoki should + fe'l)."
+    },
+    {
+      "id": "t4", "type": "build",
+      "prompt": "Write a negative subjunctive.",
+      "cue": "the lawyer / advised / that / his client / speak / to the press",
+      "answers": ["The lawyer advised that his client not speak to the press.", "The lawyer advised that his client should not speak to the press.", "The lawyer advised that his client shouldn't speak to the press."],
+      "explainUz": "that + ega + not + asl fe'l."
+    },
+    {
+      "id": "t5", "type": "order",
+      "words": ["It", "is", "imperative", "that", "the", "data", "be", "kept", "secure."],
+      "explainUz": "It is imperative that + ega + be + 3-shakl."
+    },
+    {
+      "id": "t6", "type": "translate",
+      "uz": "U o'zini xuddi qirol kabi tutadi (xayoliy).",
+      "answers": ["He behaves as if he were a king.", "He behaves as if he were the king.", "He acts as if he were a king.", "He acts as if he were the king.", "He behaves as though he were a king.", "He acts as though he were a king."],
+      "explainUz": "as if + were (xayoliy vaziyat)."
+    },
+    {
+      "id": "t7", "type": "error",
+      "parts": ["The", "board", "insists", "that", "the", "CEO", "resigns", "immediately."],
+      "wrong": 6, "fix": "resign",
+      "explainUz": "insist that + ega + asl fe'l: resign."
+    },
+    {
+      "id": "t8", "type": "mc",
+      "prompt": "Which sentence is grammatically correct in formal English?",
+      "options": [{ "text": "She proposed that the budget be increased." }, { "text": "She proposed the budget to be increased.", "why": "\"Propose + ot + to be\" — standart emas." }, { "text": "She proposed that the budget is increased.", "why": "Rasmiy subjunktivda \"be\" o'zgarmaydi." }],
+      "answer": 0,
+      "explainUz": "propose that + ega + be + 3-shakl."
+    }
+  ]
+}

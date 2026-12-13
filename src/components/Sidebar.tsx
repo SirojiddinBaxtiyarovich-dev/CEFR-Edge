@@ -1,8 +1,9 @@
-import { Award, BarChart3, Trophy, Users, ExternalLink, GraduationCap, Home, LogOut, Mic, PenLine, Settings as SettingsIcon, ShieldCheck, Sparkles, X } from 'lucide-react';
+import { Award, BarChart3, BookOpen, Layers, Trophy, ExternalLink, GraduationCap, Home, LogOut, Mic, PenLine, Settings as SettingsIcon, ShieldCheck, Sparkles, X } from 'lucide-react';
 import type { PageKey } from '@/types';
 import { useAuth } from '@/context/AuthContext';
 import { Logo, ThemeToggle } from '@/components/Brand';
 import { ADMIN_URL } from '@/services/api';
+import { SeasonBadge } from '@/seasons';
 
 type NavItem = { key: PageKey; label: string; icon: React.ComponentType<{ className?: string }>; isNew?: boolean };
 
@@ -12,6 +13,8 @@ const SECTIONS: { title: string | null; items: NavItem[] }[] = [
     title: 'Practice',
     items: [
       { key: 'speaking', label: 'AI Speaking Tutor', icon: Sparkles, isNew: true },
+      { key: 'grammar', label: 'Grammar Academy', icon: BookOpen, isNew: true },
+      { key: 'levels', label: 'Level Path', icon: Layers, isNew: true },
       { key: 'exam', label: 'Mock Exam', icon: Award, isNew: true },
       { key: 'pronunciation', label: 'Pronunciation Lab', icon: Mic },
       { key: 'writing', label: 'Writing Checker', icon: PenLine },
@@ -23,7 +26,6 @@ const SECTIONS: { title: string | null; items: NavItem[] }[] = [
     items: [
       { key: 'progress', label: 'Learning Progress', icon: BarChart3 },
       { key: 'leaderboard', label: 'Leaderboard', icon: Trophy, isNew: true },
-      { key: 'classes', label: 'Classes', icon: Users, isNew: true },
     ],
   },
   { title: null, items: [{ key: 'settings', label: 'Settings', icon: SettingsIcon }] },
@@ -53,15 +55,19 @@ export function Sidebar({ current, onNavigate, open, onClose }: SidebarProps) {
         className={`print:hidden fixed inset-0 z-40 bg-navy-900/40 backdrop-blur-sm transition-opacity lg:hidden ${open ? 'opacity-100' : 'pointer-events-none opacity-0'}`}
       />
       <aside
-        className={`print:hidden fixed inset-y-0 left-0 z-50 flex w-72 flex-col border-r border-navy-100 bg-surface transition-transform duration-300 lg:static lg:w-64 lg:translate-x-0 ${
+        className={`app-chrome print:hidden season-glass fixed inset-y-0 left-0 z-50 flex w-72 flex-col border-r border-navy-100 bg-surface transition-transform duration-300 lg:static lg:w-64 lg:translate-x-0 ${
           open ? 'translate-x-0' : '-translate-x-full'
         }`}
       >
-        <div className="flex items-center justify-between px-5 py-5">
+        <div className="flex items-center justify-between px-5 pb-2 pt-5">
           <Logo />
           <button onClick={onClose} aria-label="Close menu" className="rounded-lg p-1.5 text-navy-400 hover:bg-navy-50 lg:hidden">
             <X className="h-4 w-4" />
           </button>
+        </div>
+
+        <div className="px-5 pb-1">
+          <SeasonBadge />
         </div>
 
         <nav className="mt-2 flex-1 space-y-1 overflow-y-auto px-3">

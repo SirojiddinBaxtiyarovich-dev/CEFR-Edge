@@ -1,0 +1,197 @@
+{
+  "meta": {
+    "id": "b2-reported-speech",
+    "level": "B2",
+    "order": 2,
+    "title": "Reported speech",
+    "titleUz": "O'zlashtirma gap (reported speech)",
+    "summary": "Birovning gapini o'z so'zlaringiz bilan yetkazish: He said that he was tired.",
+    "minutes": 30,
+    "tags": ["reported speech", "indirect speech", "said", "told", "asked", "backshift", "o'zlashtirma gap"]
+  },
+  "intro": {
+    "en": "We use reported speech to tell someone what another person said, without quoting their exact words. Direct: \"I'm tired,\" she said. Reported: She said (that) she was tired.",
+    "uz": "O'zlashtirma gap birovning aytganini aynan iqtibos keltirmasdan, o'z so'zlarimiz bilan yetkazish uchun ishlatiladi. Ko'chirma gap: \"Men charchadim\", dedi u. O'zlashtirma gap: U charchaganini aytdi."
+  },
+  "explanationUz": [
+    "Asosiy qoida — \"orqaga siljish\" (backshift): kirish fe'li o'tgan zamonda bo'lsa (said, told), ko'chirma gapdagi zamon bir qadam o'tmishga suriladi: Present Simple → Past Simple (\"I like it\" → he said he liked it), Present Continuous → Past Continuous, Past Simple / Present Perfect → Past Perfect, will → would, can → could, must → had to.",
+    "Olmoshlar va vaqt/joy so'zlari ham vaziyatga moslashadi: I → he/she, my → his/her, today → that day, tomorrow → the next day / the following day, yesterday → the day before / the previous day, here → there, now → then, this → that, ago → before.",
+    "\"Say\" va \"tell\" farqi: \"say\" dan keyin to'g'ridan-to'g'ri gap keladi (She said that…), \"tell\" dan keyin esa ALBATTA kishi bo'lishi kerak (She told me that…). \"She told that…\" va \"She said me…\" — xato.",
+    "Savollarni yetkazishda so'z tartibi oddiy darak gap tartibiga qaytadi va \"do/does/did\" tushadi: \"Where do you live?\" → He asked me where I lived (\"where did I live\" emas). Ha/yo'q savollarida \"if\" yoki \"whether\" qo'shiladi: \"Are you ready?\" → She asked if I was ready.",
+    "Buyruq va iltimoslar: tell/ask + kishi + to + fe'l: \"Close the door.\" → He told me to close the door. \"Please don't shout.\" → She asked us not to shout. Agar aytilgan narsa hali ham to'g'ri bo'lsa yoki kirish fe'li hozirgi zamonda bo'lsa (says), zamon o'zgarmasligi mumkin: \"He says he is busy.\" \"She said the Earth goes round the Sun.\""
+  ],
+  "rules": [
+    "After a past reporting verb, tenses usually move one step back: present → past, past → past perfect, will → would, can → could.",
+    "Change pronouns and time / place words: today → that day, tomorrow → the next day, here → there.",
+    "say (that) + clause; tell + person + (that) + clause. Never \"say me\" or \"tell that\".",
+    "Reported questions use statement word order and no do / does / did.",
+    "Yes / no questions: ask + if / whether + clause.",
+    "Commands and requests: tell / ask + person + (not) to + base verb.",
+    "No backshift is needed if the reporting verb is present (says) or the fact is still true."
+  ],
+  "formulas": [
+    { "label": "Statement", "pattern": "Subject + said (that) / told + person + (that) + backshifted clause", "example": "\"I'm busy.\" → He said he was busy." },
+    { "label": "Wh- question", "pattern": "asked (+ person) + wh-word + subject + verb", "example": "\"Where is the station?\" → She asked where the station was." },
+    { "label": "Yes / no question", "pattern": "asked (+ person) + if / whether + subject + verb", "example": "\"Do you smoke?\" → The doctor asked if I smoked." },
+    { "label": "Command / request", "pattern": "told / asked + person + (not) to + base verb", "example": "\"Don't be late.\" → She told me not to be late." }
+  ],
+  "forms": [
+    {
+      "kind": "positive", "label": "Statements",
+      "pattern": "said (that) … / told me (that) …",
+      "examples": [
+        { "en": "\"I will call you.\" → He said he would call me.", "uz": "\"Senga qo'ng'iroq qilaman.\" → U menga qo'ng'iroq qilishini aytdi." },
+        { "en": "\"We have finished.\" → They told us they had finished.", "uz": "\"Biz tugatdik.\" → Ular bizga tugatganliklarini aytishdi." }
+      ]
+    },
+    {
+      "kind": "negative", "label": "Negative commands",
+      "pattern": "told / asked + person + not to …",
+      "examples": [
+        { "en": "\"Don't touch it!\" → She told the children not to touch it.", "uz": "\"Unga tegmanglar!\" → U bolalarga unga tegmaslikni aytdi." }
+      ]
+    },
+    {
+      "kind": "question", "label": "Questions",
+      "pattern": "asked + wh-word / if + statement order",
+      "examples": [
+        { "en": "\"What time is it?\" → He asked what time it was.", "uz": "\"Soat necha?\" → U soat necha ekanini so'radi." },
+        { "en": "\"Can you swim?\" → She asked if I could swim.", "uz": "\"Suza olasanmi?\" → U suza olishimni so'radi." }
+      ]
+    }
+  ],
+  "examples": [
+    { "en": "She said that she lived in Namangan.", "uz": "U Namanganda yashashini aytdi.", "note": "\"I live\" → she lived" },
+    { "en": "He told me he was working on a new project.", "uz": "U menga yangi loyiha ustida ishlayotganini aytdi." },
+    { "en": "They said they had already eaten.", "uz": "Ular allaqachon ovqatlanib bo'lishganini aytishdi.", "note": "\"We have eaten\" → had eaten" },
+    { "en": "My boss said I could leave early.", "uz": "Boshlig'im erta ketishim mumkinligini aytdi.", "note": "can → could" },
+    { "en": "She asked me where I had bought my jacket.", "uz": "U kurtkamni qayerdan sotib olganimni so'radi." },
+    { "en": "The officer asked whether we had anything to declare.", "uz": "Ofitser deklaratsiya qilinadigan biror narsamiz bor-yo'qligini so'radi." },
+    { "en": "The teacher told us to open our books.", "uz": "O'qituvchi bizga kitoblarimizni ochishni aytdi." },
+    { "en": "He said he would see me the next day.", "uz": "U ertasi kuni men bilan ko'rishishini aytdi.", "note": "tomorrow → the next day" }
+  ],
+  "mistakes": [
+    { "wrong": "She said me that she was tired.", "right": "She told me that she was tired. / She said that she was tired.", "whyUz": "\"Say\" dan keyin kishi qo'yilmaydi; kishi bo'lsa — \"tell\"." },
+    { "wrong": "He told that he was busy.", "right": "He said that he was busy. / He told me that he was busy.", "whyUz": "\"Tell\" dan keyin albatta kishi bo'lishi kerak." },
+    { "wrong": "She asked me where did I live.", "right": "She asked me where I lived.", "whyUz": "O'zlashtirma savolda darak gap tartibi, \"did\" tushadi." },
+    { "wrong": "He asked me do I like football.", "right": "He asked me if I liked football.", "whyUz": "Ha/yo'q savollarida \"if/whether\" qo'shiladi, \"do\" tushadi." },
+    { "wrong": "She told me don't be late.", "right": "She told me not to be late.", "whyUz": "Inkor buyruq: told + kishi + not to + fe'l." }
+  ],
+  "practice": [
+    {
+      "id": "p1", "type": "mc",
+      "prompt": "\"I am hungry,\" Tom said. → Tom said that he ___ hungry.",
+      "options": [
+        { "text": "is", "why": "Kirish fe'li o'tgan zamonda (said) — zamon bir qadam orqaga: is → was." },
+        { "text": "was" },
+        { "text": "has been", "why": "Present Simple orqaga siljiganda Past Simple bo'ladi." }
+      ],
+      "answer": 1,
+      "explainUz": "Backshift: am/is → was."
+    },
+    {
+      "id": "p2", "type": "gap",
+      "prompt": "She ___ me that she had lost her keys.",
+      "answers": ["told"],
+      "traps": [{ "answer": "said", "why": "Kishi (me) bilan \"tell\" ishlatiladi: She told me… (\"said me\" — xato)." }],
+      "explainUz": "tell + kishi + (that)…"
+    },
+    {
+      "id": "p3", "type": "correct",
+      "prompt": "He asked me what time does the film start.",
+      "answers": ["He asked me what time the film started.", "He asked me what time the film starts."],
+      "explainUz": "O'zlashtirma savolda \"does\" tushadi va darak tartib: what time the film started."
+    },
+    {
+      "id": "p4", "type": "build",
+      "prompt": "Report the question.",
+      "cue": "\"Are you a student?\" she asked me.",
+      "answers": ["She asked me if I was a student.", "She asked me whether I was a student.", "She asked if I was a student.", "She asked whether I was a student."],
+      "traps": [{ "answer": "She asked me was I a student.", "why": "Darak gap tartibi va \"if/whether\" kerak: if I was a student." }],
+      "explainUz": "Ha/yo'q savol → asked + if/whether + ega + fe'l."
+    },
+    {
+      "id": "p5", "type": "order",
+      "words": ["The", "doctor", "told", "me", "to", "stay", "in", "bed."],
+      "explainUz": "Buyruq: told + kishi + to + fe'l."
+    },
+    {
+      "id": "p6", "type": "translate",
+      "uz": "U menga ertaga kelishini aytdi (o'zlashtirma gap).",
+      "answers": ["He told me he would come the next day.", "She told me she would come the next day.", "He told me that he would come the next day.", "She told me that she would come the next day.", "He told me he would come the following day.", "She told me she would come the following day.", "He said he would come the next day.", "She said she would come the next day."],
+      "hint": "will → would; tomorrow → the next day",
+      "explainUz": "will → would; tomorrow → the next day."
+    },
+    {
+      "id": "p7", "type": "error",
+      "parts": ["She", "asked", "us", "don't", "make", "noise."],
+      "wrong": 3, "fix": "not to",
+      "explainUz": "Inkor iltimos: asked + kishi + not to + fe'l."
+    },
+    {
+      "id": "p8", "type": "mc",
+      "prompt": "\"I'll help you tomorrow.\" → He said he ___ me ___.",
+      "options": [
+        { "text": "would help / the next day" },
+        { "text": "will help / tomorrow", "why": "Kirish fe'li o'tgan zamonda — will → would, tomorrow → the next day." },
+        { "text": "would help / tomorrow", "why": "Vaqt so'zi ham o'zgaradi: tomorrow → the next day (agar gap boshqa kuni yetkazilsa)." }
+      ],
+      "answer": 0,
+      "explainUz": "will → would; tomorrow → the next day."
+    }
+  ],
+  "assessment": [
+    {
+      "id": "t1", "type": "mc",
+      "prompt": "\"We have finished the project.\" → They said they ___ the project.",
+      "options": [{ "text": "have finished", "why": "Present Perfect orqaga siljiydi: had finished." }, { "text": "had finished" }, { "text": "finish", "why": "Zamon orqaga suriladi, oldinga emas." }],
+      "answer": 1,
+      "explainUz": "Present Perfect → Past Perfect."
+    },
+    {
+      "id": "t2", "type": "gap",
+      "prompt": "\"Where do you work?\" → She asked me where I ___.",
+      "answers": ["worked"],
+      "traps": [{ "answer": "did work", "why": "O'zlashtirma savolda \"did\" ishlatilmaydi." }, { "answer": "do work", "why": "\"Do\" tushadi va zamon orqaga suriladi: worked." }],
+      "explainUz": "Darak tartib + backshift: where I worked."
+    },
+    {
+      "id": "t3", "type": "correct",
+      "prompt": "He said me that he was leaving.",
+      "answers": ["He told me that he was leaving.", "He told me he was leaving.", "He said that he was leaving.", "He said he was leaving."],
+      "explainUz": "\"Say\" bilan kishi yo'q; kishi bo'lsa — \"tell\"."
+    },
+    {
+      "id": "t4", "type": "build",
+      "prompt": "Report the command.",
+      "cue": "\"Don't open the window,\" the teacher said to us.",
+      "answers": ["The teacher told us not to open the window.", "The teacher asked us not to open the window."],
+      "explainUz": "told + kishi + not to + fe'l."
+    },
+    {
+      "id": "t5", "type": "order",
+      "words": ["He", "asked", "if", "I", "could", "help", "him."],
+      "explainUz": "can → could; ha/yo'q savol — if."
+    },
+    {
+      "id": "t6", "type": "translate",
+      "uz": "U mendan qayerda yashashimni so'radi.",
+      "answers": ["He asked me where I lived.", "She asked me where I lived.", "He asked where I lived.", "She asked where I lived."],
+      "traps": [{ "answer": "He asked me where do I live.", "why": "Darak tartib, \"do\" siz va backshift: where I lived." }],
+      "explainUz": "asked + where + I + lived."
+    },
+    {
+      "id": "t7", "type": "error",
+      "parts": ["She", "told", "that", "she", "was", "getting", "married."],
+      "wrong": 1, "fix": "said",
+      "explainUz": "\"Tell\" dan keyin kishi bo'lishi kerak; kishi yo'q bo'lsa — \"said\"."
+    },
+    {
+      "id": "t8", "type": "mc",
+      "prompt": "\"I can't come.\" → She said she ___ come.",
+      "options": [{ "text": "couldn't" }, { "text": "can't not", "why": "Bu qo'sh inkor va zamon ham o'zgarmagan." }, { "text": "didn't can", "why": "\"Can\" ning o'tgan shakli — could; \"didn't can\" deb bo'lmaydi." }],
+      "answer": 0,
+      "explainUz": "can't → couldn't."
+    }
+  ]
+}

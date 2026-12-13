@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react';
 
-const COLORS = ['#14b8a6', '#f59e0b', '#f43f5e', '#38bdf8', '#a3e635', '#fbbf24'];
+const COLORS = ['#1278f5', '#f59e0b', '#f43f5e', '#38bdf8', '#a3e635', '#fbbf24'];
 
 /** A short burst of confetti over the page (canvas, no dependencies). */
 export function Confetti({ fire }: { fire: boolean }) {

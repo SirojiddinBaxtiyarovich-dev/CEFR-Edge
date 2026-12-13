@@ -1,0 +1,206 @@
+{
+  "meta": {
+    "id": "b1-present-perfect",
+    "level": "B1",
+    "order": 1,
+    "title": "Present Perfect vs Past Simple",
+    "titleUz": "Hozirgi tugallangan zamon va o'tgan oddiy zamon",
+    "summary": "Tajriba, natija va hozirgacha davom etayotgan holatlar: have done vs did.",
+    "minutes": 25,
+    "tags": ["present perfect", "have", "has", "past participle", "ever", "never", "already", "yet", "just", "for", "since"]
+  },
+  "intro": {
+    "en": "The Present Perfect (have / has + past participle) connects the past with the present. We use it for experiences, recent actions with a result now, and situations that started in the past and continue now. The Past Simple is for finished actions at a finished time.",
+    "uz": "Present Perfect (have / has + fe'lning 3-shakli) o'tmishni hozirgi payt bilan bog'laydi. U tajriba, natijasi hozir ko'rinib turgan yaqindagi ish va o'tmishda boshlanib hozir ham davom etayotgan holatlar uchun ishlatiladi. Past Simple esa tugagan vaqtdagi tugagan ishlar uchun."
+  },
+  "explanationUz": [
+    "O'zbek tilida bu farq yo'q: \"Men Londonda bo'lganman\" ham, \"Men o'tgan yili Londonda bo'ldim\" ham o'tgan zamon. Ingliz tilida esa birinchisi — Present Perfect (I have been to London — hayotimdagi tajriba, qachonligi muhim emas), ikkinchisi — Past Simple (I went to London last year — aniq tugagan vaqt).",
+    "Asosiy qoida: agar gapda aniq o'tgan vaqt bo'lsa (yesterday, last week, in 2019, two days ago, when I was a child) — faqat Past Simple. \"I have seen him yesterday\" — xato. Agar vaqt aytilmagan yoki hali tugamagan bo'lsa (ever, never, already, yet, just, today, this week, so far) — ko'pincha Present Perfect.",
+    "Present Perfect'ning uch asosiy ishlatilishi: (1) Tajriba: \"Have you ever tried sushi?\" (2) Hozirgi natija: \"I've lost my keys\" (hozir kalitim yo'q). (3) Hozirgacha davom etayotgan holat \"for\" va \"since\" bilan: \"I have lived here for five years / since 2020\" (hozir ham shu yerda yashayman).",
+    "\"For\" — davomiylik (for two hours, for ten years), \"since\" — boshlanish nuqtasi (since Monday, since 2015, since I was a child). O'zbekchadagi \"…dan beri\" — since, \"…davomida\" — for.",
+    "\"Already\" (allaqachon) va \"just\" (hozirgina) odatda have va fe'l orasida: \"I've just eaten.\" \"Yet\" (hali, allaqachonmi) inkor va savolda gap oxirida: \"Have you finished yet?\" \"I haven't finished yet.\" \"Been\" va \"gone\": \"She has been to Paris\" (borib qaytgan), \"She has gone to Paris\" (ketgan, hozir u yerda)."
+  ],
+  "rules": [
+    "Present Perfect = have / has + past participle (worked, seen, gone, written).",
+    "Use it for life experiences without a specific time: I've visited Japan.",
+    "Use it for past actions with a present result: She has broken her leg (it is still broken).",
+    "Use it with for / since for situations that continue now: We've known each other for ten years.",
+    "Never use it with a finished time expression (yesterday, last year, ago, in 2010): use the Past Simple.",
+    "already / just go between have and the participle; yet goes at the end of negatives and questions.",
+    "been to = went and came back; gone to = went and is still there."
+  ],
+  "formulas": [
+    { "label": "Positive", "pattern": "Subject + have / has + past participle", "example": "I've finished my report." },
+    { "label": "Negative", "pattern": "Subject + haven't / hasn't + past participle (+ yet)", "example": "He hasn't called yet." },
+    { "label": "Question", "pattern": "Have / Has + subject + (ever) + past participle?", "example": "Have you ever been to Khiva?" },
+    { "label": "Duration", "pattern": "have / has + participle + for (period) / since (point)", "example": "She has worked here since 2018." },
+    { "label": "Past Simple contrast", "pattern": "finished time → Subject + past form", "example": "I visited Khiva in 2019." }
+  ],
+  "forms": [
+    {
+      "kind": "positive", "label": "Positive",
+      "pattern": "I've seen · she's seen · they've seen",
+      "examples": [
+        { "en": "I've read this book three times.", "uz": "Men bu kitobni uch marta o'qiganman." },
+        { "en": "She has just left.", "uz": "U hozirgina ketdi." }
+      ]
+    },
+    {
+      "kind": "negative", "label": "Negative",
+      "pattern": "I haven't seen · he hasn't seen",
+      "examples": [
+        { "en": "I haven't seen that film.", "uz": "Men u filmni ko'rmaganman." },
+        { "en": "They haven't arrived yet.", "uz": "Ular hali yetib kelishmadi." }
+      ]
+    },
+    {
+      "kind": "question", "label": "Question",
+      "pattern": "Have you seen …? · How long has she …?",
+      "examples": [
+        { "en": "Have you ever ridden a horse?", "uz": "Hech otga minganmisan?" },
+        { "en": "How long have you lived in Tashkent?", "uz": "Toshkentda qancha vaqtdan beri yashaysiz?" }
+      ]
+    },
+    {
+      "kind": "short-answer", "label": "Short answers",
+      "pattern": "Yes, I have. / No, I haven't.",
+      "examples": [
+        { "en": "Has he finished? — No, he hasn't.", "uz": "U tugatdimi? — Yo'q, hali tugatmadi." }
+      ]
+    }
+  ],
+  "examples": [
+    { "en": "I've never been to America.", "uz": "Men hech qachon Amerikada bo'lmaganman.", "note": "Tajriba." },
+    { "en": "I went to Istanbul last summer.", "uz": "O'tgan yozda Istanbulga bordim.", "note": "Aniq vaqt — Past Simple." },
+    { "en": "Oh no! I've forgotten my passport.", "uz": "Voy! Pasportimni unutib qo'ydim.", "note": "Natija hozir muhim." },
+    { "en": "We have been married for twenty years.", "uz": "Turmush qurganimizga yigirma yil bo'ldi.", "note": "for + davomiylik." },
+    { "en": "He has worked at this company since 2019.", "uz": "U 2019-yildan beri shu kompaniyada ishlaydi.", "note": "since + boshlanish nuqtasi." },
+    { "en": "Have you done your homework yet?", "uz": "Uy vazifangni qildingmi (allaqachon)?" },
+    { "en": "My sister has gone to Moscow.", "uz": "Opam Moskvaga ketgan (hozir o'sha yerda)." },
+    { "en": "When did you start learning English?", "uz": "Ingliz tilini qachon o'rgana boshlagansiz?", "note": "\"When\" savoli — Past Simple." }
+  ],
+  "mistakes": [
+    { "wrong": "I have seen him yesterday.", "right": "I saw him yesterday.", "whyUz": "\"Yesterday\" — tugagan aniq vaqt; u bilan Present Perfect ishlatilmaydi." },
+    { "wrong": "I live here since 2015.", "right": "I have lived here since 2015.", "whyUz": "O'tmishda boshlanib hozir davom etayotgan holat — Present Perfect + since." },
+    { "wrong": "I have lived here since five years.", "right": "I have lived here for five years.", "whyUz": "Davomiylik (besh yil) — for; since faqat boshlanish nuqtasi bilan." },
+    { "wrong": "When have you arrived?", "right": "When did you arrive?", "whyUz": "\"When\" aniq vaqtni so'raydi — Past Simple." },
+    { "wrong": "She has went home.", "right": "She has gone home.", "whyUz": "Have/has dan keyin 3-shakl: go — went — gone." }
+  ],
+  "practice": [
+    {
+      "id": "p1", "type": "mc",
+      "prompt": "I ___ this film. Let's watch something else.",
+      "options": [
+        { "text": "saw yesterday", "why": "Agar \"yesterday\" desangiz Past Simple to'g'ri bo'lardi, lekin bu yerda tajriba va hozirgi natija aytilyapti, vaqt kerak emas." },
+        { "text": "have already seen" },
+        { "text": "have seen yesterday", "why": "\"Yesterday\" bilan Present Perfect ishlatilmaydi." }
+      ],
+      "answer": 1,
+      "explainUz": "Natija hozir muhim (boshqa film ko'raylik) — Present Perfect: have already seen."
+    },
+    {
+      "id": "p2", "type": "gap",
+      "prompt": "She has been a teacher ___ 2010.",
+      "answers": ["since"],
+      "traps": [{ "answer": "for", "why": "\"2010\" — boshlanish nuqtasi, shuning uchun since." }, { "answer": "from", "why": "Present Perfect bilan boshlanish nuqtasi \"since\" bilan beriladi." }],
+      "explainUz": "Boshlanish nuqtasi — since; davomiylik — for."
+    },
+    {
+      "id": "p3", "type": "correct",
+      "prompt": "We have visited Bukhara two years ago.",
+      "answers": ["We visited Bukhara two years ago."],
+      "explainUz": "\"Ago\" — tugagan vaqt: Past Simple."
+    },
+    {
+      "id": "p4", "type": "build",
+      "prompt": "Ask about experience with \"ever\".",
+      "cue": "you / ever / eat / Indian food",
+      "answers": ["Have you ever eaten Indian food?"],
+      "traps": [{ "answer": "Have you ever ate Indian food?", "why": "Have dan keyin 3-shakl: eat — ate — eaten." }, { "answer": "Did you ever eat Indian food?", "why": "Amerika ingliz tilida ba'zan shunday deyiladi, lekin bu dars Present Perfect'ni mashq qiladi: hayotiy tajriba — Have you ever eaten…?" }],
+      "explainUz": "Have + you + ever + 3-shakl (eaten)?"
+    },
+    {
+      "id": "p5", "type": "order",
+      "words": ["I", "haven't", "finished", "my", "essay", "yet."],
+      "explainUz": "\"Yet\" inkor gap oxirida."
+    },
+    {
+      "id": "p6", "type": "translate",
+      "uz": "Men u yerda besh yildan beri yashayman.",
+      "answers": ["I have lived there for five years.", "I've lived there for five years.", "I have been living there for five years.", "I've been living there for five years."],
+      "traps": [{ "answer": "I live there for five years.", "why": "Hozirgacha davom etayotgan holat — Present Perfect: I have lived." }, { "answer": "I have lived there since five years.", "why": "\"Besh yil\" — davomiylik, \"for\" kerak." }],
+      "explainUz": "Hozirgacha davom etayotgan holat + davomiylik: have lived … for five years."
+    },
+    {
+      "id": "p7", "type": "error",
+      "parts": ["When", "have", "you", "met", "your", "wife?"],
+      "wrong": 1, "fix": "did (When did you meet…?)",
+      "explainUz": "\"When\" bilan Past Simple: When did you meet your wife?"
+    },
+    {
+      "id": "p8", "type": "mc",
+      "prompt": "Ali isn't here. He ___ to the bank.",
+      "options": [
+        { "text": "has been", "why": "\"Has been to\" — borib qaytgan degani; lekin Ali hozir bu yerda emas." },
+        { "text": "has gone" },
+        { "text": "went yesterday", "why": "Ali hozir yo'qligi — hozirgi natija; bu yerda vaqt aytilmagan." }
+      ],
+      "answer": 1,
+      "explainUz": "has gone to — ketgan, hali qaytmagan."
+    }
+  ],
+  "assessment": [
+    {
+      "id": "t1", "type": "mc",
+      "prompt": "I ___ my phone. Can you help me find it?",
+      "options": [{ "text": "lost", "why": "Gap hozirgi natija haqida (hozir telefon yo'q), vaqt aytilmagan — Present Perfect tabiiyroq." }, { "text": "have lost" }, { "text": "have losed", "why": "\"Lose\" noto'g'ri fe'l: lost." }],
+      "answer": 1,
+      "explainUz": "Hozirgi natija — have lost."
+    },
+    {
+      "id": "t2", "type": "gap",
+      "prompt": "They have known each other ___ ten years.",
+      "answers": ["for"],
+      "traps": [{ "answer": "since", "why": "\"Ten years\" — davomiylik: for." }],
+      "explainUz": "Davomiylik — for."
+    },
+    {
+      "id": "t3", "type": "correct",
+      "prompt": "Did you ever see a ghost?",
+      "answers": ["Have you ever seen a ghost?"],
+      "explainUz": "Hayotiy tajriba — Present Perfect: Have you ever seen…?"
+    },
+    {
+      "id": "t4", "type": "build",
+      "prompt": "Write a sentence with \"just\".",
+      "cue": "the film / just / start",
+      "answers": ["The film has just started.", "The film's just started."],
+      "explainUz": "has + just + 3-shakl."
+    },
+    {
+      "id": "t5", "type": "order",
+      "words": ["How", "long", "have", "you", "worked", "here?"],
+      "explainUz": "How long + have + ega + 3-shakl?"
+    },
+    {
+      "id": "t6", "type": "translate",
+      "uz": "Men hech qachon samolyotda uchmaganman.",
+      "answers": ["I have never flown in a plane.", "I've never flown in a plane.", "I have never flown on a plane.", "I've never flown on a plane.", "I have never travelled by plane.", "I've never travelled by plane.", "I have never been on a plane.", "I've never been on a plane."],
+      "hint": "uchmoq = fly (flew, flown)",
+      "explainUz": "Tajriba yo'q — have never + 3-shakl."
+    },
+    {
+      "id": "t7", "type": "error",
+      "parts": ["She", "has", "finished", "the", "project", "last", "Monday."],
+      "wrong": 1, "fix": "(remove \"has\": She finished…)",
+      "explainUz": "\"Last Monday\" — tugagan vaqt: She finished the project last Monday."
+    },
+    {
+      "id": "t8", "type": "mc",
+      "prompt": "\"Have you sent the email?\" \"Not ___.\"",
+      "options": [{ "text": "already", "why": "\"Already\" inkor javobda ishlatilmaydi." }, { "text": "yet" }, { "text": "just", "why": "\"Not just\" bu ma'noni bermaydi." }],
+      "answer": 1,
+      "explainUz": "Inkor va savolda — yet."
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "meta": {
+    "id": "c1-mixed-conditionals",
+    "level": "C1",
+    "order": 1,
+    "title": "Mixed conditionals",
+    "titleUz": "Aralash shart gaplar",
+    "summary": "O'tmishdagi shartning hozirgi natijasi va hozirgi holatning o'tmishdagi natijasi.",
+    "minutes": 25,
+    "tags": ["mixed conditionals", "conditionals", "would", "would have", "if I had", "unreal past", "aralash shart"]
+  },
+  "intro": {
+    "en": "Mixed conditionals combine two different times. Past condition → present result: If I had taken that job, I would be rich now. Present (permanent) condition → past result: If I weren't so shy, I would have spoken to her at the party.",
+    "uz": "Aralash shart gaplar ikki xil vaqtni birlashtiradi. O'tmishdagi shart → hozirgi natija: O'sha ishga kirganimda edi, hozir boy bo'lardim. Hozirgi (doimiy) holat → o'tmishdagi natija: Bunchalik uyatchan bo'lmaganimda, ziyofatda u bilan gaplashgan bo'lardim."
+  },
+  "explanationUz": [
+    "Ikkinchi va uchinchi shart gaplarda ikkala qism bir vaqtga tegishli: ikkinchisi — hozir/kelajak, uchinchisi — o'tmish. Hayotda esa o'tmishdagi voqea hozirgi holatga ta'sir qiladi va aksincha. Aralash shart gaplar aynan shuni ifodalaydi.",
+    "1-tur: o'tmishdagi xayoliy shart + hozirgi xayoliy natija. Shakl: If + had + 3-shakl (Past Perfect), would + asl fe'l. \"If I had studied medicine, I would be a doctor now.\" — Tibbiyotni o'qimaganman (o'tmish), shuning uchun hozir shifokor emasman (hozir). Ko'pincha \"now\", \"today\", \"still\" kabi so'zlar hozirgi natijani ko'rsatadi.",
+    "2-tur: hozirgi (doimiy, umumiy) xayoliy holat + o'tmishdagi xayoliy natija. Shakl: If + Past Simple, would have + 3-shakl. \"If she spoke French, she would have got the job in Paris.\" — U frantsuzcha gapirmaydi (umuman, hozir ham), shuning uchun o'sha ishga olinmadi (o'tmish).",
+    "Qaysi turni tanlashni bilish uchun har bir qismga alohida savol bering: shart QACHONGI haqiqatga zid? Natija QACHONGI haqiqatga zid? Shart o'tmishda bo'lsa — had done; doimiy holat bo'lsa — did/were. Natija hozir bo'lsa — would do; o'tmishda bo'lsa — would have done.",
+    "Natija qismida could va might ham ishlatiladi: \"If I hadn't lost my passport, I could be in Dubai now.\" \"If he weren't so careless, he might not have crashed the car.\""
+  ],
+  "rules": [
+    "Past condition → present result: If + past perfect, would / could / might + base verb.",
+    "Present or permanent condition → past result: If + past simple, would / could / might + have + past participle.",
+    "Decide the time of each clause separately; the two clauses do not have to match.",
+    "Time markers help: now, today, still (present result); yesterday, last year, at the party (past result).",
+    "Use \"were\" for all persons in formal English: If I were more patient…",
+    "Never use would in the if-clause.",
+    "Negatives follow the same patterns: If I hadn't missed the bus, I wouldn't be late now."
+  ],
+  "formulas": [
+    { "label": "Past → present", "pattern": "If + had + past participle, would + base verb (now)", "example": "If I had saved money, I wouldn't be in debt now." },
+    { "label": "Present → past", "pattern": "If + past simple / were, would have + past participle", "example": "If he were more organised, he wouldn't have missed the deadline." },
+    { "label": "With could / might", "pattern": "…, could / might (have) + verb", "example": "If you had listened, you might understand it now." }
+  ],
+  "forms": [
+    {
+      "kind": "other", "label": "Past condition → present result",
+      "pattern": "If I had …-ed, I would … now",
+      "examples": [
+        { "en": "If I had gone to bed earlier, I wouldn't be so tired now.", "uz": "Ertaroq yotganimda, hozir bunchalik charchagan bo'lmasdim." },
+        { "en": "If we had booked a table, we would be eating now.", "uz": "Stol band qilganimizda, hozir ovqatlanayotgan bo'lardik." }
+      ]
+    },
+    {
+      "kind": "other", "label": "Present condition → past result",
+      "pattern": "If I were / did …, I would have …-ed",
+      "examples": [
+        { "en": "If I weren't afraid of heights, I would have climbed the tower.", "uz": "Balandlikdan qo'rqmaganimda, minoraga chiqqan bo'lardim." },
+        { "en": "If she didn't live so far away, she would have come to the wedding.", "uz": "U bunchalik uzoqda yashamaganida, to'yga kelgan bo'lardi." }
+      ]
+    }
+  ],
+  "examples": [
+    { "en": "If I had learned English as a child, I would be fluent now.", "uz": "Bolaligimda ingliz tilini o'rganganimda, hozir erkin gapirardim." },
+    { "en": "If she hadn't moved to London, she wouldn't know her husband.", "uz": "U Londonga ko'chmaganida, eri bilan tanish bo'lmasdi." },
+    { "en": "If he were a better driver, he wouldn't have had the accident.", "uz": "U yaxshiroq haydovchi bo'lganida, avariyaga uchramagan bo'lardi." },
+    { "en": "If I didn't have to work tomorrow, I would have stayed at the party longer.", "uz": "Ertaga ishlashim shart bo'lmaganida, ziyofatda uzoqroq qolgan bo'lardim." },
+    { "en": "If you had taken the medicine, you would feel better now.", "uz": "Dorini ichganingda, hozir o'zingni yaxshiroq his qilarding." },
+    { "en": "If I weren't so busy, I would have answered your email.", "uz": "Bunchalik band bo'lmaganimda, xatingga javob bergan bo'lardim." },
+    { "en": "If they hadn't invested in technology, the company might not exist today.", "uz": "Ular texnologiyaga sarmoya kiritmaganida, kompaniya bugun mavjud bo'lmasligi mumkin edi." },
+    { "en": "If I spoke Korean, I could have helped the tourists yesterday.", "uz": "Koreyscha gapirganimda, kecha turistlarga yordam bera olgan bo'lardim." }
+  ],
+  "mistakes": [
+    { "wrong": "If I studied harder at school, I would have a better job now.", "right": "If I had studied harder at school, I would have a better job now.", "whyUz": "Maktabdagi o'qish — o'tmish, shuning uchun shart Past Perfect bilan: had studied. \"If I studied\" hozirgi holatni bildirib qoladi." },
+    { "wrong": "If I had taken the job, I would have been rich now.", "right": "If I had taken the job, I would be rich now.", "whyUz": "\"Now\" — natija hozirgi: would + asl fe'l." },
+    { "wrong": "If I would have known, I would be there now.", "right": "If I had known, I would be there now.", "whyUz": "\"If\" qismida \"would\" ishlatilmaydi." },
+    { "wrong": "If he wasn't so lazy, he would pass the exam last week.", "right": "If he weren't (wasn't) so lazy, he would have passed the exam last week.", "whyUz": "\"Last week\" — natija o'tmishda: would have passed." }
+  ],
+  "practice": [
+    {
+      "id": "p1", "type": "mc",
+      "prompt": "If I had accepted that offer, I ___ in New York now.",
+      "options": [
+        { "text": "would have lived", "why": "\"Now\" natija hozir ekanini ko'rsatadi — would + asl fe'l." },
+        { "text": "would live" },
+        { "text": "will live", "why": "Xayoliy vaziyat — would; \"will\" real kelajak uchun." }
+      ],
+      "answer": 1,
+      "explainUz": "O'tmishdagi shart (had accepted) → hozirgi natija (would live now)."
+    },
+    {
+      "id": "p2", "type": "gap",
+      "prompt": "If she ___ (be) more confident, she would have applied for the promotion.",
+      "answers": ["were", "was"],
+      "traps": [{ "answer": "had been", "why": "Bu uchinchi shart bo'lib qoladi; ishonchsizlik — uning doimiy xususiyati (hozir ham), shuning uchun Past Simple: were." }],
+      "explainUz": "Doimiy holat (were) → o'tmishdagi natija (would have applied)."
+    },
+    {
+      "id": "p3", "type": "correct",
+      "prompt": "If I hadn't missed the flight, I would have been on the beach now.",
+      "answers": ["If I hadn't missed the flight, I would be on the beach now.", "If I had not missed the flight, I would be on the beach now."],
+      "explainUz": "\"Now\" — hozirgi natija: would be."
+    },
+    {
+      "id": "p4", "type": "build",
+      "prompt": "Write a mixed conditional: He didn't save money (past), so he can't buy a house (now).",
+      "cue": "he / save money // he / can / buy a house now",
+      "answers": ["If he had saved money, he could buy a house now.", "If he'd saved money, he could buy a house now.", "If he had saved money, he would be able to buy a house now.", "He could buy a house now if he had saved money."],
+      "traps": [{ "answer": "If he had saved money, he could have bought a house now.", "why": "\"Now\" — natija hozir: could buy." }],
+      "explainUz": "had saved (o'tmish) → could buy now (hozir)."
+    },
+    {
+      "id": "p5", "type": "order",
+      "words": ["If", "I", "weren't", "allergic", "to", "cats,", "I", "would", "have", "adopted", "that", "kitten."],
+      "explainUz": "Doimiy holat (weren't allergic) → o'tmish natijasi (would have adopted)."
+    },
+    {
+      "id": "p6", "type": "translate",
+      "uz": "Agar u xaritani olib kelganida edi, biz hozir adashib qolmagan bo'lardik.",
+      "answers": ["If he had brought the map, we wouldn't be lost now.", "If she had brought the map, we wouldn't be lost now.", "If he had brought the map, we would not be lost now.", "If she had brought the map, we would not be lost now.", "If he'd brought the map, we wouldn't be lost now.", "If she'd brought the map, we wouldn't be lost now."],
+      "hint": "adashib qolgan = lost",
+      "explainUz": "had brought (o'tmish) → wouldn't be lost now (hozir)."
+    },
+    {
+      "id": "p7", "type": "error",
+      "parts": ["If", "you", "had", "listened,", "you", "would", "have", "known", "the", "answer", "now."],
+      "wrong": 6, "fix": "(would know … now)",
+      "explainUz": "\"Now\" — hozirgi natija: you would know the answer now."
+    },
+    {
+      "id": "p8", "type": "mc",
+      "prompt": "\"If I didn't have a fear of flying, I would have visited you in Canada.\" What is true?",
+      "options": [
+        { "text": "I am afraid of flying and I didn't visit you." },
+        { "text": "I was afraid of flying once, but not now.", "why": "\"Didn't have\" — doimiy, hozirgi holat; qo'rquv hali ham bor." },
+        { "text": "I will visit you if I stop being afraid.", "why": "Gap o'tmishdagi natija haqida (would have visited) — tashrif bo'lmagan." }
+      ],
+      "answer": 0,
+      "explainUz": "Hozirgi holat (qo'rquv bor) → o'tmish natijasi (borilmagan)."
+    }
+  ],
+  "assessment": [
+    {
+      "id": "t1", "type": "mc",
+      "prompt": "If I hadn't eaten so much, I ___ sick now.",
+      "options": [{ "text": "wouldn't feel" }, { "text": "wouldn't have felt", "why": "\"Now\" — hozirgi natija." }, { "text": "won't feel", "why": "Xayoliy natija — would." }],
+      "answer": 0,
+      "explainUz": "Past Perfect shart → would + asl fe'l (now)."
+    },
+    {
+      "id": "t2", "type": "gap",
+      "prompt": "If he ___ (not / be) so stubborn, he would have apologised yesterday.",
+      "answers": ["weren't", "wasn't", "were not", "was not"],
+      "traps": [{ "answer": "hadn't been", "why": "O'jarlik — uning doimiy xarakteri (hozir ham), shuning uchun Past Simple: weren't." }],
+      "explainUz": "Doimiy xususiyat → Past Simple; natija o'tmishda → would have."
+    },
+    {
+      "id": "t3", "type": "correct",
+      "prompt": "If I would have taken the train, I would be home by now.",
+      "answers": ["If I had taken the train, I would be home by now.", "If I'd taken the train, I would be home by now.", "If I had taken the train, I'd be home by now."],
+      "explainUz": "\"If\" qismida Past Perfect: had taken."
+    },
+    {
+      "id": "t4", "type": "build",
+      "prompt": "Write a mixed conditional: I'm not tall (always), so I didn't become a basketball player.",
+      "cue": "I / be / taller // I / become / a basketball player",
+      "answers": ["If I were taller, I would have become a basketball player.", "If I was taller, I would have become a basketball player.", "If I were taller, I might have become a basketball player.", "If I were taller, I could have become a basketball player."],
+      "explainUz": "Doimiy holat (were taller) → o'tmish natijasi (would have become)."
+    },
+    {
+      "id": "t5", "type": "order",
+      "words": ["We", "would", "be", "rich", "if", "we", "had", "bought", "that", "land."],
+      "explainUz": "would be (hozir) + if + had bought (o'tmish)."
+    },
+    {
+      "id": "t6", "type": "translate",
+      "uz": "Agar men nemis tilini bilganimda, o'tgan yili Berlinga ishga ketgan bo'lardim.",
+      "answers": ["If I knew German, I would have gone to work in Berlin last year.", "If I spoke German, I would have gone to work in Berlin last year.", "If I knew German, I would have gone to Berlin to work last year.", "If I spoke German, I would have gone to Berlin to work last year.", "If I knew German, I would have moved to Berlin for work last year."],
+      "hint": "Nemis tilini bilmaslik — hozir ham davom etayotgan holat.",
+      "explainUz": "Hozirgi holat (knew / spoke) → o'tmish natijasi (would have gone)."
+    },
+    {
+      "id": "t7", "type": "error",
+      "parts": ["If", "she", "had", "been", "born", "in", "Spain,", "she", "would", "have", "spoken", "Spanish", "fluently", "now."],
+      "wrong": 9, "fix": "(would speak … now)",
+      "explainUz": "\"Now\" — hozirgi natija: she would speak Spanish fluently now."
+    },
+    {
+      "id": "t8", "type": "mc",
+      "prompt": "Which sentence is a PAST → PRESENT mixed conditional?",
+      "options": [{ "text": "If you had warned me, I wouldn't be in trouble now." }, { "text": "If you warned me, I wouldn't be in trouble.", "why": "Bu ikkinchi shart gap (ikkalasi hozir/kelajak)." }, { "text": "If you had warned me, I wouldn't have got into trouble.", "why": "Bu uchinchi shart gap (ikkalasi o'tmish)." }],
+      "answer": 0,
+      "explainUz": "had warned (o'tmish) → wouldn't be now (hozir)."
+    }
+  ]
+}

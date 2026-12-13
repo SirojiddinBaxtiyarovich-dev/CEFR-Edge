@@ -3,6 +3,7 @@ import { GraduationCap, CheckCircle2, XCircle, RotateCcw, ArrowRight, Info } fro
 import { PageHeader, Card, Button, Badge, ProgressBar } from '@/components/ui';
 import { CEFR_QUESTIONS, calculateCefrResult } from '@/services/demoData';
 import type { CefrLevel, CefrResult } from '@/types';
+import { useExamFocus } from '@/seasons';
 
 const LEVEL_ORDER: CefrLevel[] = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
 
@@ -35,6 +36,7 @@ export function CefrPage() {
   };
 
   const answeredCount = answers.filter((a) => a !== null).length;
+  useExamFocus(!submitted && answeredCount > 0); // calm visuals while the test is in progress
 
   return (
     <div>

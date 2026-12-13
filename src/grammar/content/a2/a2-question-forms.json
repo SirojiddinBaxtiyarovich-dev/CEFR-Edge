@@ -1,0 +1,213 @@
+{
+  "meta": {
+    "id": "a2-question-forms",
+    "level": "A2",
+    "order": 6,
+    "title": "Making questions: do / does / did and wh-words",
+    "titleUz": "Savol tuzish: do / does / did va so'roq so'zlari",
+    "summary": "Suhbatni davom ettirish uchun to'g'ri savol berish: Do you…? Where did you…? Who called?",
+    "minutes": 25,
+    "tags": ["questions", "savol", "do", "does", "did", "wh-questions", "what", "where", "why", "how", "who", "word order", "speaking"]
+  },
+  "intro": {
+    "en": "To keep a conversation going you need to ask questions. In English the word order changes in a question: the auxiliary verb (do, does, did, am, is, are, can, will…) comes before the subject. Do you like tea? Where did you go? What is she doing?",
+    "uz": "Suhbatni davom ettirish uchun savol bera olish kerak. Ingliz tilida savolda so'z tartibi o'zgaradi: yordamchi fe'l (do, does, did, am, is, are, can, will…) egadan oldin keladi. Choy yoqadimi? Qayerga bording? U nima qilyapti?"
+  },
+  "explanationUz": [
+    "O'zbek tilida savol ko'pincha \"-mi\" qo'shimchasi yoki ohang bilan yasaladi, so'z tartibi o'zgarmaydi: \"Sen choy ichasan\" → \"Sen choy ichasanmi?\" Ingliz tilida esa so'z tartibi o'zgaradi va ko'pincha yordamchi fe'l qo'shiladi: \"You drink tea\" → \"Do you drink tea?\"",
+    "Asosiy qoida: (So'roq so'zi) + yordamchi fe'l + ega + asosiy fe'l. Agar gapda be (am/is/are/was/were), can, will, have (Present Perfect) bo'lsa — o'shani egadan oldinga chiqaramiz: \"She is tired\" → \"Is she tired?\" \"You can swim\" → \"Can you swim?\"",
+    "Agar yordamchi fe'l bo'lmasa (Present Simple va Past Simple), do / does / did qo'shamiz va asosiy fe'l ASL shaklga qaytadi: \"He works here\" → \"Does he work here?\" (works emas!). \"They went home\" → \"Did they go home?\" (went emas!). \"-s\" va o'tgan zamon belgisi yordamchi fe'lga o'tadi.",
+    "So'roq so'zlari (wh-words): what (nima), where (qayerda/qayerga), when (qachon), why (nega), who (kim), which (qaysi), how (qanday), how much / how many (qancha), how long (qancha vaqt), how often (qanchalik tez-tez). Ular savol boshida turadi: \"Where do you live?\" \"How long have you studied English?\"",
+    "Diqqat — ega haqidagi savol: \"who\" yoki \"what\" egani so'rasa, do/does/did ishlatilmaydi va tartib o'zgarmaydi: \"Who called you?\" (Kim qo'ng'iroq qildi? — \"Who did call you\" emas). Lekin to'ldiruvchini so'rasa, oddiy savol tartibi: \"Who did you call?\" (Sen kimga qo'ng'iroq qilding?).",
+    "Old ko'makchilar (from, about, with, for) so'zlashuvda odatda savol oxirida qoladi: \"Where are you from?\" \"What are you talking about?\" \"Who did you go with?\" Bu juda tabiiy eshitiladi."
+  ],
+  "rules": [
+    "Question word order: (wh-word) + auxiliary + subject + main verb: Where do you work?",
+    "With be, can, will, have (perfect), put that verb before the subject: Are you ready? Can she drive?",
+    "Present simple: do / does + subject + base verb (Does he like it?). Past simple: did + subject + base verb (Did you see it?).",
+    "After do / does / did, the main verb has no -s and no past form: Does she know? Did they come?",
+    "Wh-words go first: what, where, when, why, who, which, how, how much, how many, how long, how often.",
+    "Subject questions (who / what = the subject) use normal word order and no do / did: Who broke the window?",
+    "In everyday speech prepositions usually go at the end: Where are you from? What are you looking at?"
+  ],
+  "formulas": [
+    { "label": "Yes / No question (be, can, will)", "pattern": "Am / Is / Are / Can / Will + subject + …?", "example": "Are you a student?" },
+    { "label": "Yes / No question (other verbs)", "pattern": "Do / Does / Did + subject + base verb + …?", "example": "Did you sleep well?" },
+    { "label": "Wh-question", "pattern": "Wh-word + auxiliary + subject + verb + …?", "example": "What time does the lesson start?" },
+    { "label": "Subject question", "pattern": "Who / What + verb + …?", "example": "Who wants some tea?" },
+    { "label": "Preposition at the end", "pattern": "Wh-word + auxiliary + subject + verb + preposition?", "example": "Who are you waiting for?" }
+  ],
+  "forms": [
+    {
+      "kind": "question",
+      "label": "Present Simple",
+      "pattern": "Do you…? · Does he / she / it…? · Where do you…?",
+      "examples": [
+        { "en": "Do you speak Russian?", "uz": "Ruscha gapirasizmi?" },
+        { "en": "Where does your brother work?", "uz": "Akangiz qayerda ishlaydi?" }
+      ]
+    },
+    {
+      "kind": "question",
+      "label": "Past Simple",
+      "pattern": "Did you…? · What did you…? · Was / Were…?",
+      "examples": [
+        { "en": "Did you have a good weekend?", "uz": "Dam olish kunlaringiz yaxshi o'tdimi?" },
+        { "en": "Why were you late?", "uz": "Nega kechikdingiz?" }
+      ]
+    },
+    {
+      "kind": "question",
+      "label": "Other tenses",
+      "pattern": "Are you …ing? · Have you ever…? · Will you…? · Can you…?",
+      "examples": [
+        { "en": "What are you doing this evening?", "uz": "Bugun kechqurun nima qilyapsiz?" },
+        { "en": "Have you ever been to Samarkand?", "uz": "Hech Samarqandda bo'lganmisiz?" }
+      ]
+    },
+    {
+      "kind": "short-answer",
+      "label": "Short answers",
+      "pattern": "Yes, I do. / No, I don't. · Yes, she did. / No, she didn't. · Yes, I can.",
+      "examples": [
+        { "en": "Do you like football? — Yes, I do.", "uz": "Futbol yoqadimi? — Ha." },
+        { "en": "Did he call you? — No, he didn't.", "uz": "U senga qo'ng'iroq qildimi? — Yo'q." }
+      ]
+    }
+  ],
+  "examples": [
+    { "en": "Where are you from?", "uz": "Qayerliksiz?" },
+    { "en": "What do you do?", "uz": "Nima ish qilasiz?", "note": "Kasbni so'rash uchun." },
+    { "en": "How long have you lived here?", "uz": "Bu yerda qancha vaqtdan beri yashaysiz?" },
+    { "en": "What did you do yesterday?", "uz": "Kecha nima qildingiz?" },
+    { "en": "How often do you go to the gym?", "uz": "Sport zaliga qanchalik tez-tez borasiz?" },
+    { "en": "Who told you that?", "uz": "Buni sizga kim aytdi?", "note": "Ega haqidagi savol — did yo'q." },
+    { "en": "Which one do you prefer?", "uz": "Qaysi birini afzal ko'rasiz?" },
+    { "en": "What are you thinking about?", "uz": "Nima haqida o'ylayapsiz?" }
+  ],
+  "mistakes": [
+    { "wrong": "You like coffee?", "right": "Do you like coffee?", "whyUz": "Standart savolda yordamchi fe'l kerak: Do you…? Faqat ohang bilan so'rash (You like coffee?) juda norasmiy nutqda uchraydi, lekin imtihonda va yozuvda xato hisoblanadi." },
+    { "wrong": "Where you live?", "right": "Where do you live?", "whyUz": "So'roq so'zidan keyin yordamchi fe'l: Where DO you live?" },
+    { "wrong": "Does she works here?", "right": "Does she work here?", "whyUz": "\"-s\" does ga o'tdi — asosiy fe'l asl shaklda." },
+    { "wrong": "What did you bought?", "right": "What did you buy?", "whyUz": "O'tgan zamon did da — asosiy fe'l asl shaklda: buy." },
+    { "wrong": "Who did break the window?", "right": "Who broke the window?", "whyUz": "\"Who\" — ega; ega haqidagi savolda did ishlatilmaydi." },
+    { "wrong": "Why you are sad?", "right": "Why are you sad?", "whyUz": "So'z tartibi: Why + are + you." }
+  ],
+  "practice": [
+    {
+      "id": "p1", "type": "mc",
+      "prompt": "___ your sister live in Tashkent?",
+      "options": [
+        { "text": "Do", "why": "\"Your sister\" — u (she): Does." },
+        { "text": "Does" },
+        { "text": "Is", "why": "\"Live\" — asosiy fe'l; Present Simple'da yordamchi does." }
+      ],
+      "answer": 1,
+      "explainUz": "He / she / it bilan Present Simple savoli: Does + ega + asl fe'l."
+    },
+    {
+      "id": "p2", "type": "gap",
+      "prompt": "Where ___ you go last summer?",
+      "answers": ["did"],
+      "traps": [{ "answer": "do", "why": "\"Last summer\" — o'tgan zamon: did." }, { "answer": "were", "why": "\"Go\" asosiy fe'l — Past Simple savoli did bilan." }],
+      "explainUz": "O'tgan zamon savoli: Where + did + you + go."
+    },
+    {
+      "id": "p3", "type": "correct",
+      "prompt": "What time you get up?",
+      "answers": ["What time do you get up?"],
+      "explainUz": "So'roq so'zidan keyin yordamchi fe'l: What time DO you get up?"
+    },
+    {
+      "id": "p4", "type": "build",
+      "prompt": "Make a question.",
+      "cue": "how long / you / study / English (Present Perfect)",
+      "answers": ["How long have you studied English?", "How long have you been studying English?"],
+      "traps": [{ "answer": "How long you have studied English?", "why": "Savolda have egadan oldin: have you studied." }],
+      "explainUz": "How long + have + you + studied …?"
+    },
+    {
+      "id": "p5", "type": "order",
+      "words": ["What", "are", "you", "talking", "about?"],
+      "explainUz": "Old ko'makchi (about) savol oxirida."
+    },
+    {
+      "id": "p6", "type": "translate",
+      "uz": "Kecha nima qildingiz?",
+      "answers": ["What did you do yesterday?", "What did you do last night?"],
+      "traps": [{ "answer": "What you did yesterday?", "why": "Savolda did egadan oldin, asosiy fe'l asl shaklda: What did you do…?" }, { "answer": "What did you did yesterday?", "why": "did dan keyin asl fe'l: do." }],
+      "explainUz": "What + did + you + do + yesterday?"
+    },
+    {
+      "id": "p7", "type": "error",
+      "parts": ["Who", "did", "eat", "my", "sandwich?"],
+      "wrong": 1, "fix": "(remove \"did\": Who ate my sandwich?)",
+      "explainUz": "\"Who\" — ega (kim yedi?): did ishlatilmaydi — Who ate my sandwich?"
+    },
+    {
+      "id": "p8", "type": "mc",
+      "prompt": "Which question asks about the SUBJECT?",
+      "options": [
+        { "text": "Who invited you?" },
+        { "text": "Who did you invite?", "why": "Bu to'ldiruvchini so'raydi: sen KIMNI taklif qilding?" },
+        { "text": "Who do you invite?", "why": "Bu ham to'ldiruvchi haqida (kimni taklif qilasan?)." }
+      ],
+      "answer": 0,
+      "explainUz": "Ega haqida (kim taklif qildi?) — did yo'q: Who invited you?"
+    }
+  ],
+  "assessment": [
+    {
+      "id": "t1", "type": "mc",
+      "prompt": "___ you ready for the exam?",
+      "options": [{ "text": "Are" }, { "text": "Do", "why": "\"Ready\" — sifat; fe'l be: Are you ready?" }, { "text": "Is", "why": "\"You\" bilan are." }],
+      "answer": 0,
+      "explainUz": "be bilan savol: Are + you + ready?"
+    },
+    {
+      "id": "t2", "type": "gap",
+      "prompt": "How often ___ he play football?",
+      "answers": ["does"],
+      "traps": [{ "answer": "do", "why": "\"He\" bilan does." }, { "answer": "is", "why": "\"Play\" — asosiy fe'l: does." }],
+      "explainUz": "How often + does + he + play?"
+    },
+    {
+      "id": "t3", "type": "correct",
+      "prompt": "Did you saw the news?",
+      "answers": ["Did you see the news?"],
+      "explainUz": "did dan keyin asl fe'l: see."
+    },
+    {
+      "id": "t4", "type": "build",
+      "prompt": "Make a question.",
+      "cue": "why / she / leave / early / yesterday",
+      "answers": ["Why did she leave early yesterday?", "Why did she leave yesterday early?"],
+      "explainUz": "Why + did + she + leave …?"
+    },
+    {
+      "id": "t5", "type": "order",
+      "words": ["Where", "are", "you", "from?"],
+      "explainUz": "Where + are + you + from? (from oxirida)."
+    },
+    {
+      "id": "t6", "type": "translate",
+      "uz": "Akangiz qayerda ishlaydi?",
+      "answers": ["Where does your brother work?", "Where does your older brother work?", "Where does your elder brother work?"],
+      "traps": [{ "answer": "Where your brother works?", "why": "Savolda does kerak: Where does your brother work?" }, { "answer": "Where does your brother works?", "why": "does dan keyin asl fe'l: work." }],
+      "explainUz": "Where + does + your brother + work?"
+    },
+    {
+      "id": "t7", "type": "error",
+      "parts": ["What", "did", "you", "bought", "at", "the", "market?"],
+      "wrong": 3, "fix": "buy",
+      "explainUz": "did dan keyin asl fe'l: What did you buy…?"
+    },
+    {
+      "id": "t8", "type": "mc",
+      "prompt": "Which question is correct?",
+      "options": [{ "text": "Who wants more tea?" }, { "text": "Who does want more tea?", "why": "\"Who\" — ega: does qo'shilmaydi." }, { "text": "Who do want more tea?", "why": "Ega haqidagi savolda yordamchi fe'l yo'q, fe'l -s bilan: wants." }],
+      "answer": 0,
+      "explainUz": "Ega haqidagi savol: Who + wants …?"
+    }
+  ]
+}

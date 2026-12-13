@@ -1,8 +1,8 @@
 import { useEffect, useState } from 'react';
 
 // Small persisted learner preferences (per browser)
-const KEY = 'speakuz-prefs';
-const EVENT = 'speakuz:prefs';
+const KEY = 'cefr-edge-prefs';
+const EVENT = 'cefr-edge:prefs';
 
 export interface Prefs {
   /** Ask the AI to explain mistakes in Uzbek too */

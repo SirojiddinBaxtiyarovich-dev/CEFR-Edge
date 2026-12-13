@@ -24,23 +24,23 @@ export async function makeShareCard(report: MockExamReport, name: string): Promi
 
   // Background
   const bg = ctx.createLinearGradient(0, 0, W, H);
-  bg.addColorStop(0, '#0b1f3a');
-  bg.addColorStop(0.55, '#0e3b4f');
-  bg.addColorStop(1, '#0f766e');
+  bg.addColorStop(0, '#050b24');
+  bg.addColorStop(0.55, '#0b2a6e');
+  bg.addColorStop(1, '#1456d6');
   ctx.fillStyle = bg;
   ctx.fillRect(0, 0, W, H);
   for (const [x, y, r, a] of [[900, 260, 360, 0.18], [120, 1500, 420, 0.14], [980, 1700, 260, 0.12]] as const) {
     const g = ctx.createRadialGradient(x, y, 0, x, y, r);
-    g.addColorStop(0, `rgba(45,212,191,${a})`);
-    g.addColorStop(1, 'rgba(45,212,191,0)');
+    g.addColorStop(0, `rgba(56,150,255,${a})`);
+    g.addColorStop(1, 'rgba(56,150,255,0)');
     ctx.fillStyle = g;
     ctx.fillRect(0, 0, W, H);
   }
 
   ctx.textAlign = 'center';
-  ctx.fillStyle = '#5eead4';
+  ctx.fillStyle = '#7cc4ff';
   ctx.font = font(800, 44);
-  ctx.fillText('SpeakUz AI', W / 2, 170);
+  ctx.fillText('CEFR Edge', W / 2, 170);
   ctx.fillStyle = 'rgba(255,255,255,0.75)';
   ctx.font = font(500, 34);
   ctx.fillText('Speaking Mock Exam result', W / 2, 225);
@@ -56,8 +56,8 @@ export async function makeShareCard(report: MockExamReport, name: string): Promi
   ctx.arc(cx, cy, r, 0, Math.PI * 2);
   ctx.stroke();
   const ring = ctx.createLinearGradient(cx - r, cy - r, cx + r, cy + r);
-  ring.addColorStop(0, '#5eead4');
-  ring.addColorStop(1, '#22d3ee');
+  ring.addColorStop(0, '#7cc4ff');
+  ring.addColorStop(1, '#38a8ff');
   ctx.strokeStyle = ring;
   ctx.beginPath();
   ctx.arc(cx, cy, r, -Math.PI / 2, -Math.PI / 2 + (report.band / 9) * Math.PI * 2);
@@ -74,9 +74,9 @@ export async function makeShareCard(report: MockExamReport, name: string): Promi
   ctx.font = font(800, 56);
   const pw = ctx.measureText(pill).width + 100;
   roundRect(ctx, cx - pw / 2, 950, pw, 100, 50);
-  ctx.fillStyle = '#5eead4';
+  ctx.fillStyle = '#7cc4ff';
   ctx.fill();
-  ctx.fillStyle = '#0b1f3a';
+  ctx.fillStyle = '#050b24';
   ctx.fillText(pill, cx, 1020);
 
   ctx.fillStyle = '#ffffff';
@@ -107,7 +107,7 @@ export async function makeShareCard(report: MockExamReport, name: string): Promi
     ctx.fillStyle = 'rgba(255,255,255,0.12)';
     ctx.fill();
     roundRect(ctx, 170, y + 22, Math.max(14, ((W - 340) * band) / 9), 14, 7);
-    ctx.fillStyle = '#5eead4';
+    ctx.fillStyle = '#7cc4ff';
     ctx.fill();
   });
 
@@ -117,7 +117,7 @@ export async function makeShareCard(report: MockExamReport, name: string): Promi
   ctx.fillText(new Date().toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }), cx, 1730);
   ctx.fillStyle = '#ffffff';
   ctx.font = font(700, 38);
-  ctx.fillText("Siz ham sinab ko'ring → SpeakUz AI", cx, 1800);
+  ctx.fillText("Siz ham sinab ko'ring → CEFR Edge", cx, 1800);
 
   return new Promise((resolve, reject) =>
     canvas.toBlob((b) => (b ? resolve(b) : reject(new Error('Could not create image'))), 'image/png'),
@@ -130,7 +130,7 @@ export async function shareOrDownload(blob: Blob, filename: string) {
   const nav = navigator as Navigator & { canShare?: (d: ShareData) => boolean };
   if (nav.canShare?.({ files: [file] })) {
     try {
-      await nav.share({ files: [file], title: 'My SpeakUz AI result' });
+      await nav.share({ files: [file], title: 'My CEFR Edge result' });
       return;
     } catch {
       /* cancelled: fall back to download */

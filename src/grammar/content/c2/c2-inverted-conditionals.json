@@ -1,0 +1,171 @@
+{
+  "meta": {
+    "id": "c2-inverted-conditionals",
+    "level": "C2",
+    "order": 4,
+    "title": "Inverted conditionals and alternatives to \"if\"",
+    "titleUz": "\"If\" siz shart gaplar: Had I known…, Should you need…, Were it not for…",
+    "summary": "Rasmiy shart gaplar va if o'rnidagi bog'lovchilar: provided, as long as, otherwise, but for.",
+    "minutes": 25,
+    "tags": ["inverted conditionals", "had I known", "should you", "were it not for", "provided that", "as long as", "otherwise", "but for", "formal"]
+  },
+  "intro": {
+    "en": "In formal English, we can drop \"if\" and invert the subject and auxiliary: Had I known (= If I had known), Should you need help (= If you need help), Were she here (= If she were here). Other words can also introduce conditions: provided that, as long as, unless, otherwise, but for.",
+    "uz": "Rasmiy ingliz tilida \"if\" tushirib qoldirilib, ega va yordamchi fe'l o'rin almashtirilishi mumkin: Had I known (= If I had known), Should you need help (= If you need help), Were she here (= If she were here). Shartni boshqa so'zlar ham kiritadi: provided that, as long as, unless, otherwise, but for."
+  },
+  "explanationUz": [
+    "Faqat uchta yordamchi fe'l bilan inversiya qilinadi: had, should va were. Uchinchi shart gap: \"If I had known\" → \"Had I known, I would have helped.\" Ikkinchi shart gap (be bilan): \"If I were rich\" → \"Were I rich, I would travel.\" Boshqa fe'llar bilan \"were … to\": \"If he left\" → \"Were he to leave, …\" (agar u ketgudek bo'lsa).",
+    "Birinchi shart gap (kamroq ehtimol, rasmiy): \"If you need any help\" → \"Should you need any help, please contact us.\" Bu iboralar rasmiy xatlar, e'lonlar va biznes yozishmalarida juda keng tarqalgan.",
+    "Inkor shakl: \"not\" egadan KEYIN keladi, qisqartma ishlatilmaydi: \"Had I not seen it myself, I wouldn't have believed it\" (\"Hadn't I seen\" — xato). \"Were it not for…\" va \"Had it not been for…\" — \"…bo'lmaganida\": \"Were it not for your help, I would fail\" (hozir). \"Had it not been for the rain, we would have won\" (o'tmish). Qisqaroq shakli: \"But for your help, …\"",
+    "\"If\" o'rnidagi boshqa bog'lovchilar: provided (that) / providing (that) / as long as / on condition that — \"faqat … sharti bilan\": \"You can borrow my car as long as you drive carefully.\" Ulardan keyin ham kelajak ma'nosida Present Simple ishlatiladi. \"Suppose / Supposing\" — \"faraz qilaylik\": \"Suppose you lost your job, what would you do?\" \"Otherwise\" — \"aks holda\": \"Hurry up, otherwise we'll miss the train.\" \"In case\" — ehtiyot chorasi (if emas!): \"Take an umbrella in case it rains\" (yomg'ir yog'ib qolishi ehtimoliga qarab)."
+  ],
+  "rules": [
+    "Inversion replaces if with had (3rd conditional), were (2nd conditional with be or were to) and should (1st conditional).",
+    "Had + subject + past participle = If + subject + had + past participle.",
+    "Were + subject + (to + verb) = If + subject + were / past simple.",
+    "Should + subject + base verb = If + subject + present simple (formal, less likely).",
+    "Negative: Had I not…, Were it not for…, Should you not… — no contractions.",
+    "provided / providing (that), as long as, on condition that = only if; followed by present tense for the future.",
+    "otherwise = if not; in case = as a precaution (not the same as if); but for + noun = if it weren't / hadn't been for."
+  ],
+  "formulas": [
+    { "label": "Third conditional", "pattern": "Had + subject + past participle, would have + past participle", "example": "Had we left earlier, we would have caught the flight." },
+    { "label": "Second conditional", "pattern": "Were + subject + adjective / noun / to + verb, would + base verb", "example": "Were I in charge, I would change the rules." },
+    { "label": "First conditional", "pattern": "Should + subject + base verb, will / imperative", "example": "Should you have any questions, do not hesitate to ask." },
+    { "label": "Were it not / Had it not been", "pattern": "Were it not for + noun · Had it not been for + noun", "example": "Had it not been for the map, we would have got lost." },
+    { "label": "Only if", "pattern": "provided (that) / as long as / on condition that + present simple", "example": "I'll lend you the money provided you pay it back next week." }
+  ],
+  "forms": [],
+  "examples": [
+    { "en": "Had I known you were coming, I would have prepared dinner.", "uz": "Kelishingni bilganimda, kechki ovqat tayyorlagan bo'lardim." },
+    { "en": "Should you require further information, please contact our office.", "uz": "Qo'shimcha ma'lumot kerak bo'lsa, ofisimizga murojaat qiling." },
+    { "en": "Were I you, I would think twice.", "uz": "Men sening o'rningda bo'lsam, ikki marta o'ylab ko'rardim." },
+    { "en": "Were the government to raise taxes, there would be protests.", "uz": "Agar hukumat soliqlarni oshirgudek bo'lsa, noroziliklar bo'lardi." },
+    { "en": "Had it not been for her courage, the children would have died.", "uz": "Uning jasorati bo'lmaganida, bolalar halok bo'lardi." },
+    { "en": "You can stay as long as you keep the room tidy.", "uz": "Xonani toza tutish sharti bilan qolishing mumkin." },
+    { "en": "Write it down, otherwise you'll forget.", "uz": "Yozib qo'y, aks holda unutasan." },
+    { "en": "Take some cash in case the card doesn't work.", "uz": "Karta ishlamay qolishi mumkinligi uchun naqd pul ham olib ol.", "note": "\"in case\" — ehtiyot chorasi." }
+  ],
+  "mistakes": [
+    { "wrong": "Hadn't I seen it, I wouldn't believe it.", "right": "Had I not seen it, I wouldn't have believed it.", "whyUz": "Inversiyali inkorda qisqartma ishlatilmaydi: Had I not…" },
+    { "wrong": "Would you need help, call me.", "right": "Should you need help, call me.", "whyUz": "Birinchi shart inversiyasi — should (would emas)." },
+    { "wrong": "Did I know the answer, I would tell you.", "right": "Were I to know the answer… / If I knew the answer, I would tell you.", "whyUz": "\"Did\" bilan shart inversiyasi qilinmaydi; faqat had, should, were." },
+    { "wrong": "You can go out provided that you will finish your homework.", "right": "You can go out provided that you finish your homework.", "whyUz": "\"Provided that\" dan keyin kelajak ma'nosida Present Simple." },
+    { "wrong": "Take an umbrella if it rains. (meaning: as a precaution)", "right": "Take an umbrella in case it rains.", "whyUz": "Ehtiyot chorasi — in case; \"if it rains\" — faqat yomg'ir yog'sa ol degani." }
+  ],
+  "practice": [
+    {
+      "id": "p1", "type": "mc",
+      "prompt": "___ I realised how difficult it was, I wouldn't have agreed.",
+      "options": [
+        { "text": "Had" },
+        { "text": "If had", "why": "Inversiyada \"if\" tushiriladi: Had I realised." },
+        { "text": "Did", "why": "Shart inversiyasi faqat had, should, were bilan." }
+      ],
+      "answer": 0,
+      "explainUz": "Uchinchi shart: Had + ega + 3-shakl."
+    },
+    {
+      "id": "p2", "type": "gap",
+      "prompt": "___ you have any problems with the product, please contact customer service.",
+      "answers": ["Should"],
+      "traps": [{ "answer": "Would", "why": "Birinchi shart inversiyasi — Should." }, { "answer": "Had", "why": "\"Had\" uchinchi shart (o'tmish) uchun." }],
+      "explainUz": "Should + ega + asl fe'l = If + ega + Present Simple."
+    },
+    {
+      "id": "p3", "type": "correct",
+      "prompt": "Hadn't it been for the traffic, we would have arrived on time.",
+      "answers": ["Had it not been for the traffic, we would have arrived on time."],
+      "explainUz": "Inversiya inkori: Had it not been for…"
+    },
+    {
+      "id": "p4", "type": "build",
+      "prompt": "Rewrite without \"if\", using inversion.",
+      "cue": "If I were the manager, I would hire more people.",
+      "answers": ["Were I the manager, I would hire more people."],
+      "traps": [{ "answer": "Was I the manager, I would hire more people.", "why": "Shart inversiyasida faqat \"were\" ishlatiladi." }],
+      "explainUz": "If I were → Were I."
+    },
+    {
+      "id": "p5", "type": "order",
+      "words": ["You", "can", "borrow", "it", "as", "long", "as", "you", "return", "it."],
+      "explainUz": "as long as + Present Simple — \"… sharti bilan\"."
+    },
+    {
+      "id": "p6", "type": "translate",
+      "uz": "Sening yordaming bo'lmaganida, men muvaffaqiyatsizlikka uchragan bo'lardim (inversiya bilan).",
+      "answers": ["Had it not been for your help, I would have failed.", "Had it not been for your help, I'd have failed.", "But for your help, I would have failed."],
+      "explainUz": "O'tmish: Had it not been for … , would have + 3-shakl."
+    },
+    {
+      "id": "p7", "type": "error",
+      "parts": ["Should", "you", "will", "need", "a", "taxi,", "call", "reception."],
+      "wrong": 2, "fix": "(remove \"will\")",
+      "explainUz": "Should + ega + asl fe'l: Should you need a taxi, …"
+    },
+    {
+      "id": "p8", "type": "mc",
+      "prompt": "Leave now, ___ you'll be stuck in traffic.",
+      "options": [
+        { "text": "otherwise" },
+        { "text": "unless", "why": "\"Unless\" = if not; \"Leave now, unless you'll be stuck\" ma'nosiz." },
+        { "text": "in case", "why": "\"In case\" ehtiyot chorasi uchun; bu yerda \"aks holda\" kerak." }
+      ],
+      "answer": 0,
+      "explainUz": "otherwise = aks holda (if not)."
+    }
+  ],
+  "assessment": [
+    {
+      "id": "t1", "type": "mc",
+      "prompt": "___ it not for the scholarship, she couldn't study abroad.",
+      "options": [{ "text": "Were" }, { "text": "Had", "why": "Natija hozirgi (couldn't study) — \"Were it not for\"." }, { "text": "Should", "why": "\"Should it not for\" degan ibora yo'q." }],
+      "answer": 0,
+      "explainUz": "Hozirgi vaziyat: Were it not for …"
+    },
+    {
+      "id": "t2", "type": "gap",
+      "prompt": "I'll lend you my laptop ___ that you take good care of it.",
+      "answers": ["provided", "providing", "on condition"],
+      "traps": [{ "answer": "unless", "why": "\"Unless that\" — xato; ma'no ham teskari." }, { "answer": "otherwise", "why": "\"Otherwise that\" — xato." }],
+      "explainUz": "provided / providing that = faqat … sharti bilan."
+    },
+    {
+      "id": "t3", "type": "correct",
+      "prompt": "Would I have more time, I would learn another language.",
+      "answers": ["Were I to have more time, I would learn another language.", "If I had more time, I would learn another language.", "Had I more time, I would learn another language."],
+      "explainUz": "\"Would\" bilan inversiya qilinmaydi; If I had… yoki Were I to have…"
+    },
+    {
+      "id": "t4", "type": "build",
+      "prompt": "Rewrite with inversion.",
+      "cue": "If you should change your mind, let me know.",
+      "answers": ["Should you change your mind, let me know.", "Should you change your mind, please let me know."],
+      "explainUz": "If you should change → Should you change."
+    },
+    {
+      "id": "t5", "type": "order",
+      "words": ["Had", "I", "not", "taken", "a", "taxi,", "I", "would", "have", "missed", "the", "flight."],
+      "explainUz": "Had + I + not + 3-shakl …"
+    },
+    {
+      "id": "t6", "type": "translate",
+      "uz": "Agar u kelishimni bilganida edi, meni kutgan bo'lardi (if siz).",
+      "answers": ["Had he known I was coming, he would have waited for me.", "Had she known I was coming, she would have waited for me.", "Had he known that I was coming, he would have waited for me.", "Had she known that I was coming, she would have waited for me.", "Had he known I was coming, he'd have waited for me.", "Had she known I was coming, she'd have waited for me."],
+      "explainUz": "Had + he + known …, would have waited."
+    },
+    {
+      "id": "t7", "type": "error",
+      "parts": ["Take", "a", "jacket", "if", "it", "gets", "cold", "later", "—", "just", "as", "a", "precaution."],
+      "wrong": 3, "fix": "in case",
+      "explainUz": "Ehtiyot chorasi — in case: Take a jacket in case it gets cold later."
+    },
+    {
+      "id": "t8", "type": "mc",
+      "prompt": "\"Were the company to collapse, thousands would lose their jobs.\" This means…",
+      "options": [{ "text": "If the company collapsed (which is unlikely), thousands would lose their jobs." }, { "text": "The company collapsed and thousands lost their jobs.", "why": "\"Were … to\" — xayoliy/kam ehtimolli kelajak, bo'lib o'tgan voqea emas." }, { "text": "The company will definitely collapse.", "why": "\"Were … to\" ehtimolning kamligini ko'rsatadi." }],
+      "answer": 0,
+      "explainUz": "Were + ega + to + fe'l — kam ehtimolli faraz."
+    }
+  ]
+}

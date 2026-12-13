@@ -1,0 +1,198 @@
+{
+  "meta": {
+    "id": "b1-passive-voice",
+    "level": "B1",
+    "order": 4,
+    "title": "The passive voice: present and past simple",
+    "titleUz": "Majhul nisbat: hozirgi va o'tgan oddiy zamonda",
+    "summary": "Ishni kim qilgani emas, ishning o'zi muhim bo'lganda: is made, was built.",
+    "minutes": 25,
+    "tags": ["passive", "majhul nisbat", "be + past participle", "by", "is made", "was built"]
+  },
+  "intro": {
+    "en": "We use the passive when the action, or the person or thing it happens to, is more important than who does it: Cotton is grown in Uzbekistan. The Registan was built in the 15th–17th centuries.",
+    "uz": "Majhul nisbat (passive) ishni kim bajargani emas, ishning o'zi yoki u kimga/nimaga nisbatan bo'lgani muhimroq bo'lganda ishlatiladi: O'zbekistonda paxta yetishtiriladi. Registon XV–XVII asrlarda qurilgan."
+  },
+  "explanationUz": [
+    "O'zbek tilida majhul nisbat \"-il, -in\" qo'shimchalari bilan yasaladi: qurdi — qurildi, yozdi — yozildi. Ingliz tilida esa \"be\" + fe'lning 3-shakli (past participle) ishlatiladi: build → is built / was built.",
+    "Aniq nisbat: \"Workers built this bridge in 1990.\" Majhul nisbat: \"This bridge was built in 1990.\" Aniq gapning to'ldiruvchisi (this bridge) majhul gapning egasiga aylanadi.",
+    "Zamon \"be\" orqali ko'rsatiladi: Present Simple — am/is/are + 3-shakl (English is spoken all over the world); Past Simple — was/were + 3-shakl (The letters were sent yesterday). \"Be\" yangi egaga moslashadi: The car is washed / The cars are washed.",
+    "Ishni bajaruvchi kerak bo'lsa, \"by\" bilan qo'shiladi: \"Hamlet was written by Shakespeare.\" Lekin ko'pincha bajaruvchi noma'lum, aniq yoki muhim emas, shuning uchun aytilmaydi: \"My bike was stolen\" (kim o'g'irlagani noma'lum).",
+    "Inkor: is not / was not + 3-shakl (The room wasn't cleaned). Savol: \"be\" egadan oldinga chiqadi: \"Is breakfast included?\" \"When was the museum opened?\" Faqat to'ldiruvchisi bor (o'timli) fe'llar majhul bo'la oladi: \"happen\", \"arrive\" kabi fe'llarda majhul shakl yo'q."
+  ],
+  "rules": [
+    "Passive = be + past participle.",
+    "Present Simple passive: am / is / are + past participle.",
+    "Past Simple passive: was / were + past participle.",
+    "The object of the active sentence becomes the subject of the passive sentence.",
+    "Use \"by\" + agent only when it is important who did the action.",
+    "Negative: isn't / wasn't + participle. Question: Is / Was + subject + participle?",
+    "Intransitive verbs (happen, arrive, die, sleep) have no passive: The accident happened (not was happened)."
+  ],
+  "formulas": [
+    { "label": "Present passive", "pattern": "Subject + am / is / are + past participle (+ by …)", "example": "These phones are made in Korea." },
+    { "label": "Past passive", "pattern": "Subject + was / were + past participle (+ by …)", "example": "The window was broken last night." },
+    { "label": "Negative", "pattern": "Subject + isn't / wasn't + past participle", "example": "The rooms aren't cleaned every day." },
+    { "label": "Question", "pattern": "(Wh-) + is / was + subject + past participle?", "example": "Where was this photo taken?" }
+  ],
+  "forms": [
+    {
+      "kind": "positive", "label": "Positive",
+      "pattern": "is made · are made · was made · were made",
+      "examples": [
+        { "en": "Silk is produced in Margilan.", "uz": "Marg'ilonda ipak ishlab chiqariladi." },
+        { "en": "The thieves were caught by the police.", "uz": "O'g'rilar politsiya tomonidan qo'lga olindi." }
+      ]
+    },
+    {
+      "kind": "negative", "label": "Negative",
+      "pattern": "isn't made · wasn't made",
+      "examples": [
+        { "en": "Dinner isn't served after 10 pm.", "uz": "Soat 22 dan keyin kechki ovqat berilmaydi." },
+        { "en": "The email wasn't sent.", "uz": "Xat yuborilmadi." }
+      ]
+    },
+    {
+      "kind": "question", "label": "Question",
+      "pattern": "Is it made …? · When was it built?",
+      "examples": [
+        { "en": "Is Wi-Fi included in the price?", "uz": "Wi-Fi narxga kiritilganmi?" },
+        { "en": "When was the telephone invented?", "uz": "Telefon qachon ixtiro qilingan?" }
+      ]
+    }
+  ],
+  "examples": [
+    { "en": "English is spoken in many countries.", "uz": "Ingliz tilida ko'plab mamlakatlarda gapiriladi." },
+    { "en": "The Amir Timur Museum was opened in 1996.", "uz": "Amir Temur muzeyi 1996-yilda ochilgan." },
+    { "en": "My car was stolen last night.", "uz": "Kecha kechasi mashinam o'g'irlandi.", "note": "Kim o'g'irlagani noma'lum — \"by\" yo'q." },
+    { "en": "This novel was written by Abdulla Qodiriy.", "uz": "Bu roman Abdulla Qodiriy tomonidan yozilgan.", "note": "Muallif muhim — \"by\" bilan." },
+    { "en": "The streets are cleaned every morning.", "uz": "Ko'chalar har kuni ertalab tozalanadi." },
+    { "en": "Were you invited to the wedding?", "uz": "Sizni to'yga taklif qilishdimi?" },
+    { "en": "Plastic bags aren't allowed in this shop.", "uz": "Bu do'konda plastik paketlarga ruxsat berilmaydi." },
+    { "en": "The meeting happened on Monday.", "uz": "Uchrashuv dushanba kuni bo'lib o'tdi.", "note": "\"Happen\" — majhul bo'lmaydi." }
+  ],
+  "mistakes": [
+    { "wrong": "The bridge built in 1990.", "right": "The bridge was built in 1990.", "whyUz": "Majhul nisbatda \"be\" (was) tushib qolmasligi kerak." },
+    { "wrong": "This house was build by my grandfather.", "right": "This house was built by my grandfather.", "whyUz": "\"Be\" dan keyin 3-shakl: build — built — built." },
+    { "wrong": "The accident was happened at night.", "right": "The accident happened at night.", "whyUz": "\"Happen\" o'timsiz fe'l, majhul shakli yo'q." },
+    { "wrong": "These cars is made in Asaka.", "right": "These cars are made in Asaka.", "whyUz": "\"These cars\" — ko'plik: are." },
+    { "wrong": "The letter was written from my mother.", "right": "The letter was written by my mother.", "whyUz": "Bajaruvchi \"by\" bilan ko'rsatiladi." }
+  ],
+  "practice": [
+    {
+      "id": "p1", "type": "mc",
+      "prompt": "Rice ___ in many Asian countries.",
+      "options": [
+        { "text": "grows by people", "why": "Bu aniq nisbat; bundan tashqari \"by people\" ortiqcha — kim yetishtirishi aniq." },
+        { "text": "is grown" },
+        { "text": "is grow", "why": "\"Is\" dan keyin 3-shakl kerak: grown." }
+      ],
+      "answer": 1,
+      "explainUz": "Present passive: is + grown."
+    },
+    {
+      "id": "p2", "type": "gap",
+      "prompt": "The first iPhone ___ (sell) in 2007.",
+      "answers": ["was sold"],
+      "traps": [{ "answer": "is sold", "why": "\"In 2007\" — o'tgan zamon: was sold." }, { "answer": "sold", "why": "Telefon o'zi sotmagan; majhul nisbat: was sold." }],
+      "explainUz": "Past passive: was + sold."
+    },
+    {
+      "id": "p3", "type": "correct",
+      "prompt": "The windows was cleaned yesterday.",
+      "answers": ["The windows were cleaned yesterday."],
+      "explainUz": "\"The windows\" — ko'plik: were cleaned."
+    },
+    {
+      "id": "p4", "type": "build",
+      "prompt": "Rewrite in the passive.",
+      "cue": "Someone stole my wallet.",
+      "answers": ["My wallet was stolen.", "My wallet was stolen by someone."],
+      "traps": [{ "answer": "My wallet was stole.", "why": "3-shakl: steal — stole — stolen." }, { "answer": "My wallet stolen.", "why": "\"Be\" tushib qolgan: was stolen." }],
+      "explainUz": "Noma'lum bajaruvchi odatda tushiriladi: My wallet was stolen. (\"by someone\" xato emas, lekin yangi ma'lumot bermaydi.)"
+    },
+    {
+      "id": "p5", "type": "order",
+      "words": ["When", "was", "this", "mosque", "built?"],
+      "explainUz": "Savol: When + was + ega + 3-shakl?"
+    },
+    {
+      "id": "p6", "type": "translate",
+      "uz": "Bu kitob 1925-yilda yozilgan.",
+      "answers": ["This book was written in 1925."],
+      "traps": [{ "answer": "This book is written in 1925.", "why": "\"1925-yilda\" — o'tgan zamon: was written." }],
+      "explainUz": "Past passive: was + written."
+    },
+    {
+      "id": "p7", "type": "error",
+      "parts": ["The", "problem", "was", "disappeared", "after", "the", "update."],
+      "wrong": 2, "fix": "(remove \"was\": The problem disappeared)",
+      "explainUz": "\"Disappear\" o'timsiz fe'l — majhul shakli yo'q."
+    },
+    {
+      "id": "p8", "type": "mc",
+      "prompt": "\"Guernica\" ___ Picasso.",
+      "options": [
+        { "text": "was painted by" },
+        { "text": "was painted from", "why": "Bajaruvchi \"by\" bilan beriladi." },
+        { "text": "painted by", "why": "\"Was\" tushib qolgan." }
+      ],
+      "answer": 0,
+      "explainUz": "Muallif muhim bo'lsa — by + bajaruvchi."
+    }
+  ],
+  "assessment": [
+    {
+      "id": "t1", "type": "mc",
+      "prompt": "Football ___ all over the world.",
+      "options": [{ "text": "is played" }, { "text": "is playing", "why": "Bu Present Continuous (aniq nisbat), majhul emas." }, { "text": "plays", "why": "Futbol o'zi o'ynamaydi — majhul nisbat kerak." }],
+      "answer": 0,
+      "explainUz": "is + played."
+    },
+    {
+      "id": "t2", "type": "gap",
+      "prompt": "The children ___ (take) to the zoo last Sunday.",
+      "answers": ["were taken"],
+      "traps": [{ "answer": "was taken", "why": "\"The children\" ko'plik: were." }, { "answer": "were took", "why": "3-shakl: take — took — taken." }],
+      "explainUz": "Ko'plik + o'tgan zamon: were taken."
+    },
+    {
+      "id": "t3", "type": "correct",
+      "prompt": "The museum is visit by thousands of tourists every year.",
+      "answers": ["The museum is visited by thousands of tourists every year."],
+      "explainUz": "\"Is\" dan keyin 3-shakl: visited."
+    },
+    {
+      "id": "t4", "type": "build",
+      "prompt": "Rewrite in the passive.",
+      "cue": "They make these carpets by hand.",
+      "answers": ["These carpets are made by hand."],
+      "explainUz": "They make → are made (bajaruvchi \"they\" tushiriladi)."
+    },
+    {
+      "id": "t5", "type": "order",
+      "words": ["Breakfast", "isn't", "included", "in", "the", "price."],
+      "explainUz": "Inkor: isn't + 3-shakl."
+    },
+    {
+      "id": "t6", "type": "translate",
+      "uz": "Mashinam kecha ta'mirlandi.",
+      "answers": ["My car was repaired yesterday.", "My car was fixed yesterday.", "Yesterday my car was repaired.", "Yesterday my car was fixed."],
+      "hint": "ta'mirlamoq = repair / fix",
+      "explainUz": "Past passive: was + repaired."
+    },
+    {
+      "id": "t7", "type": "error",
+      "parts": ["What", "time", "was", "the", "accident", "happened?"],
+      "wrong": 2, "fix": "did (What time did the accident happen?)",
+      "explainUz": "\"Happen\" majhul bo'lmaydi: What time did the accident happen?"
+    },
+    {
+      "id": "t8", "type": "mc",
+      "prompt": "Which sentence is passive?",
+      "options": [{ "text": "The cake was eaten by the children." }, { "text": "The children were eating the cake.", "why": "Bu Past Continuous, aniq nisbat: bolalar yeyayotgan edi." }, { "text": "The children ate the cake.", "why": "Bu aniq nisbat: bajaruvchi ega o'rnida." }],
+      "answer": 0,
+      "explainUz": "Majhul: be + 3-shakl (was eaten)."
+    }
+  ]
+}

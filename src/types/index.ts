@@ -7,11 +7,12 @@ export type PageKey =
   | 'speaking'
   | 'exam'
   | 'leaderboard'
-  | 'classes'
   | 'pronunciation'
   | 'writing'
   | 'cefr'
   | 'progress'
+  | 'levels'
+  | 'grammar'
   | 'settings';
 
 export interface ChatMessage {

@@ -1,12 +1,12 @@
 """Vocabulary tracking model - tracks user vocabulary progress."""
 from django.db import models
-from accounts.models import User
+from django.conf import settings
 
 
 class VocabularyProgress(models.Model):
     """Model for tracking user vocabulary progress."""
     user = models.ForeignKey(
-        User,
+        settings.AUTH_USER_MODEL,
         on_delete=models.CASCADE,
         related_name='vocabulary_progress',
     )

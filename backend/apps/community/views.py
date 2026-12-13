@@ -1,10 +1,9 @@
-"""Gamification, leaderboard, classrooms (teacher mode) and Telegram linking."""
+"""Gamification, leaderboard and Telegram linking."""
 import os
 from collections import defaultdict
-from datetime import date, datetime, time, timedelta
+from datetime import datetime, time, timedelta
 
-from django.db.models import Avg, Max
-from django.shortcuts import get_object_or_404
+from django.db.models import Avg
 from django.utils import timezone
 from rest_framework import status
 from rest_framework.decorators import api_view
@@ -13,11 +12,7 @@ from rest_framework.response import Response
 from evaluations.models import WritingEvaluation
 from speaking.models import MockExam, SpeakingSession
 from . import progress
-from .models import Assignment, Classroom, ClassroomMember, TelegramChat, TelegramLinkCode
-
-MAX_CLASSES_PER_TEACHER = 10
-MAX_STUDENTS_PER_CLASS = 200
-
+from .models import TelegramChat, TelegramLinkCode
 
 def _bad(msg, code=status.HTTP_400_BAD_REQUEST):
     return Response({'error': msg}, status=code)
@@ -35,177 +30,6 @@ def my_progress(request):
 def global_leaderboard(request):
     """This week's top learners on the whole platform."""
     return Response(progress.leaderboard(me=request.user))
-
-
-# --- Classrooms -----------------------------------------------------------------
-
-def _assignment_json(a: Assignment, student=None):
-    data = {
-        'id': a.pk,
-        'title': a.title,
-        'kind': a.kind,
-        'instructions': a.instructions,
-        'dueDate': a.due_date.isoformat() if a.due_date else None,
-        'createdAt': a.created_at.isoformat(),
-    }
-    if student is not None:
-        data['done'] = _assignment_done(a, student)
-    return data
-
-
-def _assignment_done(a: Assignment, student) -> bool:
-    model = {'speaking': SpeakingSession, 'writing': WritingEvaluation, 'exam': MockExam}[a.kind]
-    return model.objects.filter(user=student, created_at__gte=a.created_at).exists()
-
-
-def _class_summary(c: Classroom, role: str):
-    return {
-        'id': c.pk,
-        'name': c.name,
-        'code': c.code if role == 'teacher' else None,
-        'role': role,
-        'teacher': progress.display_name(c.teacher),
-        'students': c.memberships.count(),
-        'createdAt': c.created_at.isoformat(),
-    }
-
-
-@api_view(['GET', 'POST'])
-def classes(request):
-    """List my classes (teaching and joined) or create a new one."""
-    user = request.user
-    if request.method == 'POST':
-        name = (request.data.get('name') or '').strip() if isinstance(request.data.get('name'), str) else ''
-        if not 2 <= len(name) <= 80:
-            return _bad('Class name must be 2-80 characters')
-        if user.classrooms_taught.count() >= MAX_CLASSES_PER_TEACHER:
-            return _bad(f'You can have at most {MAX_CLASSES_PER_TEACHER} classes')
-        c = Classroom.objects.create(name=name, teacher=user)
-        return Response(_class_summary(c, 'teacher'), status=status.HTTP_201_CREATED)
-
-    return Response({
-        'teaching': [_class_summary(c, 'teacher') for c in user.classrooms_taught.select_related('teacher')],
-        'joined': [_class_summary(c, 'student') for c in user.classrooms_joined.select_related('teacher')],
-    })
-
-
-@api_view(['POST'])
-def join_class(request):
-    code = request.data.get('code')
-    code = code.strip().upper() if isinstance(code, str) else ''
-    c = Classroom.objects.filter(code=code).select_related('teacher').first()
-    if not c:
-        return _bad('No class found with this code', status.HTTP_404_NOT_FOUND)
-    if c.teacher_id == request.user.pk:
-        return _bad('You are the teacher of this class')
-    if c.memberships.count() >= MAX_STUDENTS_PER_CLASS:
-        return _bad('This class is full')
-    ClassroomMember.objects.get_or_create(classroom=c, student=request.user)
-    return Response(_class_summary(c, 'student'))
-
-
-def _student_row(student, week_xp):
-    speaking = SpeakingSession.objects.filter(user=student)
-    last_exam = MockExam.objects.filter(user=student).first()
-    last_dates = [
-        d for d in (
-            speaking.aggregate(m=Max('created_at'))['m'],
-            WritingEvaluation.objects.filter(user=student).aggregate(m=Max('created_at'))['m'],
-            last_exam.created_at if last_exam else None,
-        ) if d
-    ]
-    avg = speaking.aggregate(a=Avg('score'))['a']
-    p = progress.user_progress(student)
-    return {
-        'username': student.username,
-        'name': progress.display_name(student),
-        'cefrLevel': student.cefr_level,
-        'weekXp': week_xp.get(student.pk, 0),
-        'xp': p['xp'],
-        'streak': p['streak'],
-        'speakingSessions': p['counts']['speaking'],
-        'writingSubmissions': p['counts']['writing'],
-        'mockExams': p['counts']['exam'],
-        'avgSpeakingScore': round(avg) if avg is not None else None,
-        'lastBand': float(last_exam.band) if last_exam else None,
-        'lastActive': max(last_dates).isoformat() if last_dates else None,
-        'week': p['calendar'],
-    }
-
-
-@api_view(['GET', 'DELETE'])
-def class_detail(request, pk):
-    """Teacher: every student's progress. Student: class leaderboard and homework."""
-    c = get_object_or_404(Classroom.objects.select_related('teacher'), pk=pk)
-    user = request.user
-    is_teacher = c.teacher_id == user.pk
-    is_member = c.memberships.filter(student=user).exists()
-    if not (is_teacher or is_member):
-        return _bad('Not found', status.HTTP_404_NOT_FOUND)
-
-    if request.method == 'DELETE':
-        if is_teacher:
-            c.delete()
-        else:
-            c.memberships.filter(student=user).delete()  # leave the class
-        return Response(status=status.HTTP_204_NO_CONTENT)
-
-    student_ids = list(c.memberships.values_list('student_id', flat=True))
-    board = progress.leaderboard(student_ids, me=None if is_teacher else user, limit=50)
-    data = {
-        **_class_summary(c, 'teacher' if is_teacher else 'student'),
-        'leaderboard': board,
-        'assignments': [
-            _assignment_json(a, None if is_teacher else user) for a in c.assignments.all()[:30]
-        ],
-    }
-    if is_teacher:
-        week_xp = progress.weekly_xp(student_ids)
-        members = c.memberships.select_related('student').order_by('student__first_name', 'student__username')
-        rows = [_student_row(m.student, week_xp) for m in members]
-        data['studentsDetail'] = rows
-        for a in data['assignments']:
-            obj = c.assignments.get(pk=a['id'])
-            a['doneCount'] = sum(_assignment_done(obj, m.student) for m in members)
-    return Response(data)
-
-
-@api_view(['POST'])
-def remove_student(request, pk):
-    c = get_object_or_404(Classroom, pk=pk, teacher=request.user)
-    username = request.data.get('username')
-    deleted, _ = c.memberships.filter(student__username=username).delete()
-    if not deleted:
-        return _bad('Student not found', status.HTTP_404_NOT_FOUND)
-    return Response(status=status.HTTP_204_NO_CONTENT)
-
-
-@api_view(['POST'])
-def create_assignment(request, pk):
-    c = get_object_or_404(Classroom, pk=pk, teacher=request.user)
-    d = request.data
-    title = d.get('title').strip() if isinstance(d.get('title'), str) else ''
-    kind = d.get('kind')
-    if not 2 <= len(title) <= 120:
-        return _bad('Title must be 2-120 characters')
-    if kind not in dict(Assignment.KIND_CHOICES):
-        return _bad('kind must be speaking, writing or exam')
-    instructions = d.get('instructions') if isinstance(d.get('instructions'), str) else ''
-    due = None
-    if d.get('dueDate'):
-        try:
-            due = date.fromisoformat(str(d['dueDate']))
-        except ValueError:
-            return _bad('dueDate must be YYYY-MM-DD')
-    a = Assignment.objects.create(classroom=c, title=title, kind=kind, instructions=instructions[:1000], due_date=due)
-    return Response(_assignment_json(a), status=status.HTTP_201_CREATED)
-
-
-@api_view(['DELETE'])
-def delete_assignment(request, pk, assignment_id):
-    a = get_object_or_404(Assignment, pk=assignment_id, classroom_id=pk, classroom__teacher=request.user)
-    a.delete()
-    return Response(status=status.HTTP_204_NO_CONTENT)
 
 
 # --- Telegram -------------------------------------------------------------------
@@ -326,4 +150,58 @@ def my_history(request):
         ],
         'recent': recent[:10],
         'telegramAnswers': SpeakingSession.objects.filter(user=user, topic='Telegram voice').count(),
+    })
+
+
+# --- Dashboard stats -------------------------------------------------------------
+
+@api_view(['GET'])
+def my_stats(request):
+    """Practice stats for the logged-in user's dashboard (served at /api/v1/auth/stats/)."""
+    user = request.user
+    speaking = SpeakingSession.objects.filter(user=user)
+    writing = WritingEvaluation.objects.filter(user=user)
+
+    today = timezone.localdate()
+    week_start = today - timedelta(days=6)
+    weekly = {week_start + timedelta(days=i): 0 for i in range(7)}
+    for model_qs in (speaking, writing):
+        for created in model_qs.filter(created_at__date__gte=week_start).values_list('created_at', flat=True):
+            weekly[timezone.localtime(created).date()] += 1
+
+    recent = [
+        {
+            'id': f's{s.id}',
+            'type': 'speaking',
+            'title': f'Speaking practice — {s.topic}',
+            'detail': f'{s.word_count} words · score {s.score}',
+            'score': s.score,
+            'date': s.created_at.isoformat(),
+        }
+        for s in speaking[:5]
+    ] + [
+        {
+            'id': f'w{w.id}',
+            'type': 'writing',
+            'title': 'Writing evaluation',
+            'detail': f'{len(w.essay_text.split())} words · {w.cefr_level} · score {w.overall_score}',
+            'score': w.overall_score,
+            'date': w.created_at.isoformat(),
+        }
+        for w in writing[:5]
+    ]
+    recent.sort(key=lambda a: a['date'], reverse=True)
+
+    def avg(qs, field):
+        value = qs.aggregate(v=Avg(field))['v']
+        return round(value) if value is not None else None
+
+    return Response({
+        'speakingSessions': speaking.count(),
+        'writingSubmissions': writing.count(),
+        'avgSpeakingScore': avg(speaking, 'score'),
+        'avgWritingScore': avg(writing, 'overall_score'),
+        'activeToday': weekly[today],
+        'weekly': [{'day': d.strftime('%a'), 'count': c} for d, c in weekly.items()],
+        'recent': recent[:6],
     })

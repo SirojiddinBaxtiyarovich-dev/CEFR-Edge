@@ -1,12 +1,12 @@
 """Writing evaluation model - stores essay evaluation results."""
 from django.db import models
-from accounts.models import User
+from django.conf import settings
 
 
 class WritingEvaluation(models.Model):
     """Model for storing writing evaluation results."""
     user = models.ForeignKey(
-        User,
+        settings.AUTH_USER_MODEL,
         on_delete=models.CASCADE,
         related_name='writing_evaluations',
     )

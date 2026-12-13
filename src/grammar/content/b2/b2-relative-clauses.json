@@ -1,0 +1,172 @@
+{
+  "meta": {
+    "id": "b2-relative-clauses",
+    "level": "B2",
+    "order": 3,
+    "title": "Relative clauses: defining and non-defining",
+    "titleUz": "Aniqlovchi ergash gaplar: who, which, that, whose, where",
+    "summary": "Kim yoki nima haqida gapirayotganingizni aniqlashtirish va qo'shimcha ma'lumot berish.",
+    "minutes": 25,
+    "tags": ["relative clauses", "who", "which", "that", "whose", "where", "when", "defining", "non-defining"]
+  },
+  "intro": {
+    "en": "Relative clauses give information about a noun. Defining clauses tell us which person or thing we mean (The man who lives next door is a pilot). Non-defining clauses add extra information between commas (My father, who is 60, still plays football).",
+    "uz": "Aniqlovchi ergash gaplar ot haqida ma'lumot beradi. Aniqlovchi (defining) gap qaysi odam yoki narsa nazarda tutilganini aniqlaydi (Qo'shnimiz bo'lgan odam uchuvchi). Qo'shimcha (non-defining) gap esa vergullar orasida qo'shimcha ma'lumot beradi (Otam, u 60 yoshda, hali ham futbol o'ynaydi)."
+  },
+  "explanationUz": [
+    "O'zbek tilida aniqlovchi sifatdosh bilan otdan OLDIN keladi: \"qo'shni uyda yashaydigan odam\". Ingliz tilida esa aniqlovchi gap otdan KEYIN keladi va nisbiy olmosh bilan boshlanadi: \"the man who lives next door\".",
+    "Nisbiy olmoshlar: who — odamlar uchun; which — narsa va hayvonlar uchun; that — odam va narsalar uchun (faqat aniqlovchi gaplarda); whose — egalik (\"kimningdir\"): \"the girl whose father is a doctor\"; where — joy: \"the city where I was born\"; when — vaqt: \"the day when we met\".",
+    "Aniqlovchi (defining) gap — gapning ma'nosi uchun zarur, vergul qo'yilmaydi: \"Students who study hard pass the exam\" (faqat qattiq o'qiganlar). Agar nisbiy olmosh to'ldiruvchi bo'lsa, uni tushirib qoldirish mumkin: \"The book (that) I bought is great.\" Ega bo'lsa — tushirib bo'lmaydi: \"The man who called\" (\"The man called\" — boshqa ma'no).",
+    "Qo'shimcha (non-defining) gap — ma'lumot qo'shimcha, gapdan olib tashlansa ham ma'no saqlanadi. U vergullar bilan ajratiladi, unda \"that\" ishlatilmaydi va olmoshni tushirib bo'lmaydi: \"Tashkent, which is the capital, has over 3 million people.\"",
+    "Vergul ma'noni o'zgartiradi: \"My brother who lives in Seoul is an engineer\" (bir nechta akam bor, Seulda yashaydigani) va \"My brother, who lives in Seoul, is an engineer\" (bitta akam bor, u Seulda yashaydi). \"Which\" butun oldingi gapga ham ishora qilishi mumkin: \"He passed the exam, which surprised everyone.\""
+  ],
+  "rules": [
+    "who for people; which for things and animals; that for people or things in defining clauses only.",
+    "whose shows possession: the man whose car was stolen.",
+    "where for places, when for times: the hotel where we stayed; the year when I graduated.",
+    "Defining clauses: no commas; they identify which one we mean.",
+    "In defining clauses, you can leave out who / which / that when it is the object: the film (that) we saw.",
+    "Non-defining clauses: commas; extra information; never \"that\"; the pronoun cannot be left out.",
+    "Do not repeat the object: the book which I read it → the book which I read."
+  ],
+  "formulas": [
+    { "label": "Defining (subject)", "pattern": "noun + who / which / that + verb …", "example": "People who exercise live longer." },
+    { "label": "Defining (object)", "pattern": "noun + (who / which / that) + subject + verb", "example": "The phone (that) I bought is broken." },
+    { "label": "Non-defining", "pattern": "noun, + who / which + …, + rest of sentence", "example": "Samarkand, which is very old, attracts many tourists." },
+    { "label": "Possession / place / time", "pattern": "noun + whose + noun … · noun + where / when + clause", "example": "That's the woman whose son won the prize." }
+  ],
+  "forms": [],
+  "examples": [
+    { "en": "A doctor is a person who helps sick people.", "uz": "Shifokor — kasallarga yordam beradigan odam." },
+    { "en": "This is the laptop which I told you about.", "uz": "Bu men senga aytgan noutbuk." },
+    { "en": "The film we watched last night was boring.", "uz": "Kecha kechqurun ko'rgan filmimiz zerikarli edi.", "note": "Olmosh tushirilgan (to'ldiruvchi)." },
+    { "en": "I have a friend whose brother is a famous singer.", "uz": "Akasi mashhur xonanda bo'lgan do'stim bor." },
+    { "en": "That's the café where we first met.", "uz": "Bu biz ilk bor uchrashgan kafe." },
+    { "en": "My grandmother, who is 85, still bakes bread every week.", "uz": "Buvim 85 yoshda bo'lsa-da, hali ham har hafta non yopadi.", "note": "Qo'shimcha ma'lumot — vergullar." },
+    { "en": "The Aral Sea, which was once huge, has almost disappeared.", "uz": "Bir paytlar ulkan bo'lgan Orol dengizi deyarli yo'qolib ketdi." },
+    { "en": "She didn't call me back, which was strange.", "uz": "U menga qayta qo'ng'iroq qilmadi, bu g'alati edi.", "note": "\"which\" butun gapga ishora qiladi." }
+  ],
+  "mistakes": [
+    { "wrong": "The man which lives next door is a pilot.", "right": "The man who lives next door is a pilot.", "whyUz": "Odamlar uchun \"who\" (yoki \"that\"), \"which\" emas." },
+    { "wrong": "My mother, that is a teacher, loves books.", "right": "My mother, who is a teacher, loves books.", "whyUz": "Vergulli (qo'shimcha) gapda \"that\" ishlatilmaydi." },
+    { "wrong": "This is the book which I read it last year.", "right": "This is the book which I read last year.", "whyUz": "\"Which\" o'zi to'ldiruvchi — \"it\" takrorlanmaydi." },
+    { "wrong": "The boy who's bike was stolen is crying.", "right": "The boy whose bike was stolen is crying.", "whyUz": "Egalik — \"whose\"; \"who's\" = \"who is\"." },
+    { "wrong": "The town where I grew up there is small.", "right": "The town where I grew up is small.", "whyUz": "\"Where\" o'zi joyni bildiradi — \"there\" ortiqcha." }
+  ],
+  "practice": [
+    {
+      "id": "p1", "type": "mc",
+      "prompt": "The woman ___ car was stolen called the police.",
+      "options": [
+        { "text": "who", "why": "Bu yerda egalik bor (ayolning mashinasi) — whose." },
+        { "text": "whose" },
+        { "text": "which", "why": "\"Which\" narsalar uchun va egalikni bildirmaydi." }
+      ],
+      "answer": 1,
+      "explainUz": "Egalik — whose + ot."
+    },
+    {
+      "id": "p2", "type": "gap",
+      "prompt": "This is the hotel ___ we stayed last summer.",
+      "answers": ["where"],
+      "traps": [{ "answer": "which", "why": "\"Which\" ishlatilsa, oxirida \"in/at\" kerak bo'lardi (which we stayed at); joy uchun \"where\"." }, { "answer": "that", "why": "\"That\" bilan ham predlog kerak bo'lardi (that we stayed in); joy uchun \"where\"." }],
+      "explainUz": "Joy + where + gap (predlog kerak emas)."
+    },
+    {
+      "id": "p3", "type": "correct",
+      "prompt": "Mount Everest, that is in Nepal, is the highest mountain in the world.",
+      "answers": ["Mount Everest, which is in Nepal, is the highest mountain in the world."],
+      "explainUz": "Vergulli (qo'shimcha) gapda \"that\" emas, \"which\"."
+    },
+    {
+      "id": "p4", "type": "build",
+      "prompt": "Join the sentences with a relative pronoun.",
+      "cue": "I met a girl. // She speaks five languages.",
+      "answers": ["I met a girl who speaks five languages.", "I met a girl that speaks five languages."],
+      "traps": [{ "answer": "I met a girl which speaks five languages.", "why": "Odam — who/that, \"which\" emas." }, { "answer": "I met a girl who she speaks five languages.", "why": "\"Who\" o'zi ega — \"she\" takrorlanmaydi." }],
+      "explainUz": "Odam + who/that + fe'l."
+    },
+    {
+      "id": "p5", "type": "order",
+      "words": ["The", "cake", "you", "made", "was", "delicious."],
+      "explainUz": "To'ldiruvchi vazifasidagi olmosh (that/which) tushirilgan: The cake (that) you made…"
+    },
+    {
+      "id": "p6", "type": "translate",
+      "uz": "Men tug'ilgan shahar juda chiroyli.",
+      "answers": ["The city where I was born is very beautiful.", "The town where I was born is very beautiful.", "The city I was born in is very beautiful.", "The town I was born in is very beautiful.", "The city in which I was born is very beautiful."],
+      "hint": "Ingliz tilida aniqlovchi gap otdan keyin keladi.",
+      "explainUz": "The city + where + I was born + is…"
+    },
+    {
+      "id": "p7", "type": "error",
+      "parts": ["The", "students", "which", "passed", "the", "test", "got", "certificates."],
+      "wrong": 2, "fix": "who / that",
+      "explainUz": "Odamlar uchun who yoki that."
+    },
+    {
+      "id": "p8", "type": "mc",
+      "prompt": "In which sentence can the relative pronoun be LEFT OUT?",
+      "options": [
+        { "text": "The song that we heard was beautiful." },
+        { "text": "The man who called you is here.", "why": "\"Who\" — ega (u qo'ng'iroq qildi); egani tushirib bo'lmaydi." },
+        { "text": "My car, which is red, is outside.", "why": "Vergulli gapda olmosh hech qachon tushirilmaydi." }
+      ],
+      "answer": 0,
+      "explainUz": "Faqat aniqlovchi gapda va olmosh to'ldiruvchi bo'lganda tushiriladi: The song (that) we heard."
+    }
+  ],
+  "assessment": [
+    {
+      "id": "t1", "type": "mc",
+      "prompt": "Do you remember the day ___ we first met?",
+      "options": [{ "text": "when" }, { "text": "where", "why": "\"Day\" — vaqt, joy emas." }, { "text": "who", "why": "\"Who\" odamlar uchun." }],
+      "answer": 0,
+      "explainUz": "Vaqt + when."
+    },
+    {
+      "id": "t2", "type": "gap",
+      "prompt": "My laptop, ___ I bought last year, has stopped working.",
+      "answers": ["which"],
+      "traps": [{ "answer": "that", "why": "Vergulli gapda \"that\" ishlatilmaydi." }, { "answer": "who", "why": "Noutbuk — narsa: which." }],
+      "explainUz": "Vergulli gap + narsa = which."
+    },
+    {
+      "id": "t3", "type": "correct",
+      "prompt": "The film which we saw it yesterday was excellent.",
+      "answers": ["The film which we saw yesterday was excellent.", "The film that we saw yesterday was excellent.", "The film we saw yesterday was excellent."],
+      "explainUz": "\"Which\" to'ldiruvchi — \"it\" takrorlanmaydi."
+    },
+    {
+      "id": "t4", "type": "build",
+      "prompt": "Join the sentences with a non-defining clause.",
+      "cue": "My uncle is a pilot. // He lives in Dubai.",
+      "answers": ["My uncle, who lives in Dubai, is a pilot.", "My uncle, who is a pilot, lives in Dubai."],
+      "explainUz": "Qo'shimcha ma'lumot vergullar orasida, who bilan."
+    },
+    {
+      "id": "t5", "type": "order",
+      "words": ["That's", "the", "man", "whose", "dog", "bit", "me."],
+      "explainUz": "whose + ot (dog)."
+    },
+    {
+      "id": "t6", "type": "translate",
+      "uz": "Ingliz tilida gapiradigan odamlarni qidiryapmiz.",
+      "answers": ["We are looking for people who speak English.", "We're looking for people who speak English.", "We are looking for people that speak English.", "We're looking for people that speak English."],
+      "explainUz": "people + who/that + speak English."
+    },
+    {
+      "id": "t7", "type": "error",
+      "parts": ["I", "know", "a", "girl", "who's", "father", "is", "a", "judge."],
+      "wrong": 4, "fix": "whose",
+      "explainUz": "Egalik — whose; who's = who is."
+    },
+    {
+      "id": "t8", "type": "mc",
+      "prompt": "\"My sister, who lives in Seoul, is a nurse.\" What do the commas tell us?",
+      "options": [{ "text": "I have only one sister." }, { "text": "I have several sisters, and I mean the one in Seoul.", "why": "Bu vergulsiz (aniqlovchi) gapning ma'nosi bo'lardi." }, { "text": "My sister is from Seoul.", "why": "Gap u Seulda yashashini aytadi, u yerdan ekanini emas." }],
+      "answer": 0,
+      "explainUz": "Vergul — qo'shimcha ma'lumot: opa bitta, u haqida qo'shimcha aytilyapti."
+    }
+  ]
+}

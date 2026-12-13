@@ -1,8 +1,9 @@
 """Writing evaluation views - AI-powered essay evaluation."""
-from rest_framework.decorators import api_view, permission_classes
+from rest_framework.decorators import api_view, permission_classes, throttle_classes
 from rest_framework.permissions import AllowAny
 from rest_framework.response import Response
 
+from ai_engine.throttles import AI_THROTTLES
 from ai_engine.services import AIServiceError, GeminiService
 from ai_engine.views import ai_failure, parse_writing_request
 from .models import WritingEvaluation
@@ -12,6 +13,7 @@ gemini = GeminiService()
 
 @api_view(['POST'])
 @permission_classes([AllowAny])
+@throttle_classes(AI_THROTTLES)
 def submit_writing(request):
     """Submit essay for AI evaluation: {essay} -> {feedback, isDemo}.
 

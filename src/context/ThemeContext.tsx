@@ -9,7 +9,7 @@ interface ThemeContextValue {
   toggle: () => void;
 }
 
-const STORAGE_KEY = 'speakuz-theme';
+const STORAGE_KEY = 'cefr-edge-theme';
 const media = () => window.matchMedia('(prefers-color-scheme: dark)');
 
 function readPreference(): ThemePreference {

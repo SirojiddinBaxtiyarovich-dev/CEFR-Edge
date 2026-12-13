@@ -51,6 +51,7 @@ INSTALLED_APPS = [
     'vocabulary',
     'community',
     'levels',
+    'grammar',
 ]
 
 MIDDLEWARE = [
@@ -218,7 +219,6 @@ UNFOLD = {
             {
                 'title': 'Community',
                 'items': [
-                    {'title': 'Guruhlar (o\'qituvchi)', 'icon': 'groups', 'link': reverse_lazy('admin:community_classroom_changelist')},
                     {'title': 'Telegram bot', 'icon': 'send', 'link': reverse_lazy('admin:community_telegramchat_changelist')},
                 ],
             },

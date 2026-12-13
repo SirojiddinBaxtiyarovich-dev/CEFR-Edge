@@ -1,4 +1,4 @@
-"""SpeakUz Telegram bot: daily word, speaking questions answered by voice, streak reminders.
+"""CEFR Edge Telegram bot: daily word, speaking questions answered by voice, streak reminders.
 
 Run with `python manage.py run_telegram_bot` (long polling, no public URL needed).
 Needs TELEGRAM_BOT_TOKEN and TELEGRAM_BOT_USERNAME in the environment.
@@ -81,7 +81,7 @@ def word_text(day=None) -> str:
 
 def stats_text(chat: TelegramChat) -> str:
     if not chat.user:
-        return ("📊 Natijalaringizni ko'rish uchun SpeakUz AI saytida <b>Settings → Telegram</b> bo'limidan "
+        return ("📊 Natijalaringizni ko'rish uchun CEFR Edge saytida <b>Settings → Telegram</b> bo'limidan "
                 "botni akkauntingizga ulang.")
     p = progress.user_progress(chat.user)
     fire = '🔥' if p['streak'] else '💤'
@@ -111,7 +111,7 @@ def feedback_text(r: dict) -> str:
 
 
 HELP = (
-    "👋 <b>SpeakUz AI bot</b> — har kuni ingliz tilida gapirishni mashq qiling.\n\n"
+    "👋 <b>CEFR Edge bot</b> — har kuni ingliz tilida gapirishni mashq qiling.\n\n"
     f"{BTN_QUESTION} — savol olasiz, ovozli xabar bilan javob berasiz, AI baholaydi\n"
     f"{BTN_WORD} — har kuni yangi so'z\n"
     f"{BTN_STATS} — XP, daraja va streak\n"

@@ -4,6 +4,7 @@ import { usePrefs } from '@/services/prefs';
 import { community, type TelegramStatus } from '@/services/community';
 import { PageHeader, Card, Button, Badge, Spinner } from '@/components/ui';
 import { ThemePicker } from '@/components/Brand';
+import { SeasonBadge, SeasonPhotoCredit, useSeason } from '@/seasons';
 import { useAuth, type ProfileChanges } from '@/context/AuthContext';
 import { useAIStatus } from '@/hooks/useAIStatus';
 import { ADMIN_URL } from '@/services/api';
@@ -73,6 +74,7 @@ export function SettingsPage() {
           <div className="mt-4">
             <ThemePicker />
           </div>
+          <SeasonalEffectsToggle />
         </Card>
 
         <Card>
@@ -153,7 +155,7 @@ export function SettingsPage() {
             <div>
               <h2 className="section-title">{user.isDemo ? 'End demo session' : 'Sign out'}</h2>
               <p className="mt-1 text-sm text-navy-500">
-                {user.isDemo ? 'Exit the demo and return to the landing page.' : 'Sign out of SpeakUz AI on this device.'}
+                {user.isDemo ? 'Exit the demo and return to the landing page.' : 'Sign out of CEFR Edge on this device.'}
               </p>
             </div>
             <div className="flex gap-2">
@@ -316,5 +318,31 @@ function TelegramCard({ demo }: { demo: boolean }) {
         </div>
       )}
     </Card>
+  );
+}
+
+/** The season itself always follows the calendar; learners may only calm its animations. */
+function SeasonalEffectsToggle() {
+  const { theme, effectsEnabled, setEffectsEnabled } = useSeason();
+  return (
+    <div className="mt-4 flex items-center justify-between gap-3 rounded-xl border border-navy-100 p-3">
+      <div className="min-w-0">
+        <SeasonBadge />
+        <p className="mt-1.5 text-xs text-navy-500">
+          {theme.label} follows the date in Uzbekistan. Animated effects pause automatically during exams.
+        </p>
+        <SeasonPhotoCredit className="mt-1 text-navy-400" />
+      </div>
+      <button
+        type="button"
+        role="switch"
+        aria-checked={effectsEnabled}
+        aria-label="Seasonal animations"
+        onClick={() => setEffectsEnabled(!effectsEnabled)}
+        className={`relative h-6 w-11 shrink-0 rounded-full transition ${effectsEnabled ? 'bg-brand-600' : 'bg-navy-200'}`}
+      >
+        <span className={`absolute top-0.5 h-5 w-5 rounded-full bg-white shadow transition-all ${effectsEnabled ? 'left-[22px]' : 'left-0.5'}`} />
+      </button>
+    </div>
   );
 }

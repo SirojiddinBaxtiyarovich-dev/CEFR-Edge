@@ -1,0 +1,172 @@
+{
+  "meta": {
+    "id": "c1-cleft-sentences",
+    "level": "C1",
+    "order": 3,
+    "title": "Cleft sentences for emphasis",
+    "titleUz": "Ta'kid uchun ajratilgan gaplar (It was … that / What I need is …)",
+    "summary": "Gapning bir qismini alohida ajratib ta'kidlash: It was Ali who…, What surprised me was…",
+    "minutes": 20,
+    "tags": ["cleft sentences", "emphasis", "it is that", "what", "the thing", "all I", "ta'kid"]
+  },
+  "intro": {
+    "en": "Cleft sentences split one idea into two parts to focus on new or important information. It-clefts: It was Kamola who called you (not Aziza). Wh-clefts: What I really need is a holiday.",
+    "uz": "Ajratilgan (cleft) gaplar bitta fikrni ikki qismga bo'lib, yangi yoki muhim ma'lumotni ta'kidlaydi. It-cleft: Senga Kamola qo'ng'iroq qildi (Aziza emas). Wh-cleft: Menga aslida dam olish kerak."
+  },
+  "explanationUz": [
+    "O'zbek tilida ta'kid ko'pincha so'z tartibi yoki ohang bilan beriladi: \"Senga aynan Kamola qo'ng'iroq qildi.\" Ingliz tilida esa so'z tartibi qat'iyroq, shuning uchun ta'kid maxsus gap tuzilmalari bilan beriladi.",
+    "It-cleft: It + is/was + ta'kidlanadigan qism + that/who + gapning qolgani. Oddiy gap: \"Ali broke the window yesterday.\" Ta'kidlar: \"It was Ali who broke the window\" (boshqa birov emas), \"It was the window that Ali broke\" (eshik emas), \"It was yesterday that Ali broke the window\" (bugun emas). Odam uchun who yoki that, boshqalar uchun that.",
+    "Wh-cleft (pseudo-cleft): What + ega + fe'l + is/was + ta'kidlanadigan qism. \"I need a rest\" → \"What I need is a rest.\" \"His attitude annoys me\" → \"What annoys me is his attitude.\" Harakatni ta'kidlash uchun \"do\": \"What she did was (to) call the police.\" \"What you should do is talk to him.\"",
+    "Boshqa shakllar: \"All I want is…\" (faqat … xohlayman), \"The thing that worries me is…\", \"The reason (why) I came is…\", \"The person who helped me most was…\", \"The place where…\", \"The first thing I did was…\". \"Be\" fe'lining zamoni odatda gapning umumiy zamoniga moslashadi.",
+    "Bunday gaplar nutqda tushuntirish, qarama-qarshi qo'yish va yozuvda argumentni kuchaytirish uchun juda foydali: \"It is not the price that matters, but the quality.\""
+  ],
+  "rules": [
+    "It-cleft: It + be + focused part + that / who + rest of the sentence.",
+    "Use who or that for people, that for things, times and places in it-clefts.",
+    "Wh-cleft: What + clause + be + focused part: What I love is the silence.",
+    "To focus on an action: What + subject + did / does + be + (to) + base verb.",
+    "Other frames: All I need is…, The thing (that)…, The reason (why)…, The person who…",
+    "The verb \"be\" agrees with the time of the sentence (is / was).",
+    "Do not repeat the subject or object inside the clause: It was Ali who broke it (not who he broke it)."
+  ],
+  "formulas": [
+    { "label": "It-cleft", "pattern": "It is / was + focus + that / who + clause", "example": "It was in Bukhara that they first met." },
+    { "label": "Wh-cleft (thing)", "pattern": "What + subject + verb + is / was + focus", "example": "What I don't understand is his decision." },
+    { "label": "Wh-cleft (action)", "pattern": "What + subject + did + was + (to) + base verb", "example": "What we did was (to) start again." },
+    { "label": "All / The thing", "pattern": "All / The thing + (that) + clause + is + focus", "example": "All I want is some peace and quiet." }
+  ],
+  "forms": [],
+  "examples": [
+    { "en": "It was my grandfather who taught me to play chess.", "uz": "Menga shaxmat o'ynashni aynan bobom o'rgatgan." },
+    { "en": "It's the noise that I can't stand, not the heat.", "uz": "Men chiday olmaydigan narsa — issiq emas, shovqin." },
+    { "en": "It was only when I moved abroad that I appreciated my mother's cooking.", "uz": "Chet elga ko'chgandagina onamning ovqatlarini qadrladim." },
+    { "en": "What I like about Tashkent is its parks.", "uz": "Toshkentda menga yoqadigan narsa — uning bog'lari." },
+    { "en": "What surprised everyone was how calm she remained.", "uz": "Hammani hayratga solgan narsa — uning qanchalik xotirjam qolgani bo'ldi." },
+    { "en": "What you need to do is speak to your manager.", "uz": "Siz qilishingiz kerak bo'lgan ish — menejeringiz bilan gaplashish." },
+    { "en": "All I asked for was a little respect.", "uz": "Men faqat ozgina hurmat so'ragan edim, xolos." },
+    { "en": "The reason I'm calling is to confirm our meeting.", "uz": "Qo'ng'iroq qilayotganimning sababi — uchrashuvimizni tasdiqlash." }
+  ],
+  "mistakes": [
+    { "wrong": "It was Sardor who he won the race.", "right": "It was Sardor who won the race.", "whyUz": "\"Who\" o'zi ega — \"he\" takrorlanmaydi." },
+    { "wrong": "What I need it is a break.", "right": "What I need is a break.", "whyUz": "\"What\" gapi o'zi ega vazifasida — \"it\" qo'shilmaydi." },
+    { "wrong": "What she did was she called the police.", "right": "What she did was (to) call the police.", "whyUz": "\"What … did was\" dan keyin (to) + asl fe'l." },
+    { "wrong": "It was in 2015 when I moved here.", "right": "It was in 2015 that I moved here.", "whyUz": "It-cleft'da vaqtni ta'kidlashda standart bog'lovchi — \"that\"." },
+    { "wrong": "All what I want is sleep.", "right": "All I want is sleep. / All that I want is sleep.", "whyUz": "\"All\" dan keyin \"what\" emas, \"that\" yoki hech narsa." }
+  ],
+  "practice": [
+    {
+      "id": "p1", "type": "mc",
+      "prompt": "Not Bobur but Anvar sent the email. → It was Anvar ___ sent the email.",
+      "options": [
+        { "text": "who" },
+        { "text": "which", "why": "Anvar — odam: who yoki that." },
+        { "text": "what", "why": "It-cleft'da \"what\" ishlatilmaydi." }
+      ],
+      "answer": 0,
+      "explainUz": "It was + odam + who/that + …"
+    },
+    {
+      "id": "p2", "type": "gap",
+      "prompt": "___ I really want is a quiet place to study.",
+      "answers": ["What", "All", "The thing"],
+      "traps": [{ "answer": "That", "why": "Wh-cleft \"What\" bilan boshlanadi: What I really want is…" }, { "answer": "Which", "why": "\"Which\" bu tuzilmada ishlatilmaydi." }],
+      "explainUz": "Wh-cleft: What + ega + fe'l + is …"
+    },
+    {
+      "id": "p3", "type": "correct",
+      "prompt": "What I need it is more time.",
+      "answers": ["What I need is more time."],
+      "explainUz": "\"What I need\" — ega; \"it\" ortiqcha."
+    },
+    {
+      "id": "p4", "type": "build",
+      "prompt": "Rewrite as an it-cleft focusing on the time.",
+      "cue": "I met my wife in 2012.",
+      "answers": ["It was in 2012 that I met my wife."],
+      "traps": [{ "answer": "It was in 2012 when I met my wife.", "why": "Ko'p hollarda tushuniladi, lekin it-cleft'ning standart shakli — \"that\"." }],
+      "explainUz": "It was + vaqt + that + qolgan gap."
+    },
+    {
+      "id": "p5", "type": "order",
+      "words": ["What", "annoys", "me", "is", "his", "attitude."],
+      "explainUz": "What + fe'l + to'ldiruvchi + is + ta'kid."
+    },
+    {
+      "id": "p6", "type": "translate",
+      "uz": "Menga faqat bir piyola choy kerak, xolos.",
+      "answers": ["All I need is a cup of tea.", "All I want is a cup of tea.", "All that I need is a cup of tea."],
+      "hint": "\"All I need is …\" tuzilmasi",
+      "explainUz": "All + I need + is + …"
+    },
+    {
+      "id": "p7", "type": "error",
+      "parts": ["What", "we", "did", "was", "we", "cancelled", "the", "trip."],
+      "wrong": 4, "fix": "(to) cancel",
+      "explainUz": "What we did was (to) cancel the trip."
+    },
+    {
+      "id": "p8", "type": "mc",
+      "prompt": "Which sentence emphasises THE PLACE?",
+      "options": [
+        { "text": "It was in Samarkand that the conference was held." },
+        { "text": "It was the conference that was held in Samarkand.", "why": "Bu konferensiyani ta'kidlaydi (boshqa tadbir emas)." },
+        { "text": "What was held in Samarkand was the conference.", "why": "Bu ham konferensiyani ta'kidlaydi." }
+      ],
+      "answer": 0,
+      "explainUz": "It was + ta'kidlanadigan qism (in Samarkand) + that …"
+    }
+  ],
+  "assessment": [
+    {
+      "id": "t1", "type": "mc",
+      "prompt": "___ was the lack of sleep that made me ill.",
+      "options": [{ "text": "It" }, { "text": "What", "why": "\"…that made me ill\" — bu it-cleft tuzilmasi." }, { "text": "That", "why": "It-cleft \"It\" bilan boshlanadi." }],
+      "answer": 0,
+      "explainUz": "It was + ta'kid + that …"
+    },
+    {
+      "id": "t2", "type": "gap",
+      "prompt": "What she did ___ to resign immediately.",
+      "answers": ["was"],
+      "traps": [{ "answer": "is", "why": "\"Did\" — o'tgan zamon, shuning uchun \"was\"." }, { "answer": "did", "why": "Tuzilma: What she did WAS (to) + fe'l." }],
+      "explainUz": "What + ega + did + was + (to) fe'l."
+    },
+    {
+      "id": "t3", "type": "correct",
+      "prompt": "It was my sister who she found the keys.",
+      "answers": ["It was my sister who found the keys.", "It was my sister that found the keys."],
+      "explainUz": "\"Who\" — ega; \"she\" takrorlanmaydi."
+    },
+    {
+      "id": "t4", "type": "build",
+      "prompt": "Rewrite as a wh-cleft.",
+      "cue": "His honesty impressed me.",
+      "answers": ["What impressed me was his honesty."],
+      "explainUz": "What + impressed me + was + his honesty."
+    },
+    {
+      "id": "t5", "type": "order",
+      "words": ["It's", "the", "quality", "that", "matters,", "not", "the", "price."],
+      "explainUz": "It is + ta'kid + that + … (qarama-qarshi qo'yish)."
+    },
+    {
+      "id": "t6", "type": "translate",
+      "uz": "Meni hayratga solgan narsa uning tezligi bo'ldi.",
+      "answers": ["What surprised me was his speed.", "What surprised me was her speed.", "What amazed me was his speed.", "What amazed me was her speed.", "What surprised me was how fast he was.", "What surprised me was how fast she was."],
+      "explainUz": "What surprised me + was + …"
+    },
+    {
+      "id": "t7", "type": "error",
+      "parts": ["All", "what", "you", "need", "is", "patience."],
+      "wrong": 1, "fix": "(All you need / All that you need)",
+      "explainUz": "\"All what\" — xato: All (that) you need is patience."
+    },
+    {
+      "id": "t8", "type": "mc",
+      "prompt": "\"Dilnoza fixed the computer.\" Which cleft sentence answers \"Who fixed it?\"",
+      "options": [{ "text": "It was Dilnoza who fixed the computer." }, { "text": "It was the computer that Dilnoza fixed.", "why": "Bu \"Dilnoza nimani tuzatdi?\" savoliga javob." }, { "text": "What Dilnoza did was fix the computer.", "why": "Bu \"Dilnoza nima qildi?\" savoliga javob." }],
+      "answer": 0,
+      "explainUz": "Kim? — It was + odam + who …"
+    }
+  ]
+}

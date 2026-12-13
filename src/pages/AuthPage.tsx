@@ -4,6 +4,7 @@ import { Logo, ThemeToggle } from '@/components/Brand';
 import { useAuth } from '@/context/AuthContext';
 import { ApiError } from '@/services/api';
 import type { CefrLevel } from '@/types';
+import { SeasonBadge, SeasonPhotoCredit, SeasonalPanelPhoto } from '@/seasons';
 
 export type AuthMode = 'login' | 'register';
 
@@ -67,26 +68,18 @@ export function AuthPage({ mode, onModeChange, onSuccess, onBack, onDemo }: Auth
   };
 
   return (
-    <div className="grid min-h-screen bg-canvas lg:grid-cols-[1fr_1.1fr]">
+    <div className="season-root grid min-h-screen bg-canvas lg:grid-cols-[1fr_1.1fr]">
       {/* ---------- Brand panel ---------- */}
-      <aside className="relative hidden overflow-hidden bg-gradient-to-br from-[#0e9aa7] via-[#0b6f7c] to-[#13294b] p-12 text-white lg:sticky lg:top-0 lg:flex lg:h-screen lg:flex-col">
-        <div className="pointer-events-none absolute -left-24 top-1/3 h-80 w-80 rounded-full bg-white/10 blur-3xl" />
-        <div className="pointer-events-none absolute -bottom-20 right-0 h-80 w-80 rounded-full bg-[#e0a526]/25 blur-3xl" />
-        <div
-          className="pointer-events-none absolute inset-0 opacity-20"
-          style={{
-            backgroundImage: 'radial-gradient(rgba(255,255,255,0.5) 1px, transparent 1px)',
-            backgroundSize: '22px 22px',
-            maskImage: 'linear-gradient(to bottom, black, transparent 70%)',
-            WebkitMaskImage: 'linear-gradient(to bottom, black, transparent 70%)',
-          }}
-        />
+      <aside className="season-panel relative hidden overflow-hidden bg-gradient-to-br from-[#1d7bff] via-[#0b3fb8] to-[#050b24] p-12 text-white lg:sticky lg:top-0 lg:flex lg:h-screen lg:flex-col">
+        <SeasonalPanelPhoto />
+        <div className="season-panel-shade" />
 
         <button onClick={onBack} className="relative flex w-fit items-center gap-2 text-sm font-medium text-white/80 transition hover:text-white">
           <ArrowLeft className="h-4 w-4" /> Back to home
         </button>
 
         <div className="relative mt-auto max-w-md">
+          <SeasonBadge className="mb-5" />
           <h2 className="text-4xl font-extrabold leading-tight tracking-tight">Every conversation makes you more fluent.</h2>
           <ul className="mt-8 space-y-3">
             {PERKS.map((p) => (
@@ -104,6 +97,7 @@ export function AuthPage({ mode, onModeChange, onSuccess, onBack, onDemo }: Auth
               <span className="text-white/70"> — use -ing after “like”.</span>
             </p>
           </div>
+          <SeasonPhotoCredit slot="panel" className="mt-6 text-white/55" />
         </div>
       </aside>
 
@@ -226,7 +220,7 @@ export function AuthPage({ mode, onModeChange, onSuccess, onBack, onDemo }: Auth
           </button>
 
           <p className="mt-8 text-center text-sm text-navy-500">
-            {isLogin ? 'New to SpeakUz AI? ' : 'Already have an account? '}
+            {isLogin ? 'New to CEFR Edge? ' : 'Already have an account? '}
             <button onClick={() => switchMode(isLogin ? 'register' : 'login')} className="font-semibold text-brand-600 hover:underline">
               {isLogin ? 'Create an account' : 'Sign in'}
             </button>

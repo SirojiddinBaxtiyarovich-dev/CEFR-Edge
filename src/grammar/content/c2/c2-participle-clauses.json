@@ -1,0 +1,391 @@
+{
+  "meta": {
+    "id": "c2-participle-clauses",
+    "level": "C2",
+    "order": 2,
+    "title": "Participle clauses",
+    "titleUz": "Sifatdosh oborotlari (participle clauses)",
+    "summary": "Gaplarni ixchamlashtirish: Walking home, I saw…, Built in 1900, the house…, Having finished…",
+    "minutes": 25,
+    "tags": [
+      "participle clauses",
+      "-ing clause",
+      "-ed clause",
+      "having done",
+      "dangling participle",
+      "sifatdosh oborot"
+    ]
+  },
+  "intro": {
+    "en": "Participle clauses let us express ideas more concisely, especially in writing. Instead of \"When I was walking home, I saw an accident\" we can say \"Walking home, I saw an accident.\" Instead of \"The bridge, which was built in 1900, …\" — \"Built in 1900, the bridge …\"",
+    "uz": "Sifatdosh oborotlari fikrni ixchamroq, ayniqsa yozma nutqda ifodalashga imkon beradi. \"Uyga ketayotganimda avariyani ko'rdim\" o'rniga \"Walking home, I saw an accident\". \"1900-yilda qurilgan ko'prik…\" — \"Built in 1900, the bridge…\""
+  },
+  "explanationUz": [
+    "O'zbek tilida sifatdosh va ravishdosh oborotlari juda keng tarqalgan: \"uyga ketayotib\", \"ishni tugatgach\", \"1900-yilda qurilgan\". Ingliz tilida ham shunga o'xshash vosita bor — participle clauses. Ular \"when\", \"because\", \"after\", \"which\" kabi so'zlar bilan boshlanadigan ergash gaplarni qisqartiradi.",
+    "Present participle (-ing) — faol ma'no, odatda asosiy harakat bilan bir vaqtda: \"Feeling tired, she went to bed early\" (charchaganini his qilib…). Sabab, vaqt yoki natijani bildirishi mumkin: \"Not knowing the answer, I stayed silent\" (javobni bilmaganim uchun). Inkor: \"not\" oborot boshida.",
+    "Past participle (-ed / 3-shakl) — majhul ma'no: \"Written in 1926, the novel is still popular\" (1926-yilda yozilgan roman…). \"Shocked by the news, he couldn't speak.\" \"Made in Uzbekistan, these carpets are famous worldwide.\"",
+    "Perfect participle (having + 3-shakl) — oborotdagi harakat asosiy harakatdan OLDIN tugaganini ko'rsatadi: \"Having finished my homework, I went out\" (uy vazifasini tugatib bo'lgach…). Majhul shakli: \"Having been told the truth, she forgave him.\"",
+    "ENG MUHIM qoida: oborotning yashirin egasi asosiy gapning egasi bilan bir xil bo'lishi kerak. \"Walking down the street, the trees looked beautiful\" — xato (\"dangling participle\"): daraxtlar yurmaydi! To'g'risi: \"Walking down the street, I noticed how beautiful the trees were.\""
+  ],
+  "rules": [
+    "Present participle (-ing): active meaning; same time or reason: Living near the sea, we eat a lot of fish.",
+    "Past participle (-ed / 3rd form): passive meaning: Taken twice a day, the medicine works well.",
+    "Perfect participle (having + past participle): an action completed before the main action.",
+    "Negative: put \"not\" before the participle: Not wanting to wake him, I left quietly.",
+    "The implied subject of the participle must be the subject of the main clause (avoid dangling participles).",
+    "Conjunctions can be kept for clarity: After leaving school, … / While waiting, … / When asked, …",
+    "Participle clauses are typical of formal and written English."
+  ],
+  "formulas": [
+    {
+      "label": "Present participle",
+      "pattern": "Verb-ing …, + main clause",
+      "example": "Hearing a noise, she turned around."
+    },
+    {
+      "label": "Past participle",
+      "pattern": "Past participle …, + main clause",
+      "example": "Founded in 1918, the university is the oldest in the region."
+    },
+    {
+      "label": "Perfect participle",
+      "pattern": "Having + past participle …, + main clause",
+      "example": "Having lived abroad, he understands other cultures."
+    },
+    {
+      "label": "Negative",
+      "pattern": "Not + participle …, + main clause",
+      "example": "Not having a car, I take the metro."
+    },
+    {
+      "label": "With conjunction",
+      "pattern": "after / before / while / when + -ing / -ed …",
+      "example": "When asked about the delay, the manager apologised."
+    }
+  ],
+  "forms": [],
+  "examples": [
+    {
+      "en": "Arriving at the station, we realised the train had left.",
+      "uz": "Vokzalga yetib kelib, poyezd ketib qolganini angladik."
+    },
+    {
+      "en": "Not knowing what to say, he smiled.",
+      "uz": "Nima deyishini bilmay, u jilmaydi.",
+      "note": "Sabab."
+    },
+    {
+      "en": "Built in the 15th century, Ulugh Beg's madrasa attracts thousands of visitors.",
+      "uz": "XV asrda qurilgan Ulug'bek madrasasi minglab sayyohlarni jalb qiladi."
+    },
+    {
+      "en": "Having finished the report, she sent it to her manager.",
+      "uz": "Hisobotni tugatgach, uni menejeriga yubordi."
+    },
+    {
+      "en": "Asked why he was late, he blamed the traffic.",
+      "uz": "Nega kechikkanini so'rashganda, u tirbandlikni sabab qildi."
+    },
+    {
+      "en": "Feeling unwell, I decided to stay at home.",
+      "uz": "O'zimni yomon his qilib, uyda qolishga qaror qildim."
+    },
+    {
+      "en": "Having been warned about the weather, the climbers turned back.",
+      "uz": "Ob-havo haqida ogohlantirilgach, alpinistlar ortga qaytishdi."
+    },
+    {
+      "en": "While waiting for the bus, I read the news.",
+      "uz": "Avtobus kutayotganimda yangiliklarni o'qidim."
+    }
+  ],
+  "mistakes": [
+    {
+      "wrong": "Walking into the room, the lights were off.",
+      "right": "Walking into the room, I noticed that the lights were off.",
+      "whyUz": "\"Dangling participle\": chiroqlar xonaga kirmaydi. Oborot egasi asosiy gap egasi bilan bir xil bo'lishi kerak."
+    },
+    {
+      "wrong": "Finishing my work, I went home. (= after I had finished)",
+      "right": "Having finished my work, I went home.",
+      "whyUz": "Bir harakat ikkinchisidan oldin tugaganini aniq ko'rsatish uchun \"having + 3-shakl\"."
+    },
+    {
+      "wrong": "Writing in 1926, the novel became a classic.",
+      "right": "Written in 1926, the novel became a classic.",
+      "whyUz": "Roman yozilgan (majhul) — past participle."
+    },
+    {
+      "wrong": "Knowing not the way, we asked for directions.",
+      "right": "Not knowing the way, we asked for directions.",
+      "whyUz": "Inkor: \"not\" sifatdosh oldidan."
+    },
+    {
+      "wrong": "Having been finished the project, we celebrated.",
+      "right": "Having finished the project, we celebrated.",
+      "whyUz": "Biz loyihani tugatdik (faol) — having + finished; \"having been\" majhul uchun."
+    }
+  ],
+  "practice": [
+    {
+      "id": "p1",
+      "type": "mc",
+      "prompt": "___ by the noise, the baby started crying.",
+      "options": [
+        {
+          "text": "Waking",
+          "why": "Chaqaloqni shovqin uyg'otgan (majhul ma'no) — past participle kerak."
+        },
+        {
+          "text": "Woken"
+        },
+        {
+          "text": "Having woken",
+          "why": "Bu faol ma'no (chaqaloq kimnidir uyg'otgan) bo'lib qoladi."
+        }
+      ],
+      "answer": 1,
+      "explainUz": "\"by the noise\" — majhul: Woken (wake — woke — woken)."
+    },
+    {
+      "id": "p2",
+      "type": "gap",
+      "prompt": "___ lived in Japan for ten years, she speaks Japanese fluently.",
+      "answers": [
+        "Having"
+      ],
+      "traps": [
+        {
+          "answer": "Being",
+          "why": "\"Being lived\" — xato; avvalgi harakat: Having + 3-shakl."
+        },
+        {
+          "answer": "After",
+          "why": "\"After lived\" — xato; \"After living…\" bo'lishi kerak edi."
+        }
+      ],
+      "explainUz": "Avval bo'lgan harakat: Having + lived."
+    },
+    {
+      "id": "p3",
+      "type": "correct",
+      "prompt": "Knowing not what to do, she called her father.",
+      "answers": [
+        "Not knowing what to do, she called her father."
+      ],
+      "explainUz": "Inkor sifatdosh oborotida \"not\" boshida turadi."
+    },
+    {
+      "id": "p4",
+      "type": "build",
+      "prompt": "Rewrite with a participle clause.",
+      "cue": "Because I didn't have any money, I couldn't buy the ticket.",
+      "answers": [
+        "Not having any money, I couldn't buy the ticket.",
+        "Having no money, I couldn't buy the ticket.",
+        "Not having money, I couldn't buy the ticket."
+      ],
+      "traps": [
+        {
+          "answer": "Having not any money, I couldn't buy the ticket.",
+          "why": "Inkor: Not having …"
+        }
+      ],
+      "explainUz": "Sabab: Not having any money, …"
+    },
+    {
+      "id": "p5",
+      "type": "order",
+      "words": [
+        "Having",
+        "read",
+        "the",
+        "instructions,",
+        "he",
+        "started",
+        "the",
+        "machine."
+      ],
+      "explainUz": "Having + 3-shakl — avval tugagan harakat."
+    },
+    {
+      "id": "p6",
+      "type": "translate",
+      "uz": "1991-yilda tashkil topgan bu kompaniya hozir juda mashhur.",
+      "answers": [
+        "Founded in 1991, this company is now very famous.",
+        "Founded in 1991, the company is now very famous.",
+        "Established in 1991, this company is now very famous.",
+        "Established in 1991, the company is now very famous.",
+        "Founded in 1991, this company is very famous now.",
+        "Founded in 1991, this company is now very popular.",
+        "Established in 1991, this company is now very popular."
+      ],
+      "hint": "tashkil topmoq = be founded / be established",
+      "explainUz": "Majhul ma'no — past participle: Founded in 1991, …"
+    },
+    {
+      "id": "p7",
+      "type": "error",
+      "parts": [
+        "Having",
+        "finish",
+        "the",
+        "report,",
+        "she",
+        "went",
+        "home."
+      ],
+      "wrong": 1,
+      "fix": "finished",
+      "explainUz": "Perfect participle: having + 3-shakl — Having finished the report, she went home."
+    },
+    {
+      "id": "p8",
+      "type": "mc",
+      "prompt": "Which sentence is correct?",
+      "options": [
+        {
+          "text": "Looking out of the window, I saw a rainbow."
+        },
+        {
+          "text": "Looking out of the window, a rainbow appeared.",
+          "why": "Kamalak derazadan qaramaydi — oborot egasi asosiy gap egasi bilan mos emas."
+        },
+        {
+          "text": "Looked out of the window, I saw a rainbow.",
+          "why": "Men qaradim (faol) — -ing kerak."
+        }
+      ],
+      "answer": 0,
+      "explainUz": "Oborotning yashirin egasi (I) = asosiy gap egasi (I)."
+    }
+  ],
+  "assessment": [
+    {
+      "id": "t1",
+      "type": "mc",
+      "prompt": "___ the email, she deleted it immediately.",
+      "options": [
+        {
+          "text": "Having read"
+        },
+        {
+          "text": "Read",
+          "why": "\"Read\" bu yerda past participle (o'qilgan) — majhul ma'no chiqadi."
+        },
+        {
+          "text": "Being read",
+          "why": "Bu majhul jarayon; u xatni o'zi o'qidi."
+        }
+      ],
+      "answer": 0,
+      "explainUz": "Avval o'qidi, keyin o'chirdi — Having read."
+    },
+    {
+      "id": "t2",
+      "type": "gap",
+      "prompt": "___ (paint) by Kamoliddin Behzod, the miniature is extremely valuable.",
+      "answers": [
+        "Painted"
+      ],
+      "traps": [
+        {
+          "answer": "Painting",
+          "why": "Miniatyura chizilgan (majhul) — past participle."
+        }
+      ],
+      "explainUz": "Majhul ma'no — Painted."
+    },
+    {
+      "id": "t3",
+      "type": "correct",
+      "prompt": "Being finished my exams, I went on holiday.",
+      "answers": [
+        "Having finished my exams, I went on holiday.",
+        "After finishing my exams, I went on holiday.",
+        "Having finished my exams I went on holiday."
+      ],
+      "explainUz": "Avval tugagan harakat (faol): Having finished."
+    },
+    {
+      "id": "t4",
+      "type": "build",
+      "prompt": "Rewrite with a participle clause.",
+      "cue": "When he was asked about his plans, he refused to answer.",
+      "answers": [
+        "Asked about his plans, he refused to answer.",
+        "When asked about his plans, he refused to answer."
+      ],
+      "explainUz": "Majhul: (When) asked about his plans, …"
+    },
+    {
+      "id": "t5",
+      "type": "order",
+      "words": [
+        "Not",
+        "wanting",
+        "to",
+        "be",
+        "late,",
+        "we",
+        "took",
+        "a",
+        "taxi."
+      ],
+      "explainUz": "Not + -ing — sabab."
+    },
+    {
+      "id": "t6",
+      "type": "translate",
+      "uz": "Yangilikni eshitib, u yig'lab yubordi.",
+      "answers": [
+        "Hearing the news, she started crying.",
+        "Hearing the news, she burst into tears.",
+        "Hearing the news, she began to cry.",
+        "Having heard the news, she burst into tears.",
+        "Having heard the news, she started crying.",
+        "Hearing the news, he started crying.",
+        "Hearing the news, she started to cry."
+      ],
+      "explainUz": "Hearing the news, … (bir vaqtda / darhol keyin)."
+    },
+    {
+      "id": "t7",
+      "type": "error",
+      "parts": [
+        "Writing",
+        "in",
+        "1926,",
+        "the",
+        "novel",
+        "became",
+        "a",
+        "classic."
+      ],
+      "wrong": 0,
+      "fix": "Written",
+      "explainUz": "Roman yozilgan (majhul ma'no) — past participle: Written in 1926, the novel became a classic."
+    },
+    {
+      "id": "t8",
+      "type": "mc",
+      "prompt": "\"Having been rejected twice, he finally got the job.\" What does it mean?",
+      "options": [
+        {
+          "text": "He was rejected twice before he got the job."
+        },
+        {
+          "text": "He rejected two jobs and then accepted one.",
+          "why": "\"Having been rejected\" — majhul: uni rad etishgan."
+        },
+        {
+          "text": "He got the job, and then he was rejected twice.",
+          "why": "\"Having + 3-shakl\" — avval bo'lgan harakat."
+        }
+      ],
+      "answer": 0,
+      "explainUz": "Having been + 3-shakl — avvalroq bo'lgan majhul harakat."
+    }
+  ]
+}

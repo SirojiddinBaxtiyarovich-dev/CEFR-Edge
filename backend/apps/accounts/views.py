@@ -1,10 +1,6 @@
-"""Views for accounts app - Authentication and the learner's own profile/stats."""
-from datetime import timedelta
-
+"""Views for accounts app - Authentication and the learner's own profile."""
 from django.contrib.auth import authenticate, get_user_model
 from django.contrib.auth.models import update_last_login
-from django.db.models import Avg
-from django.utils import timezone
 from rest_framework import status
 from rest_framework.decorators import api_view, permission_classes, throttle_classes
 from rest_framework.permissions import AllowAny
@@ -13,8 +9,6 @@ from rest_framework.throttling import AnonRateThrottle
 from rest_framework_simplejwt.exceptions import TokenError
 from rest_framework_simplejwt.tokens import RefreshToken
 
-from evaluations.models import WritingEvaluation
-from speaking.models import SpeakingSession
 from .serializers import ProfileUpdateSerializer, RegisterSerializer, UserSerializer
 
 User = get_user_model()
@@ -91,55 +85,3 @@ def profile(request):
         serializer.is_valid(raise_exception=True)
         serializer.save()
     return Response(UserSerializer(request.user).data)
-
-
-@api_view(['GET'])
-def my_stats(request):
-    """Practice stats for the logged-in user's dashboard."""
-    user = request.user
-    speaking = SpeakingSession.objects.filter(user=user)
-    writing = WritingEvaluation.objects.filter(user=user)
-
-    today = timezone.localdate()
-    week_start = today - timedelta(days=6)
-    weekly = {week_start + timedelta(days=i): 0 for i in range(7)}
-    for model_qs in (speaking, writing):
-        for created in model_qs.filter(created_at__date__gte=week_start).values_list('created_at', flat=True):
-            weekly[timezone.localtime(created).date()] += 1
-
-    recent = [
-        {
-            'id': f's{s.id}',
-            'type': 'speaking',
-            'title': f'Speaking practice — {s.topic}',
-            'detail': f'{s.word_count} words · score {s.score}',
-            'score': s.score,
-            'date': s.created_at.isoformat(),
-        }
-        for s in speaking[:5]
-    ] + [
-        {
-            'id': f'w{w.id}',
-            'type': 'writing',
-            'title': 'Writing evaluation',
-            'detail': f'{len(w.essay_text.split())} words · {w.cefr_level} · score {w.overall_score}',
-            'score': w.overall_score,
-            'date': w.created_at.isoformat(),
-        }
-        for w in writing[:5]
-    ]
-    recent.sort(key=lambda a: a['date'], reverse=True)
-
-    def avg(qs, field):
-        value = qs.aggregate(v=Avg(field))['v']
-        return round(value) if value is not None else None
-
-    return Response({
-        'speakingSessions': speaking.count(),
-        'writingSubmissions': writing.count(),
-        'avgSpeakingScore': avg(speaking, 'score'),
-        'avgWritingScore': avg(writing, 'overall_score'),
-        'activeToday': weekly[today],
-        'weekly': [{'day': d.strftime('%a'), 'count': c} for d, c in weekly.items()],
-        'recent': recent[:6],
-    })

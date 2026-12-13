@@ -77,8 +77,8 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   // api.ts fires this when the refresh token is no longer valid
   useEffect(() => {
     const onLoggedOut = () => setUser((u) => (u && !u.isDemo ? null : u));
-    window.addEventListener('speakuz:logged-out', onLoggedOut);
-    return () => window.removeEventListener('speakuz:logged-out', onLoggedOut);
+    window.addEventListener('cefr-edge:logged-out', onLoggedOut);
+    return () => window.removeEventListener('cefr-edge:logged-out', onLoggedOut);
   }, []);
 
   const startSession = (res: AuthResponse) => {

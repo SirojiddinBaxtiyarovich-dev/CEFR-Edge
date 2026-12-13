@@ -17,7 +17,7 @@ export function GameStats({ onLeaderboard }: { onLeaderboard: () => void }) {
       .then((res) => {
         setP(res);
         // Celebrate once when the level is higher than the last one this browser saw
-        const key = 'speakuz-seen-level';
+        const key = 'cefr-edge-seen-level';
         const seen = Number(localStorage.getItem(key) || 0);
         if (seen && res.level > seen) setLevelUp(true);
         localStorage.setItem(key, String(res.level));

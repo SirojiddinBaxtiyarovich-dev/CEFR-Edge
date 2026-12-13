@@ -119,7 +119,7 @@ export function calculateCefrResult(answers: (number | null)[]): CefrResult {
 export const DEMO_USER: AppUser = {
   name: 'Demo Student',
   username: 'demo',
-  email: 'demo@speakuz.ai',
+  email: 'demo@example.com',
   isDemo: true,
   isStaff: false,
   cefrLevel: 'B1',

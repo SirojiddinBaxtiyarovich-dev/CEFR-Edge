@@ -1,0 +1,198 @@
+{
+  "meta": {
+    "id": "b1-modals-obligation",
+    "level": "B1",
+    "order": 5,
+    "title": "Must, have to, should: obligation and advice",
+    "titleUz": "Must, have to, should: majburiyat va maslahat",
+    "summary": "Majburiyat, taqiq, zarurat yo'qligi va maslahatni to'g'ri ifodalash.",
+    "minutes": 20,
+    "tags": ["modals", "must", "have to", "should", "mustn't", "don't have to", "majburiyat", "maslahat"]
+  },
+  "intro": {
+    "en": "We use must and have to for obligation, mustn't for prohibition, don't have to when something is not necessary, and should for advice. The negatives are where most learners make mistakes: mustn't and don't have to mean very different things.",
+    "uz": "Must va have to — majburiyat, mustn't — taqiq, don't have to — zarurat yo'qligi, should — maslahat uchun ishlatiladi. Eng ko'p xato inkor shakllarda qilinadi: mustn't va don't have to butunlay boshqa ma'noni beradi."
+  },
+  "explanationUz": [
+    "\"Must\" va \"have to\" ikkalasi ham \"kerak, shart\" degan ma'noni beradi. Farqi nozik: \"must\" ko'pincha gapiruvchining o'z fikri, ichki majburiyatni bildiradi (I must call my mum — o'zim shunday deb bilaman). \"Have to\" esa tashqi qoida yoki vaziyatdan kelib chiqadi (I have to wear a uniform at work — bu ish qoidasi).",
+    "Inkor shakllar MUHIM: \"mustn't\" — taqiq, \"qilish mumkin emas\": \"You mustn't smoke here.\" \"Don't have to\" — \"shart emas, kerak emas\" (qilsang ham bo'ladi, qilmasang ham): \"You don't have to come if you're busy.\"",
+    "\"Must\" — modal fe'l: hamma egalar bilan bir xil, \"to\" va \"-s\" olmaydi (she must go). \"Have to\" esa oddiy fe'l kabi o'zgaradi: she has to go, did you have to…?, I don't have to. O'tgan zamonda \"must\" yo'q — \"had to\" ishlatiladi: \"Yesterday I had to work late.\"",
+    "\"Should\" — maslahat, tavsiya, \"…sa yaxshi bo'ladi\": \"You should see a doctor.\" Inkori \"shouldn't\": \"You shouldn't eat so much sugar.\" Ko'pincha \"I think you should…\" yoki \"I don't think you should…\" shaklida yumshoqroq aytiladi."
+  ],
+  "rules": [
+    "must / have to + base verb: obligation. must = often the speaker's opinion; have to = an external rule.",
+    "mustn't = it is not allowed (prohibition).",
+    "don't / doesn't have to = it is not necessary (no obligation).",
+    "should / shouldn't + base verb: advice and recommendations.",
+    "Must and should never take -s or \"to\": she must go, he should rest.",
+    "Have to changes like a normal verb: has to, had to, don't have to, Do you have to…?",
+    "Past obligation: had to (there is no past form of must for obligation)."
+  ],
+  "formulas": [
+    { "label": "Obligation", "pattern": "Subject + must / have to / has to + base verb", "example": "Students have to wear a uniform." },
+    { "label": "Prohibition", "pattern": "Subject + mustn't + base verb", "example": "You mustn't use your phone during the exam." },
+    { "label": "No obligation", "pattern": "Subject + don't / doesn't have to + base verb", "example": "You don't have to pay. It's free." },
+    { "label": "Advice", "pattern": "Subject + should / shouldn't + base verb", "example": "You should drink more water." },
+    { "label": "Past", "pattern": "Subject + had to / didn't have to + base verb", "example": "We had to wait for two hours." }
+  ],
+  "forms": [
+    {
+      "kind": "positive", "label": "Positive",
+      "pattern": "I must · she has to · you should",
+      "examples": [
+        { "en": "I must finish this today.", "uz": "Buni bugun tugatishim shart." },
+        { "en": "He has to get up at 5 am.", "uz": "U ertalab soat 5 da turishi kerak." }
+      ]
+    },
+    {
+      "kind": "negative", "label": "Negative",
+      "pattern": "mustn't (not allowed) · don't have to (not necessary) · shouldn't",
+      "examples": [
+        { "en": "You mustn't touch that wire!", "uz": "U simga tegish mumkin emas!" },
+        { "en": "You don't have to bring anything.", "uz": "Hech narsa olib kelishing shart emas." },
+        { "en": "You shouldn't stay up so late.", "uz": "Bunchalik kech yotmaganing ma'qul." }
+      ]
+    },
+    {
+      "kind": "question", "label": "Question",
+      "pattern": "Do I have to …? · Should I …? · Must I …? (formal)",
+      "examples": [
+        { "en": "Do we have to do this exercise?", "uz": "Bu mashqni qilishimiz shartmi?" },
+        { "en": "What should I wear to the interview?", "uz": "Suhbatga nima kiyib borsam bo'ladi?" }
+      ]
+    }
+  ],
+  "examples": [
+    { "en": "Drivers must stop at a red light.", "uz": "Haydovchilar qizil chiroqda to'xtashi shart." },
+    { "en": "I have to work on Saturdays.", "uz": "Shanba kunlari ishlashim kerak.", "note": "Tashqi majburiyat (ish jadvali)." },
+    { "en": "You mustn't park in front of the gate.", "uz": "Darvoza oldiga mashina qo'yish mumkin emas.", "note": "Taqiq." },
+    { "en": "Tomorrow is a holiday, so we don't have to go to school.", "uz": "Ertaga bayram, shuning uchun maktabga borishimiz shart emas.", "note": "Zarurat yo'q." },
+    { "en": "You should try the somsa here. It's delicious.", "uz": "Bu yerning somsasini tatib ko'ring. Juda mazali.", "note": "Tavsiya." },
+    { "en": "She had to leave early because her son was ill.", "uz": "O'g'li kasal bo'lgani uchun u erta ketishga majbur bo'ldi.", "note": "O'tgan zamon — had to." },
+    { "en": "Does he have to take the exam again?", "uz": "U imtihonni qayta topshirishi shartmi?" },
+    { "en": "I don't think you should buy that phone.", "uz": "Menimcha, u telefonni sotib olmaganing ma'qul." }
+  ],
+  "mistakes": [
+    { "wrong": "You don't have to smoke in the hospital.", "right": "You mustn't smoke in the hospital.", "whyUz": "Taqiq — mustn't. \"Don't have to\" esa \"shart emas\" degani, ma'no butunlay boshqa." },
+    { "wrong": "She musts go now.", "right": "She must go now.", "whyUz": "\"Must\" — modal fe'l, \"-s\" olmaydi." },
+    { "wrong": "You should to see a doctor.", "right": "You should see a doctor.", "whyUz": "\"Should\" dan keyin \"to\" bo'lmaydi." },
+    { "wrong": "Yesterday I must work late.", "right": "Yesterday I had to work late.", "whyUz": "O'tgan zamondagi majburiyat — had to." },
+    { "wrong": "He have to wear a suit.", "right": "He has to wear a suit.", "whyUz": "\"He\" bilan \"has to\"." }
+  ],
+  "practice": [
+    {
+      "id": "p1", "type": "mc",
+      "prompt": "It's Sunday tomorrow, so I ___ get up early.",
+      "options": [
+        { "text": "mustn't", "why": "Bu \"erta turish taqiqlangan\" degani bo'lib qoladi; aslida shunchaki shart emas." },
+        { "text": "don't have to" },
+        { "text": "must", "why": "Yakshanba — dam olish kuni, majburiyat yo'q." }
+      ],
+      "answer": 1,
+      "explainUz": "Zarurat yo'q — don't have to."
+    },
+    {
+      "id": "p2", "type": "gap",
+      "prompt": "You ___ tell anyone. It's a secret!",
+      "answers": ["mustn't", "must not"],
+      "traps": [{ "answer": "don't have to", "why": "Bu \"aytishing shart emas\" degani; sir haqida gap ketganda taqiq kerak — mustn't." }],
+      "explainUz": "Taqiq — mustn't."
+    },
+    {
+      "id": "p3", "type": "correct",
+      "prompt": "She have to finish the report by Friday.",
+      "answers": ["She has to finish the report by Friday."],
+      "explainUz": "\"She\" bilan \"has to\"."
+    },
+    {
+      "id": "p4", "type": "build",
+      "prompt": "Give advice.",
+      "cue": "you / go to bed / earlier",
+      "answers": ["You should go to bed earlier."],
+      "traps": [{ "answer": "You should to go to bed earlier.", "why": "\"Should\" dan keyin \"to\" bo'lmaydi." }],
+      "explainUz": "Maslahat: should + asl fe'l."
+    },
+    {
+      "id": "p5", "type": "order",
+      "words": ["Do", "we", "have", "to", "pay", "for", "parking?"],
+      "explainUz": "Savol: Do + ega + have to + asl fe'l?"
+    },
+    {
+      "id": "p6", "type": "translate",
+      "uz": "Kecha men erta turishga majbur bo'ldim.",
+      "answers": ["I had to get up early yesterday.", "Yesterday I had to get up early.", "I had to wake up early yesterday.", "Yesterday I had to wake up early."],
+      "traps": [{ "answer": "I must get up early yesterday.", "why": "O'tgan zamonda \"must\" ishlatilmaydi — had to." }],
+      "explainUz": "O'tgan majburiyat — had to."
+    },
+    {
+      "id": "p7", "type": "error",
+      "parts": ["You", "should", "to", "practise", "every", "day."],
+      "wrong": 2, "fix": "(remove \"to\")",
+      "explainUz": "\"Should\" + asl fe'l (to siz)."
+    },
+    {
+      "id": "p8", "type": "mc",
+      "prompt": "Which sentence gives ADVICE (not a rule)?",
+      "options": [
+        { "text": "You should wear a warm coat." },
+        { "text": "You must wear a seat belt.", "why": "Bu qoida/majburiyat, maslahat emas." },
+        { "text": "You mustn't cross on red.", "why": "Bu taqiq." }
+      ],
+      "answer": 0,
+      "explainUz": "Maslahat — should."
+    }
+  ],
+  "assessment": [
+    {
+      "id": "t1", "type": "mc",
+      "prompt": "Visitors ___ feed the animals. It's dangerous.",
+      "options": [{ "text": "don't have to", "why": "Bu \"shart emas\" degani; xavfli bo'lsa taqiq kerak." }, { "text": "mustn't" }, { "text": "should", "why": "Bu boqishni tavsiya qiladi — ma'no teskari." }],
+      "answer": 1,
+      "explainUz": "Taqiq — mustn't."
+    },
+    {
+      "id": "t2", "type": "gap",
+      "prompt": "My brother ___ (have to) wear glasses for reading.",
+      "answers": ["has to"],
+      "traps": [{ "answer": "have to", "why": "\"My brother\" = he: has to." }, { "answer": "must to", "why": "\"Must\" dan keyin \"to\" bo'lmaydi; bu yerda \"has to\" so'ralgan." }],
+      "explainUz": "He + has to."
+    },
+    {
+      "id": "t3", "type": "correct",
+      "prompt": "You don't must be late for the exam.",
+      "answers": ["You mustn't be late for the exam.", "You must not be late for the exam."],
+      "explainUz": "\"Must\" inkori: mustn't / must not."
+    },
+    {
+      "id": "t4", "type": "build",
+      "prompt": "Say it is not necessary.",
+      "cue": "you / bring / your passport",
+      "answers": ["You don't have to bring your passport.", "You do not have to bring your passport."],
+      "explainUz": "Zarurat yo'q — don't have to."
+    },
+    {
+      "id": "t5", "type": "order",
+      "words": ["I", "think", "you", "should", "apologise", "to", "her."],
+      "explainUz": "Yumshoq maslahat: I think you should…"
+    },
+    {
+      "id": "t6", "type": "translate",
+      "uz": "Sen ko'proq suv ichishing kerak (maslahat).",
+      "answers": ["You should drink more water."],
+      "explainUz": "Maslahat — should."
+    },
+    {
+      "id": "t7", "type": "error",
+      "parts": ["Did", "you", "must", "work", "last", "weekend?"],
+      "wrong": 2, "fix": "have to (Did you have to work…?)",
+      "explainUz": "O'tgan zamon savoli: Did you have to…?"
+    },
+    {
+      "id": "t8", "type": "mc",
+      "prompt": "\"Do I need to print the ticket?\" \"No, you ___. You can show it on your phone.\"",
+      "options": [{ "text": "mustn't", "why": "Chop etish taqiqlanmagan, faqat shart emas." }, { "text": "don't have to" }, { "text": "shouldn't", "why": "Bu \"chop etmaganing ma'qul\" degan maslahat bo'lib qoladi." }],
+      "answer": 1,
+      "explainUz": "Shart emas — don't have to."
+    }
+  ]
+}
