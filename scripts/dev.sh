@@ -33,4 +33,4 @@ else
 fi
 
 cd "$ROOT"
-vite
+vite "$@"
