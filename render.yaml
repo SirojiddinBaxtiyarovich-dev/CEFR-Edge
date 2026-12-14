@@ -1,0 +1,58 @@
+# Render Blueprint: the whole app on Render's free plan.
+#   cefr-edge      the React site (static)
+#   cefr-edge-api  the Django API and admin
+#   cefr-edge-db   PostgreSQL
+# In Render: New > Blueprint, pick this repository. Render asks for the values marked
+# `sync: false` (GEMINI_API_KEY). Everything else is wired up here. See docs/DEPLOYMENT.md.
+
+databases:
+  - name: cefr-edge-db
+    plan: free
+    databaseName: cefr_edge
+    user: cefr_edge
+
+services:
+  - type: web
+    name: cefr-edge-api
+    runtime: python
+    plan: free
+    rootDir: backend
+    buildCommand: pip install -r requirements/production.txt && python manage.py collectstatic --noinput
+    # The free plan has no pre-deploy step, so migrations run when the app starts
+    startCommand: python manage.py migrate --noinput && gunicorn config.wsgi --bind 0.0.0.0:$PORT --workers 2 --timeout 120
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8
+      - key: DJANGO_SETTINGS_MODULE
+        value: config.settings.production
+      - key: SECRET_KEY
+        generateValue: true
+      - key: DATABASE_URL
+        fromDatabase:
+          name: cefr-edge-db
+          property: connectionString
+      - key: FRONTEND_HOST
+        fromService:
+          type: web
+          name: cefr-edge
+          property: host
+      - key: GEMINI_API_KEY
+        sync: false
+
+  - type: web
+    name: cefr-edge
+    runtime: static
+    buildCommand: npm ci && npm run build
+    staticPublishPath: dist
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: VITE_BACKEND_URL
+        fromService:
+          type: web
+          name: cefr-edge-api
+          property: host
+    headers:
+      - path: /assets/*
+        name: Cache-Control
+        value: public, max-age=31536000, immutable

@@ -1,45 +1,55 @@
 # Deployment
 
-The frontend is a static site (GitHub Pages); the backend is a Django app you host yourself. They are
-deployed separately and talk over HTTPS.
+Everything runs on [Render](https://render.com), described by `render.yaml` (a Render Blueprint):
 
-## 1. Backend
-
-Use any host that runs Python (a VPS, Render, Railway, Fly.io ...).
-
-```bash
-pip install -r backend/requirements/production.txt     # adds gunicorn and PostgreSQL support
-cd backend
-DJANGO_SETTINGS_MODULE=config.settings.production python manage.py migrate
-DJANGO_SETTINGS_MODULE=config.settings.production python manage.py collectstatic --noinput
-gunicorn config.wsgi --bind 0.0.0.0:8000
-```
-
-Required environment variables (production settings refuse to start without a real `SECRET_KEY`):
-
-| Variable | Example | Notes |
+| Service | What | URL |
 |---|---|---|
-| `SECRET_KEY` | long random string | never reuse the development default |
-| `ALLOWED_HOSTS` | `api.example.com` | comma separated |
-| `CORS_ALLOWED_ORIGINS` | `https://<user>.github.io` | the frontend origin, no path, no trailing slash |
-| `DB_NAME`, `DB_USER`, `DB_PASSWORD`, `DB_HOST`, `DB_PORT` | | PostgreSQL |
-| `GEMINI_API_KEY` | | or add keys later in the admin panel |
-| `FRONTEND_URL` | `https://<user>.github.io/Speak-AI/` | used by the admin "view site" link |
+| `cefr-edge` | the React site (static) | `https://cefr-edge.onrender.com` |
+| `cefr-edge-api` | the Django API and admin | `https://cefr-edge-api.onrender.com` |
+| `cefr-edge-db` | PostgreSQL | internal |
 
-Also set `SECURE_SSL_REDIRECT=False` only if your proxy already redirects to HTTPS. Serve the backend over
-HTTPS: browsers block an HTTPS site from calling an HTTP API.
+Render may add a suffix to a name that is already taken; the services find each other by
+name, so nothing needs changing when it does.
 
-## 2. Frontend (GitHub Pages)
+## First deploy
 
-1. In the repository go to Settings > Secrets and variables > Actions > Variables and add
-   `VITE_BACKEND_URL` = your backend URL, for example `https://api.example.com`.
-2. Push to `main`. `.github/workflows/pages.yml` lints, type-checks, builds and publishes `dist/`.
+1. Sign in to Render with GitHub and give it access to the `CEFR-Edge` repository (it is
+   private; Render works with private repositories).
+2. **New > Blueprint**, choose the repository and the branch to deploy (`main`).
+3. Render asks for `GEMINI_API_KEY`. Paste a key, or leave it empty and add keys later in the
+   admin (Gemini API kalitlar).
+4. Apply. Render creates the database, builds both services and wires them together:
+   `DATABASE_URL`, `SECRET_KEY` (generated), the API's address for the site
+   (`VITE_BACKEND_URL`) and the site's address for the API (`FRONTEND_HOST`, which allows it
+   through CORS).
+5. Create an admin user: open `cefr-edge-api` > **Shell** and run
+   `python manage.py createsuperuser`. The admin is at `https://<api host>/admin/`.
 
-If `VITE_BACKEND_URL` is missing the workflow prints a warning and the site is built pointing at
-`http://localhost:5000`, so visitors only see the demo mode.
+Every push to the deployed branch redeploys. Migrations run when the API starts, and they
+also seed the Grammar Academy exercises into an empty database.
 
-## 3. After the first deploy
+## Free plan limits
 
-- Create an admin user: `python manage.py createsuperuser`, then open `/admin/`.
-- Add extra Gemini keys under "Gemini API kalitlar" for more free-tier capacity.
-- Run `python manage.py check --deploy` and fix anything it lists.
+- The API **sleeps after 15 minutes** without requests; the next visit waits about a minute.
+- The free PostgreSQL database **expires after 30 days** unless upgraded. For a database that
+  stays free, create one on [Neon](https://neon.tech) and put its connection string in the
+  API's `DATABASE_URL` instead.
+- The disk is not kept between deploys: recorded Speaking answers (`MEDIA_ROOT`) and
+  Listening audio placed on the server are lost on each deploy. Keep them in external
+  storage or on a paid Render disk.
+- The Telegram bot (`python manage.py run_telegram_bot`) needs an always-on worker, which is
+  not free on Render.
+
+## Other variables (optional)
+
+| Variable | Notes |
+|---|---|
+| `ALLOWED_HOSTS` | extra host names, comma separated (Render's own host is added automatically) |
+| `CORS_ALLOWED_ORIGINS` | extra frontend origins, e.g. a custom domain |
+| `FRONTEND_URL` | the admin's "view site" link (defaults to the site's address) |
+| `SECURE_SSL_REDIRECT` | set `False` only if a proxy already redirects to HTTPS |
+
+Outside Render the API reads the database from `DATABASE_URL` or the `DB_*` variables, and
+the site's address from `FRONTEND_HOST` or `CORS_ALLOWED_ORIGINS`. Build the site with
+`VITE_BACKEND_URL` set to the API's address, and `VITE_BASE` when it is served from a
+sub-path.

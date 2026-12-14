@@ -3,7 +3,9 @@
 
 const ENV = (import.meta as unknown as { env: Record<string, string | undefined> }).env ?? {};
 
-export const BACKEND_BASE_URL: string = (ENV.VITE_BACKEND_URL || 'http://localhost:5000').replace(/\/$/, '');
+// A bare host name (as Render passes it, e.g. "cefr-edge-api.onrender.com") means HTTPS
+const RAW_BACKEND = (ENV.VITE_BACKEND_URL || 'http://localhost:5000').replace(/\/$/, '');
+export const BACKEND_BASE_URL: string = /^https?:\/\//.test(RAW_BACKEND) ? RAW_BACKEND : `https://${RAW_BACKEND}`;
 export const ADMIN_URL = `${BACKEND_BASE_URL}/admin/`;
 
 const ACCESS_KEY = 'cefr-edge-access';

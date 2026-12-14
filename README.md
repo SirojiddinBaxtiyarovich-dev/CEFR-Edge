@@ -21,7 +21,7 @@ cp .env.example .env            # add your GEMINI_API_KEY (optional: without it 
 .venv/bin/python manage.py createsuperuser   # for the admin panel at /admin/
 .venv/bin/python manage.py runserver 5000
 
-# 2. Frontend (http://localhost:5173/Speak-AI/)
+# 2. Frontend (http://localhost:5173/)
 npm install
 cp .env.example .env            # VITE_BACKEND_URL defaults to http://localhost:5000
 npm run dev

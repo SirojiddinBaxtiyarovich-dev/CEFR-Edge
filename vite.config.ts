@@ -27,7 +27,8 @@ function grammarMeta(): Plugin {
 
 // https://vitejs.dev/config/
 export default defineConfig({
-  base: '/Speak-AI/',
+  // Served from the site root (Render static site); VITE_BASE overrides it for a sub-path host
+  base: process.env.VITE_BASE || '/',
   plugins: [grammarMeta(), react()],
   resolve: {
     alias: {

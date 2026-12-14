@@ -10,7 +10,7 @@ export default defineConfig({
   workers: 1,
   reporter: [['list']],
   use: {
-    baseURL: 'http://localhost:5174/Speak-AI/',
+    baseURL: 'http://localhost:5174/',
     channel: 'chrome', // system Chrome: no browser download needed
     // A fake microphone, so the Speaking recorder can be exercised without hardware
     launchOptions: { args: ['--use-fake-device-for-media-stream', '--use-fake-ui-for-media-stream'] },
@@ -19,7 +19,7 @@ export default defineConfig({
   },
   webServer: {
     command: 'npm run dev -- --port 5174 --strictPort',
-    url: 'http://localhost:5174/Speak-AI/',
+    url: 'http://localhost:5174/',
     reuseExistingServer: true,
     timeout: 60_000,
   },
