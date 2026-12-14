@@ -1,0 +1,263 @@
+{
+  "lessonId": "b2-present-perfect-continuous",
+  "practice": [
+    {
+      "id": "p1",
+      "type": "mc",
+      "prompt": "I'm exhausted. I ___ all day.",
+      "options": [
+        {
+          "text": "am cleaning",
+          "why": "Charchoq — kun bo'yi davom etgan jarayonning natijasi; Present Perfect Continuous kerak."
+        },
+        {
+          "text": "have been cleaning"
+        },
+        {
+          "text": "clean",
+          "why": "Bu odatni bildiradi, \"all day\" jarayoni emas."
+        }
+      ],
+      "answer": 1,
+      "explainUz": "Natijasi ko'rinayotgan uzoq jarayon — have been cleaning."
+    },
+    {
+      "id": "p2",
+      "type": "gap",
+      "prompt": "How long ___ you been living in this flat?",
+      "answers": [
+        "have"
+      ],
+      "traps": [
+        {
+          "answer": "are",
+          "why": "Shakl: have + been + -ing."
+        },
+        {
+          "answer": "did",
+          "why": "Hozirgacha davom etayotgan holat — have been living."
+        }
+      ],
+      "explainUz": "How long + have + you + been + -ing?"
+    },
+    {
+      "id": "p3",
+      "type": "correct",
+      "prompt": "She has been writing three letters this morning.",
+      "answers": [
+        "She has written three letters this morning.",
+        "She's written three letters this morning."
+      ],
+      "explainUz": "Miqdor (uchta xat) — Present Perfect Simple: has written."
+    },
+    {
+      "id": "p4",
+      "type": "build",
+      "prompt": "Write a sentence with \"since\".",
+      "cue": "it / snow / since yesterday",
+      "answers": [
+        "It has been snowing since yesterday.",
+        "It's been snowing since yesterday."
+      ],
+      "traps": [
+        {
+          "answer": "It is snowing since yesterday.",
+          "why": "\"Since\" + davom etayotgan jarayon — has been snowing."
+        }
+      ],
+      "explainUz": "has been + snowing + since."
+    },
+    {
+      "id": "p5",
+      "type": "order",
+      "words": [
+        "What",
+        "have",
+        "you",
+        "been",
+        "doing",
+        "lately?"
+      ],
+      "explainUz": "Wh- + have + you + been + -ing?"
+    },
+    {
+      "id": "p6",
+      "type": "translate",
+      "uz": "Men ikki soatdan beri seni kutyapman.",
+      "answers": [
+        "I have been waiting for you for two hours.",
+        "I've been waiting for you for two hours."
+      ],
+      "traps": [
+        {
+          "answer": "I am waiting for you for two hours.",
+          "why": "\"…dan beri\" hozirgacha davom etayotgan jarayon — have been waiting."
+        },
+        {
+          "answer": "I have been waiting for you since two hours.",
+          "why": "\"Ikki soat\" — davomiylik: for."
+        }
+      ],
+      "explainUz": "have been waiting + for two hours."
+    },
+    {
+      "id": "p7",
+      "type": "error",
+      "parts": [
+        "I",
+        "have",
+        "been",
+        "owning",
+        "this",
+        "car",
+        "since",
+        "2018."
+      ],
+      "wrong": 3,
+      "fix": "(have owned)",
+      "explainUz": "\"Own\" — holat fe'li: I have owned this car since 2018."
+    },
+    {
+      "id": "p8",
+      "type": "mc",
+      "prompt": "Which sentence focuses on the RESULT?",
+      "options": [
+        {
+          "text": "I've painted the kitchen."
+        },
+        {
+          "text": "I've been painting the kitchen.",
+          "why": "Bu jarayonni ta'kidlaydi; tugaganmi — noma'lum."
+        },
+        {
+          "text": "I'm painting the kitchen.",
+          "why": "Bu hozirgi jarayon."
+        }
+      ],
+      "answer": 0,
+      "explainUz": "Simple — natija (oshxona bo'yalgan); Continuous — jarayon."
+    }
+  ],
+  "assessment": [
+    {
+      "id": "t1",
+      "type": "mc",
+      "prompt": "Your eyes are red. ___?",
+      "options": [
+        {
+          "text": "Have you been crying"
+        },
+        {
+          "text": "Are you crying since morning",
+          "why": "\"Since\" bilan Present Continuous ishlatilmaydi."
+        },
+        {
+          "text": "Did you cry",
+          "why": "Hozir ko'rinib turgan natija — Present Perfect Continuous tabiiyroq."
+        }
+      ],
+      "answer": 0,
+      "explainUz": "Ko'rinib turgan natija — have been crying."
+    },
+    {
+      "id": "t2",
+      "type": "gap",
+      "prompt": "They have been ___ (play) tennis for two hours.",
+      "answers": [
+        "playing"
+      ],
+      "traps": [
+        {
+          "answer": "played",
+          "why": "\"Have been\" dan keyin -ing shakli: playing."
+        }
+      ],
+      "explainUz": "have been + -ing."
+    },
+    {
+      "id": "t3",
+      "type": "correct",
+      "prompt": "I have been liking this band since I was a teenager.",
+      "answers": [
+        "I have liked this band since I was a teenager.",
+        "I've liked this band since I was a teenager."
+      ],
+      "explainUz": "\"Like\" — holat fe'li: have liked."
+    },
+    {
+      "id": "t4",
+      "type": "build",
+      "prompt": "Ask a \"How long\" question.",
+      "cue": "how long / she / work / here",
+      "answers": [
+        "How long has she been working here?",
+        "How long has she worked here?"
+      ],
+      "explainUz": "How long + has + she + been working…?"
+    },
+    {
+      "id": "t5",
+      "type": "order",
+      "words": [
+        "I",
+        "haven't",
+        "been",
+        "sleeping",
+        "well",
+        "recently."
+      ],
+      "explainUz": "Inkor: haven't been + -ing."
+    },
+    {
+      "id": "t6",
+      "type": "translate",
+      "uz": "U uch yildan beri universitetda dars beryapti.",
+      "answers": [
+        "She has been teaching at the university for three years.",
+        "He has been teaching at the university for three years.",
+        "She's been teaching at the university for three years.",
+        "He's been teaching at the university for three years.",
+        "She has been teaching at a university for three years.",
+        "He has been teaching at a university for three years.",
+        "She has taught at the university for three years.",
+        "He has taught at the university for three years."
+      ],
+      "explainUz": "has been teaching + for three years."
+    },
+    {
+      "id": "t7",
+      "type": "error",
+      "parts": [
+        "We",
+        "are",
+        "living",
+        "here",
+        "since",
+        "2019."
+      ],
+      "wrong": 1,
+      "fix": "have been",
+      "explainUz": "\"Since\" + davom etayotgan holat: We have been living here since 2019."
+    },
+    {
+      "id": "t8",
+      "type": "mc",
+      "prompt": "I've ___ this book for weeks, and I've ___ only half of it.",
+      "options": [
+        {
+          "text": "been reading / read"
+        },
+        {
+          "text": "read / been reading",
+          "why": "Uzoq jarayon (haftalar) — Continuous; natija (yarmi) — Simple."
+        },
+        {
+          "text": "been reading / been reading",
+          "why": "\"Only half\" — natija/miqdor, Simple kerak."
+        }
+      ],
+      "answer": 0,
+      "explainUz": "Jarayon — been reading; natija — read."
+    }
+  ]
+}

@@ -1,0 +1,262 @@
+{
+  "lessonId": "a1-to-be",
+  "practice": [
+    {
+      "id": "p1",
+      "type": "mc",
+      "prompt": "My brother ___ a footballer.",
+      "options": [
+        {
+          "text": "am",
+          "why": "\"Am\" faqat \"I\" bilan ishlatiladi."
+        },
+        {
+          "text": "is"
+        },
+        {
+          "text": "are",
+          "why": "\"My brother\" — bitta odam (he), \"are\" esa ko'plik va \"you\" uchun."
+        }
+      ],
+      "answer": 1,
+      "explainUz": "\"My brother\" = \"he\". Uchinchi shaxs birlik bilan \"is\" ishlatiladi."
+    },
+    {
+      "id": "p2",
+      "type": "gap",
+      "prompt": "We ___ from Uzbekistan.",
+      "answers": [
+        "are"
+      ],
+      "traps": [
+        {
+          "answer": "is",
+          "why": "\"We\" — ko'plik (biz), \"is\" esa faqat bitta odam yoki narsa uchun."
+        },
+        {
+          "answer": "am",
+          "why": "\"Am\" faqat \"I\" bilan keladi."
+        }
+      ],
+      "explainUz": "\"We\" bilan doim \"are\" ishlatiladi: \"We are…\""
+    },
+    {
+      "id": "p3",
+      "type": "correct",
+      "prompt": "He not is at home.",
+      "answers": [
+        "He is not at home.",
+        "He isn't at home."
+      ],
+      "traps": [
+        {
+          "answer": "He not at home.",
+          "why": "Fe'l tushib qolgan: inkorda ham \"is\" kerak, \"not\" undan keyin keladi."
+        }
+      ],
+      "explainUz": "Inkorda \"not\" fe'ldan KEYIN keladi: is + not → \"He is not (isn't) at home\"."
+    },
+    {
+      "id": "p4",
+      "type": "build",
+      "prompt": "Make a question.",
+      "cue": "you / a student",
+      "answers": [
+        "Are you a student?"
+      ],
+      "traps": [
+        {
+          "answer": "Do you a student?",
+          "why": "\"To be\" bilan savolda \"do\" ishlatilmaydi. \"Are\" ni egadan oldinga chiqaring."
+        },
+        {
+          "answer": "You are a student?",
+          "why": "Bu og'zaki nutqda ajablanish ohangida aytilishi mumkin, lekin to'g'ri savol tartibi: fe'l egadan oldin — \"Are you…?\""
+        }
+      ],
+      "explainUz": "Savolda \"are\" egadan (you) oldin keladi: Are + you + a student?"
+    },
+    {
+      "id": "p5",
+      "type": "order",
+      "words": [
+        "Where",
+        "is",
+        "your",
+        "school?"
+      ],
+      "explainUz": "Wh- savolda: so'roq so'zi + is/are + ega. \"Where is your school?\""
+    },
+    {
+      "id": "p6",
+      "type": "translate",
+      "uz": "Ular charchagan emas.",
+      "answers": [
+        "They are not tired.",
+        "They aren't tired.",
+        "They're not tired."
+      ],
+      "hint": "tired = charchagan",
+      "traps": [
+        {
+          "answer": "They not tired.",
+          "why": "Fe'l yo'q: \"They\" bilan \"are\" kerak, keyin \"not\"."
+        }
+      ],
+      "explainUz": "\"They\" bilan \"are\", inkorda \"are not / aren't\"."
+    },
+    {
+      "id": "p7",
+      "type": "error",
+      "parts": [
+        "My",
+        "friends",
+        "is",
+        "very",
+        "funny."
+      ],
+      "wrong": 2,
+      "fix": "are",
+      "explainUz": "\"My friends\" — ko'plik, shuning uchun \"is\" emas, \"are\" ishlatiladi."
+    },
+    {
+      "id": "p8",
+      "type": "mc",
+      "prompt": "\"Are you hungry?\" — \"Yes, ___.\"",
+      "options": [
+        {
+          "text": "I'm",
+          "why": "Ijobiy qisqa javob qisqartirilgan shakl bilan tugamaydi: \"Yes, I'm\" deb bo'lmaydi."
+        },
+        {
+          "text": "I am"
+        },
+        {
+          "text": "I are",
+          "why": "\"I\" bilan faqat \"am\" ishlatiladi."
+        }
+      ],
+      "answer": 1,
+      "explainUz": "Qisqa ijobiy javobda to'liq shakl ishlatiladi: \"Yes, I am.\""
+    }
+  ],
+  "assessment": [
+    {
+      "id": "t1",
+      "type": "mc",
+      "prompt": "The books ___ on the table.",
+      "options": [
+        {
+          "text": "is",
+          "why": "\"The books\" — ko'plik, \"is\" birlik uchun."
+        },
+        {
+          "text": "are"
+        },
+        {
+          "text": "am",
+          "why": "\"Am\" faqat \"I\" bilan."
+        }
+      ],
+      "answer": 1,
+      "explainUz": "Ko'plikdagi ot (books) bilan \"are\"."
+    },
+    {
+      "id": "t2",
+      "type": "gap",
+      "prompt": "I ___ not ready yet.",
+      "answers": [
+        "am"
+      ],
+      "traps": [
+        {
+          "answer": "is",
+          "why": "\"I\" bilan \"is\" emas, \"am\" ishlatiladi."
+        },
+        {
+          "answer": "are",
+          "why": "\"I\" bilan \"are\" emas, \"am\" ishlatiladi."
+        }
+      ],
+      "explainUz": "\"I\" bilan doim \"am\": \"I am not ready\"."
+    },
+    {
+      "id": "t3",
+      "type": "correct",
+      "prompt": "Does she is your teacher?",
+      "answers": [
+        "Is she your teacher?"
+      ],
+      "explainUz": "\"To be\" bilan \"does\" ishlatilmaydi. Savolda \"is\" egadan oldinga chiqadi."
+    },
+    {
+      "id": "t4",
+      "type": "build",
+      "prompt": "Make a negative sentence.",
+      "cue": "it / expensive",
+      "answers": [
+        "It is not expensive.",
+        "It isn't expensive.",
+        "It's not expensive."
+      ],
+      "explainUz": "\"It\" bilan \"is\", inkorda \"is not / isn't\"."
+    },
+    {
+      "id": "t5",
+      "type": "order",
+      "words": [
+        "How",
+        "old",
+        "are",
+        "you?"
+      ],
+      "explainUz": "Yosh haqida savol: How old + are + you?"
+    },
+    {
+      "id": "t6",
+      "type": "translate",
+      "uz": "Mening onam shifokor.",
+      "answers": [
+        "My mother is a doctor.",
+        "My mum is a doctor.",
+        "My mom is a doctor."
+      ],
+      "hint": "shifokor = doctor",
+      "explainUz": "\"My mother\" = \"she\" → \"is\"; kasb oldidan \"a\": \"a doctor\"."
+    },
+    {
+      "id": "t7",
+      "type": "error",
+      "parts": [
+        "I",
+        "have",
+        "twenty",
+        "years",
+        "old."
+      ],
+      "wrong": 1,
+      "fix": "am",
+      "explainUz": "Yosh \"to be\" bilan aytiladi: \"I am twenty years old\"."
+    },
+    {
+      "id": "t8",
+      "type": "mc",
+      "prompt": "\"Is Tom at work?\" — \"No, he ___.\"",
+      "options": [
+        {
+          "text": "isn't"
+        },
+        {
+          "text": "doesn't",
+          "why": "Savol \"is\" bilan berilgan, javob ham \"is\" bilan bo'ladi, \"does\" bilan emas."
+        },
+        {
+          "text": "aren't",
+          "why": "\"He\" bilan \"aren't\" emas, \"isn't\"."
+        }
+      ],
+      "answer": 0,
+      "explainUz": "Qisqa javob savoldagi fe'lni takrorlaydi: Is…? → No, he isn't."
+    }
+  ]
+}

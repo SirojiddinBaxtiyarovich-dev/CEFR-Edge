@@ -1,0 +1,258 @@
+{
+  "lessonId": "b1-passive-voice",
+  "practice": [
+    {
+      "id": "p1",
+      "type": "mc",
+      "prompt": "Rice ___ in many Asian countries.",
+      "options": [
+        {
+          "text": "grows by people",
+          "why": "Bu aniq nisbat; bundan tashqari \"by people\" ortiqcha — kim yetishtirishi aniq."
+        },
+        {
+          "text": "is grown"
+        },
+        {
+          "text": "is grow",
+          "why": "\"Is\" dan keyin 3-shakl kerak: grown."
+        }
+      ],
+      "answer": 1,
+      "explainUz": "Present passive: is + grown."
+    },
+    {
+      "id": "p2",
+      "type": "gap",
+      "prompt": "The first iPhone ___ (sell) in 2007.",
+      "answers": [
+        "was sold"
+      ],
+      "traps": [
+        {
+          "answer": "is sold",
+          "why": "\"In 2007\" — o'tgan zamon: was sold."
+        },
+        {
+          "answer": "sold",
+          "why": "Telefon o'zi sotmagan; majhul nisbat: was sold."
+        }
+      ],
+      "explainUz": "Past passive: was + sold."
+    },
+    {
+      "id": "p3",
+      "type": "correct",
+      "prompt": "The windows was cleaned yesterday.",
+      "answers": [
+        "The windows were cleaned yesterday."
+      ],
+      "explainUz": "\"The windows\" — ko'plik: were cleaned."
+    },
+    {
+      "id": "p4",
+      "type": "build",
+      "prompt": "Rewrite in the passive.",
+      "cue": "Someone stole my wallet.",
+      "answers": [
+        "My wallet was stolen.",
+        "My wallet was stolen by someone."
+      ],
+      "traps": [
+        {
+          "answer": "My wallet was stole.",
+          "why": "3-shakl: steal — stole — stolen."
+        },
+        {
+          "answer": "My wallet stolen.",
+          "why": "\"Be\" tushib qolgan: was stolen."
+        }
+      ],
+      "explainUz": "Noma'lum bajaruvchi odatda tushiriladi: My wallet was stolen. (\"by someone\" xato emas, lekin yangi ma'lumot bermaydi.)"
+    },
+    {
+      "id": "p5",
+      "type": "order",
+      "words": [
+        "When",
+        "was",
+        "this",
+        "mosque",
+        "built?"
+      ],
+      "explainUz": "Savol: When + was + ega + 3-shakl?"
+    },
+    {
+      "id": "p6",
+      "type": "translate",
+      "uz": "Bu kitob 1925-yilda yozilgan.",
+      "answers": [
+        "This book was written in 1925."
+      ],
+      "traps": [
+        {
+          "answer": "This book is written in 1925.",
+          "why": "\"1925-yilda\" — o'tgan zamon: was written."
+        }
+      ],
+      "explainUz": "Past passive: was + written."
+    },
+    {
+      "id": "p7",
+      "type": "error",
+      "parts": [
+        "The",
+        "problem",
+        "was",
+        "disappeared",
+        "after",
+        "the",
+        "update."
+      ],
+      "wrong": 2,
+      "fix": "(remove \"was\": The problem disappeared)",
+      "explainUz": "\"Disappear\" o'timsiz fe'l — majhul shakli yo'q."
+    },
+    {
+      "id": "p8",
+      "type": "mc",
+      "prompt": "\"Guernica\" ___ Picasso.",
+      "options": [
+        {
+          "text": "was painted by"
+        },
+        {
+          "text": "was painted from",
+          "why": "Bajaruvchi \"by\" bilan beriladi."
+        },
+        {
+          "text": "painted by",
+          "why": "\"Was\" tushib qolgan."
+        }
+      ],
+      "answer": 0,
+      "explainUz": "Muallif muhim bo'lsa — by + bajaruvchi."
+    }
+  ],
+  "assessment": [
+    {
+      "id": "t1",
+      "type": "mc",
+      "prompt": "Football ___ all over the world.",
+      "options": [
+        {
+          "text": "is played"
+        },
+        {
+          "text": "is playing",
+          "why": "Bu Present Continuous (aniq nisbat), majhul emas."
+        },
+        {
+          "text": "plays",
+          "why": "Futbol o'zi o'ynamaydi — majhul nisbat kerak."
+        }
+      ],
+      "answer": 0,
+      "explainUz": "is + played."
+    },
+    {
+      "id": "t2",
+      "type": "gap",
+      "prompt": "The children ___ (take) to the zoo last Sunday.",
+      "answers": [
+        "were taken"
+      ],
+      "traps": [
+        {
+          "answer": "was taken",
+          "why": "\"The children\" ko'plik: were."
+        },
+        {
+          "answer": "were took",
+          "why": "3-shakl: take — took — taken."
+        }
+      ],
+      "explainUz": "Ko'plik + o'tgan zamon: were taken."
+    },
+    {
+      "id": "t3",
+      "type": "correct",
+      "prompt": "The museum is visit by thousands of tourists every year.",
+      "answers": [
+        "The museum is visited by thousands of tourists every year."
+      ],
+      "explainUz": "\"Is\" dan keyin 3-shakl: visited."
+    },
+    {
+      "id": "t4",
+      "type": "build",
+      "prompt": "Rewrite in the passive.",
+      "cue": "They make these carpets by hand.",
+      "answers": [
+        "These carpets are made by hand."
+      ],
+      "explainUz": "They make → are made (bajaruvchi \"they\" tushiriladi)."
+    },
+    {
+      "id": "t5",
+      "type": "order",
+      "words": [
+        "Breakfast",
+        "isn't",
+        "included",
+        "in",
+        "the",
+        "price."
+      ],
+      "explainUz": "Inkor: isn't + 3-shakl."
+    },
+    {
+      "id": "t6",
+      "type": "translate",
+      "uz": "Mashinam kecha ta'mirlandi.",
+      "answers": [
+        "My car was repaired yesterday.",
+        "My car was fixed yesterday.",
+        "Yesterday my car was repaired.",
+        "Yesterday my car was fixed."
+      ],
+      "hint": "ta'mirlamoq = repair / fix",
+      "explainUz": "Past passive: was + repaired."
+    },
+    {
+      "id": "t7",
+      "type": "error",
+      "parts": [
+        "What",
+        "time",
+        "was",
+        "the",
+        "accident",
+        "happened?"
+      ],
+      "wrong": 2,
+      "fix": "did (What time did the accident happen?)",
+      "explainUz": "\"Happen\" majhul bo'lmaydi: What time did the accident happen?"
+    },
+    {
+      "id": "t8",
+      "type": "mc",
+      "prompt": "Which sentence is passive?",
+      "options": [
+        {
+          "text": "The cake was eaten by the children."
+        },
+        {
+          "text": "The children were eating the cake.",
+          "why": "Bu Past Continuous, aniq nisbat: bolalar yeyayotgan edi."
+        },
+        {
+          "text": "The children ate the cake.",
+          "why": "Bu aniq nisbat: bajaruvchi ega o'rnida."
+        }
+      ],
+      "answer": 0,
+      "explainUz": "Majhul: be + 3-shakl (was eaten)."
+    }
+  ]
+}

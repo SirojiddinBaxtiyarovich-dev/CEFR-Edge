@@ -1,0 +1,247 @@
+{
+  "lessonId": "a1-can",
+  "practice": [
+    {
+      "id": "p1",
+      "type": "mc",
+      "prompt": "My little brother ___ read yet.",
+      "options": [
+        {
+          "text": "can't"
+        },
+        {
+          "text": "doesn't can",
+          "why": "\"Can\" o'zi inkor yasaydi: can't. \"Do/does\" bilan ishlatilmaydi."
+        },
+        {
+          "text": "cans not",
+          "why": "\"Can\" ga \"-s\" qo'shilmaydi."
+        }
+      ],
+      "answer": 0,
+      "explainUz": "Inkor: can't / cannot + asl fe'l."
+    },
+    {
+      "id": "p2",
+      "type": "gap",
+      "prompt": "She can ___ (speak) Korean.",
+      "answers": [
+        "speak"
+      ],
+      "traps": [
+        {
+          "answer": "speaks",
+          "why": "\"Can\" dan keyin fe'l asl shaklda: speak."
+        },
+        {
+          "answer": "to speak",
+          "why": "\"Can\" dan keyin \"to\" ishlatilmaydi."
+        }
+      ],
+      "explainUz": "Can + asl fe'l (to siz, -s siz)."
+    },
+    {
+      "id": "p3",
+      "type": "correct",
+      "prompt": "Can you to help me?",
+      "answers": [
+        "Can you help me?"
+      ],
+      "explainUz": "\"Can\" dan keyin \"to\" qo'yilmaydi."
+    },
+    {
+      "id": "p4",
+      "type": "build",
+      "prompt": "Ask for permission.",
+      "cue": "I / use / your pen",
+      "answers": [
+        "Can I use your pen?",
+        "Can I use your pen, please?"
+      ],
+      "explainUz": "Ruxsat so'rash: Can I + asl fe'l …?"
+    },
+    {
+      "id": "p5",
+      "type": "order",
+      "words": [
+        "Can",
+        "you",
+        "play",
+        "the",
+        "guitar?"
+      ],
+      "explainUz": "Savol: Can + ega + asl fe'l?"
+    },
+    {
+      "id": "p6",
+      "type": "translate",
+      "uz": "Men suza olmayman.",
+      "answers": [
+        "I can't swim.",
+        "I cannot swim."
+      ],
+      "hint": "suzmoq = swim",
+      "traps": [
+        {
+          "answer": "I don't can swim.",
+          "why": "\"Can\" bilan \"don't\" ishlatilmaydi: I can't swim."
+        }
+      ],
+      "explainUz": "Inkor: I can't / cannot + swim."
+    },
+    {
+      "id": "p7",
+      "type": "error",
+      "parts": [
+        "My",
+        "father",
+        "can",
+        "speaks",
+        "German."
+      ],
+      "wrong": 3,
+      "fix": "speak",
+      "explainUz": "\"Can\" dan keyin asl fe'l: speak."
+    },
+    {
+      "id": "p8",
+      "type": "mc",
+      "prompt": "\"Can your sister drive?\" — \"Yes, ___.\"",
+      "options": [
+        {
+          "text": "she can"
+        },
+        {
+          "text": "she does",
+          "why": "Savol \"can\" bilan berilgan, javob ham \"can\" bilan."
+        },
+        {
+          "text": "she cans",
+          "why": "\"Can\" ga \"-s\" qo'shilmaydi."
+        }
+      ],
+      "answer": 0,
+      "explainUz": "Can…? → Yes, she can. / No, she can't."
+    }
+  ],
+  "assessment": [
+    {
+      "id": "t1",
+      "type": "mc",
+      "prompt": "___ I close the window? It's cold.",
+      "options": [
+        {
+          "text": "Can"
+        },
+        {
+          "text": "Do",
+          "why": "Ruxsat so'rashda \"do\" emas, \"can\" ishlatiladi."
+        },
+        {
+          "text": "Am",
+          "why": "\"Am\" ruxsat so'rash uchun ishlatilmaydi."
+        }
+      ],
+      "answer": 0,
+      "explainUz": "Ruxsat: Can I …?"
+    },
+    {
+      "id": "t2",
+      "type": "gap",
+      "prompt": "Penguins ___ fly.",
+      "answers": [
+        "can't",
+        "cannot"
+      ],
+      "traps": [
+        {
+          "answer": "don't can",
+          "why": "\"Can\" inkori: can't / cannot."
+        },
+        {
+          "answer": "can",
+          "why": "Pingvinlar ucha olmaydi — bu yerda inkor kerak."
+        }
+      ],
+      "explainUz": "Qobiliyat yo'q: can't / cannot."
+    },
+    {
+      "id": "t3",
+      "type": "correct",
+      "prompt": "Does he can swim?",
+      "answers": [
+        "Can he swim?"
+      ],
+      "explainUz": "\"Can\" bilan savolda \"does\" kerak emas."
+    },
+    {
+      "id": "t4",
+      "type": "build",
+      "prompt": "Make a polite request.",
+      "cue": "you / help / me",
+      "answers": [
+        "Can you help me?",
+        "Can you help me, please?",
+        "Could you help me?",
+        "Could you help me, please?"
+      ],
+      "explainUz": "Iltimos: Can / Could you + asl fe'l …?"
+    },
+    {
+      "id": "t5",
+      "type": "order",
+      "words": [
+        "We",
+        "can't",
+        "go",
+        "out",
+        "tonight."
+      ],
+      "explainUz": "Ega + can't + asl fe'l."
+    },
+    {
+      "id": "t6",
+      "type": "translate",
+      "uz": "U uch tilda gapira oladi.",
+      "answers": [
+        "She can speak three languages.",
+        "He can speak three languages."
+      ],
+      "explainUz": "Can + speak (asl fe'l)."
+    },
+    {
+      "id": "t7",
+      "type": "error",
+      "parts": [
+        "I",
+        "can",
+        "to",
+        "cook",
+        "plov."
+      ],
+      "wrong": 2,
+      "fix": "(remove \"to\")",
+      "explainUz": "\"Can\" dan keyin \"to\" bo'lmaydi: I can cook plov."
+    },
+    {
+      "id": "t8",
+      "type": "mc",
+      "prompt": "Which sentence means \"It is not allowed\"?",
+      "options": [
+        {
+          "text": "You can't smoke here."
+        },
+        {
+          "text": "You can smoke here.",
+          "why": "Bu ruxsat beradi, taqiqlamaydi."
+        },
+        {
+          "text": "You don't smoke here.",
+          "why": "Bu odat haqida (siz bu yerda chekmaysiz), taqiq emas."
+        }
+      ],
+      "answer": 0,
+      "explainUz": "\"You can't …\" — ruxsat yo'qligini bildiradi."
+    }
+  ]
+}

@@ -1,0 +1,244 @@
+{
+  "lessonId": "a1-articles-plurals",
+  "practice": [
+    {
+      "id": "p1",
+      "type": "mc",
+      "prompt": "He is ___ honest man.",
+      "options": [
+        {
+          "text": "a",
+          "why": "\"Honest\" da \"h\" o'qilmaydi, so'z unli tovush bilan boshlanadi."
+        },
+        {
+          "text": "an"
+        },
+        {
+          "text": "the",
+          "why": "Bu yerda odam haqida birinchi marta, umumiy gapirilyapti — \"qandaydir halol odam\"."
+        }
+      ],
+      "answer": 1,
+      "explainUz": "Tanlov talaffuzga bog'liq: \"honest\" [onist] — unli tovush, demak \"an\"."
+    },
+    {
+      "id": "p2",
+      "type": "gap",
+      "prompt": "I can see two ___ in the garden. (woman)",
+      "answers": [
+        "women"
+      ],
+      "traps": [
+        {
+          "answer": "womans",
+          "why": "\"Woman\" noto'g'ri ot: ko'pligi \"women\"."
+        }
+      ],
+      "explainUz": "woman → women, man → men."
+    },
+    {
+      "id": "p3",
+      "type": "correct",
+      "prompt": "My mother is a teacher and my father is a engineer.",
+      "answers": [
+        "My mother is a teacher and my father is an engineer."
+      ],
+      "explainUz": "\"Engineer\" unli tovush bilan boshlanadi: an engineer."
+    },
+    {
+      "id": "p4",
+      "type": "build",
+      "prompt": "Write the plural of each noun, separated by commas.",
+      "cue": "bus / city / tooth",
+      "answers": [
+        "buses, cities, teeth",
+        "buses cities teeth"
+      ],
+      "traps": [
+        {
+          "answer": "buss, citys, tooths",
+          "why": "\"-s\" bilan tugasa \"-es\" (buses), undosh + y → \"-ies\" (cities), tooth noto'g'ri: teeth."
+        }
+      ],
+      "explainUz": "bus → buses (-es), city → cities (undosh + y → -ies), tooth → teeth (noto'g'ri ko'plik)."
+    },
+    {
+      "id": "p5",
+      "type": "order",
+      "words": [
+        "The",
+        "sun",
+        "is",
+        "a",
+        "star."
+      ],
+      "explainUz": "Quyosh yagona — \"the sun\"; u ko'p yulduzlardan biri — \"a star\"."
+    },
+    {
+      "id": "p6",
+      "type": "translate",
+      "uz": "Men bitta mushuk ko'ryapman. Mushuk oq.",
+      "answers": [
+        "I can see a cat. The cat is white.",
+        "I see a cat. The cat is white."
+      ],
+      "hint": "mushuk = cat; oq = white",
+      "traps": [
+        {
+          "answer": "I see a cat. A cat is white.",
+          "why": "Ikkinchi gapda mushuk endi ma'lum (o'sha mushuk), shuning uchun \"the cat\"."
+        }
+      ],
+      "explainUz": "Birinchi marta — \"a cat\", ikkinchi marta o'sha mushuk — \"the cat\"."
+    },
+    {
+      "id": "p7",
+      "type": "error",
+      "parts": [
+        "She",
+        "has",
+        "a",
+        "beautiful",
+        "eyes."
+      ],
+      "wrong": 2,
+      "fix": "(no article)",
+      "explainUz": "\"Eyes\" — ko'plik. Ko'plikdagi ot oldidan \"a/an\" ishlatilmaydi: \"She has beautiful eyes.\""
+    },
+    {
+      "id": "p8",
+      "type": "mc",
+      "prompt": "Choose the correct plural: one baby, two ___.",
+      "options": [
+        {
+          "text": "babys",
+          "why": "Undosh + y bilan tugagan so'zda y → ies."
+        },
+        {
+          "text": "babies"
+        },
+        {
+          "text": "babyes",
+          "why": "\"-es\" -s, -sh, -ch, -x dan keyin qo'shiladi, y emas."
+        }
+      ],
+      "answer": 1,
+      "explainUz": "b + y (undosh + y) → babies. Lekin boy → boys (unli + y)."
+    }
+  ],
+  "assessment": [
+    {
+      "id": "t1",
+      "type": "mc",
+      "prompt": "Can you close ___ door, please?",
+      "options": [
+        {
+          "text": "a",
+          "why": "Ikkala tomon ham qaysi eshik ekanini biladi (shu xonadagi eshik)."
+        },
+        {
+          "text": "an",
+          "why": "\"Door\" undosh bilan boshlanadi; bundan tashqari bu ma'lum eshik."
+        },
+        {
+          "text": "the"
+        }
+      ],
+      "answer": 2,
+      "explainUz": "Suhbatdosh qaysi narsani nazarda tutayotganingizni bilsa — \"the\"."
+    },
+    {
+      "id": "t2",
+      "type": "gap",
+      "prompt": "We waited for ___ hour.",
+      "answers": [
+        "an"
+      ],
+      "traps": [
+        {
+          "answer": "a",
+          "why": "\"Hour\" da h o'qilmaydi: [auər] — unli tovush, demak \"an\"."
+        }
+      ],
+      "explainUz": "Talaffuz unli tovush bilan boshlansa — an: an hour, an honest man."
+    },
+    {
+      "id": "t3",
+      "type": "correct",
+      "prompt": "There are five persons in my family.",
+      "answers": [
+        "There are five people in my family."
+      ],
+      "explainUz": "Kundalik nutqda \"person\" ning ko'pligi — \"people\"."
+    },
+    {
+      "id": "t4",
+      "type": "build",
+      "prompt": "Write the plural of each noun, separated by commas.",
+      "cue": "box / day / foot",
+      "answers": [
+        "boxes, days, feet",
+        "boxes days feet"
+      ],
+      "explainUz": "box → boxes (-x → -es), day → days (unli + y → -s), foot → feet."
+    },
+    {
+      "id": "t5",
+      "type": "order",
+      "words": [
+        "She",
+        "works",
+        "at",
+        "a",
+        "university."
+      ],
+      "explainUz": "\"University\" [yu] undosh tovush bilan boshlanadi — \"a university\"."
+    },
+    {
+      "id": "t6",
+      "type": "translate",
+      "uz": "Akam — uchuvchi.",
+      "answers": [
+        "My brother is a pilot."
+      ],
+      "hint": "uchuvchi = pilot",
+      "explainUz": "Kasb oldidan \"a/an\": a pilot."
+    },
+    {
+      "id": "t7",
+      "type": "error",
+      "parts": [
+        "I",
+        "have",
+        "three",
+        "childs",
+        "in",
+        "my",
+        "class."
+      ],
+      "wrong": 3,
+      "fix": "children",
+      "explainUz": "child → children (noto'g'ri ko'plik)."
+    },
+    {
+      "id": "t8",
+      "type": "mc",
+      "prompt": "Which sentence is correct?",
+      "options": [
+        {
+          "text": "I drink a water every day.",
+          "why": "\"Water\" sanalmaydigan ot, uning oldidan \"a\" ishlatilmaydi."
+        },
+        {
+          "text": "I drink water every day."
+        },
+        {
+          "text": "I drink an water every day.",
+          "why": "Sanalmaydigan ot oldidan \"a/an\" ishlatilmaydi; bundan tashqari \"water\" undosh bilan boshlanadi."
+        }
+      ],
+      "answer": 1,
+      "explainUz": "Sanalmaydigan otlar (water, milk, money) oldidan \"a/an\" qo'yilmaydi."
+    }
+  ]
+}

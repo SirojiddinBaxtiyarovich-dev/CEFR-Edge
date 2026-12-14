@@ -5,10 +5,11 @@ import {
 } from 'lucide-react';
 import type { CefrLevel } from '@/types';
 import { nextLesson } from '../catalog';
-import { promptText, type Verdict } from '../check';
+import { promptText } from '../check';
 import type { AssessmentResult, LessonProgress } from '../progress';
+import { Spinner } from '@/components/ui';
 import { accuracyOf } from '../stats';
-import { LEVEL_NAMES, type Exercise, type FormBlock, type Lesson } from '../types';
+import { LEVEL_NAMES, type Exercise, type FormBlock, type Lesson, type LessonExercises, type Response, type Verdict } from '../types';
 import { Assessment } from './Assessment';
 import { PracticeExercise } from './Exercise';
 import { TutorPanel, type TutorRequest } from './TutorPanel';
@@ -46,16 +47,21 @@ function Section({ id, n, title, icon: Icon, children }: { id: string; n: number
 
 export function LessonView({
   lesson,
+  exercises,
+  exercisesError,
   progress,
   passMark,
   level,
   onBack,
   onOpenLesson,
   onSection,
-  onPractice,
+  onCheck,
   onAssessment,
 }: {
   lesson: Lesson;
+  /** The practice and assessment questions (from the server, without answers); null while loading */
+  exercises: LessonExercises | null;
+  exercisesError: string | null;
   progress: LessonProgress | undefined;
   passMark: number;
   /** The learner's level: the AI tutor explains at this level */
@@ -63,8 +69,8 @@ export function LessonView({
   onBack: () => void;
   onOpenLesson: (id: string) => void;
   onSection: (section: string) => void;
-  onPractice: (correct: boolean) => void;
-  onAssessment: (correct: number, total: number) => Promise<AssessmentResult>;
+  onCheck: (exerciseId: string, response: Response, first: boolean) => Promise<Verdict>;
+  onAssessment: (answers: Record<string, Response>) => Promise<AssessmentResult>;
 }) {
   const { meta } = lesson;
   const sections: SectionDef[] = useMemo(
@@ -139,15 +145,23 @@ export function LessonView({
     setTutorRequest({
       mode: 'why',
       label: `Nega mening javobim xato? "${v.given || '—'}"`,
-      exercise: { prompt: promptText(ex), studentAnswer: v.given, correctAnswer: v.expected, explanation: [v.reason, ex.explainUz].filter(Boolean).join(' ') },
+      exercise: { prompt: promptText(ex), studentAnswer: v.given, correctAnswer: v.expected, explanation: [v.reason, v.explainUz].filter(Boolean).join(' ') },
       nonce: Date.now(),
     });
   }, []);
 
-  const practice = (correct: boolean) => {
-    setPracticeScore((s) => ({ correct: s.correct + Number(correct), total: s.total + 1 }));
-    onPractice(correct);
+  const check = async (exerciseId: string, response: Response, first: boolean) => {
+    const v = await onCheck(exerciseId, response, first);
+    if (first) setPracticeScore((s) => ({ correct: s.correct + Number(v.correct), total: s.total + 1 }));
+    return v;
   };
+  const exercisesNote = exercisesError ? (
+    <p className="rounded-xl border border-amber-200 bg-amber-50 px-4 py-3 text-sm text-amber-800">
+      <AlertTriangle className="mr-1.5 inline h-4 w-4" /> {exercisesError}
+    </p>
+  ) : (
+    <div className="flex justify-center py-8"><Spinner className="h-5 w-5" /></div>
+  );
 
   const next = nextLesson(meta.id);
   const done = progress?.status === 'completed';
@@ -368,24 +382,28 @@ export function LessonView({
                 </span>
               )}
             </div>
-            <div className="space-y-4">
-              {lesson.practice.map((ex, i) => (
-                <PracticeExercise key={ex.id} ex={ex} index={i} onFirstResult={practice} onAskWhy={askWhy} />
-              ))}
-            </div>
+            {exercises ? (
+              <div className="space-y-4">
+                {exercises.practice.map((ex, i) => (
+                  <PracticeExercise key={ex.id} ex={ex} index={i} onCheck={check} onAskWhy={askWhy} />
+                ))}
+              </div>
+            ) : exercisesNote}
           </Section>
 
           <Section id="assessment" n={n('assessment')} title="Final assessment" icon={CheckCircle2}>
-            <Assessment
-              items={lesson.assessment}
-              passMark={passMark}
-              bestScore={progress?.bestScore ?? null}
-              completed={done}
-              next={next}
-              onSubmit={onAssessment}
-              onAskWhy={askWhy}
-              onOpenLesson={onOpenLesson}
-            />
+            {exercises ? (
+              <Assessment
+                items={exercises.assessment}
+                passMark={passMark}
+                bestScore={progress?.bestScore ?? null}
+                completed={done}
+                next={next}
+                onSubmit={onAssessment}
+                onAskWhy={askWhy}
+                onOpenLesson={onOpenLesson}
+              />
+            ) : exercisesNote}
           </Section>
 
           <footer className="flex flex-wrap items-center justify-between gap-3 border-t border-navy-100 pt-6">

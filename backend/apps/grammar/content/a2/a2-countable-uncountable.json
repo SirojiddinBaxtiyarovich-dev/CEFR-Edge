@@ -1,0 +1,251 @@
+{
+  "lessonId": "a2-countable-uncountable",
+  "practice": [
+    {
+      "id": "p1",
+      "type": "mc",
+      "prompt": "How ___ money do you need?",
+      "options": [
+        {
+          "text": "many",
+          "why": "\"Money\" sanalmaydi — \"many\" faqat sanaladigan ko'plik bilan."
+        },
+        {
+          "text": "much"
+        },
+        {
+          "text": "lot",
+          "why": "\"How lot\" degan qurilma yo'q."
+        }
+      ],
+      "answer": 1,
+      "explainUz": "Sanalmaydigan ot — How much."
+    },
+    {
+      "id": "p2",
+      "type": "gap",
+      "prompt": "There are only ___ eggs left. Let's buy more.",
+      "answers": [
+        "a few"
+      ],
+      "traps": [
+        {
+          "answer": "a little",
+          "why": "\"Eggs\" sanaladigan ko'plik — a few."
+        },
+        {
+          "answer": "much",
+          "why": "\"Much\" sanalmaydigan otlar bilan ishlatiladi."
+        }
+      ],
+      "explainUz": "Sanaladigan ko'plik — a few (\"only a few\" = faqat bir nechta)."
+    },
+    {
+      "id": "p3",
+      "type": "correct",
+      "prompt": "We bought some new furnitures.",
+      "answers": [
+        "We bought some new furniture."
+      ],
+      "explainUz": "\"Furniture\" sanalmaydi, \"-s\" olmaydi."
+    },
+    {
+      "id": "p4",
+      "type": "build",
+      "prompt": "Make a question about quantity.",
+      "cue": "how / students / be / in your group",
+      "answers": [
+        "How many students are there in your group?",
+        "How many students are in your group?"
+      ],
+      "traps": [
+        {
+          "answer": "How much students are there in your group?",
+          "why": "\"Students\" sanaladigan — how many."
+        }
+      ],
+      "explainUz": "How many + ko'plik ot + are there…?"
+    },
+    {
+      "id": "p5",
+      "type": "order",
+      "words": [
+        "I",
+        "don't",
+        "have",
+        "much",
+        "time",
+        "today."
+      ],
+      "explainUz": "Inkor + sanalmaydigan ot — much."
+    },
+    {
+      "id": "p6",
+      "type": "translate",
+      "uz": "Choyga biroz shakar qo'sh.",
+      "answers": [
+        "Add a little sugar to the tea.",
+        "Put a little sugar in the tea.",
+        "Add some sugar to the tea.",
+        "Put some sugar in the tea."
+      ],
+      "hint": "biroz = a little; qo'shmoq = add / put",
+      "explainUz": "Sanalmaydigan ot (sugar) — a little."
+    },
+    {
+      "id": "p7",
+      "type": "error",
+      "parts": [
+        "The",
+        "teacher",
+        "gave",
+        "us",
+        "a",
+        "lot",
+        "of",
+        "homeworks."
+      ],
+      "wrong": 7,
+      "fix": "homework",
+      "explainUz": "\"Homework\" sanalmaydi, \"-s\" olmaydi."
+    },
+    {
+      "id": "p8",
+      "type": "mc",
+      "prompt": "\"Is there any coffee?\" \"Yes, there's ___.\"",
+      "options": [
+        {
+          "text": "a little"
+        },
+        {
+          "text": "a few",
+          "why": "\"Coffee\" sanalmaydi — a little."
+        },
+        {
+          "text": "many",
+          "why": "\"Many\" sanaladigan ko'plik bilan ishlatiladi."
+        }
+      ],
+      "answer": 0,
+      "explainUz": "Sanalmaydigan — a little."
+    }
+  ],
+  "assessment": [
+    {
+      "id": "t1",
+      "type": "mc",
+      "prompt": "There isn't ___ traffic today.",
+      "options": [
+        {
+          "text": "many",
+          "why": "\"Traffic\" sanalmaydi."
+        },
+        {
+          "text": "much"
+        },
+        {
+          "text": "a few",
+          "why": "\"A few\" sanaladigan ko'plik bilan."
+        }
+      ],
+      "answer": 1,
+      "explainUz": "Inkor + sanalmaydigan — much."
+    },
+    {
+      "id": "t2",
+      "type": "gap",
+      "prompt": "How ___ is this jacket? — It's 300,000 sum.",
+      "answers": [
+        "much"
+      ],
+      "traps": [
+        {
+          "answer": "many",
+          "why": "Narx so'raganda \"How much\" ishlatiladi."
+        }
+      ],
+      "explainUz": "Narx: How much is …?"
+    },
+    {
+      "id": "t3",
+      "type": "correct",
+      "prompt": "Can you give me an information about the course?",
+      "answers": [
+        "Can you give me some information about the course?",
+        "Can you give me information about the course?",
+        "Can you give me a piece of information about the course?"
+      ],
+      "explainUz": "\"Information\" sanalmaydi — \"an\" bo'lmaydi; \"some\" yoki artikl siz."
+    },
+    {
+      "id": "t4",
+      "type": "build",
+      "prompt": "Write a positive sentence with \"a lot of\".",
+      "cue": "there / people / at the concert",
+      "answers": [
+        "There were a lot of people at the concert.",
+        "There are a lot of people at the concert.",
+        "There were lots of people at the concert.",
+        "There are lots of people at the concert."
+      ],
+      "explainUz": "Tasdiq gap — a lot of + ko'plik ot."
+    },
+    {
+      "id": "t5",
+      "type": "order",
+      "words": [
+        "She",
+        "has",
+        "a",
+        "few",
+        "good",
+        "ideas."
+      ],
+      "explainUz": "a few + sanaladigan ko'plik."
+    },
+    {
+      "id": "t6",
+      "type": "translate",
+      "uz": "Sizda nechta kitob bor?",
+      "answers": [
+        "How many books do you have?",
+        "How many books have you got?"
+      ],
+      "explainUz": "How many + ko'plik ot."
+    },
+    {
+      "id": "t7",
+      "type": "error",
+      "parts": [
+        "The",
+        "news",
+        "are",
+        "very",
+        "surprising."
+      ],
+      "wrong": 2,
+      "fix": "is",
+      "explainUz": "\"News\" — sanalmaydigan birlik ot: The news is…"
+    },
+    {
+      "id": "t8",
+      "type": "mc",
+      "prompt": "Which sentence means \"almost no time\"?",
+      "options": [
+        {
+          "text": "We have little time."
+        },
+        {
+          "text": "We have a little time.",
+          "why": "\"A little\" — biroz bor (ijobiy)."
+        },
+        {
+          "text": "We have a lot of time.",
+          "why": "Bu \"ko'p vaqt\" degani."
+        }
+      ],
+      "answer": 0,
+      "explainUz": "\"Little\" (a siz) — juda kam, deyarli yo'q."
+    }
+  ]
+}

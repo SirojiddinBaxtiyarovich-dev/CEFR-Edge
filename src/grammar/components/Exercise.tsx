@@ -1,7 +1,8 @@
 import { useMemo, useState } from 'react';
+import { Spinner } from '@/components/ui';
 import { CheckCircle2, Lightbulb, RotateCcw, Sparkles, XCircle } from 'lucide-react';
-import { evaluate, isAnswered, type Verdict } from '../check';
-import { EXERCISE_LABELS, type Exercise, type OrderExercise, type Response } from '../types';
+import { initialResponse, isAnswered } from '../check';
+import { EXERCISE_LABELS, type Exercise, type OrderExercise, type Response, type Verdict } from '../types';
 
 // ---------------------------------------------------------------------------
 // Input for one exercise (shared by practice and the final assessment)
@@ -13,7 +14,7 @@ function hash(s: string): number {
   return h >>> 0;
 }
 
-/** Stable shuffle (same order on every render), never identical to the answer. */
+/** Stable shuffle of the server's word bank (same order on every render, new order on a retry). */
 function shuffled(ex: OrderExercise, salt: string): { word: string; key: number }[] {
   const items = ex.words.map((word, key) => ({ word, key }));
   let seed = hash(ex.id + salt + ex.words.join(' '));
@@ -22,7 +23,6 @@ function shuffled(ex: OrderExercise, salt: string): { word: string; key: number 
     const j = seed % (i + 1);
     [items[i], items[j]] = [items[j], items[i]];
   }
-  if (items.every((it, i) => it.key === i)) items.push(items.shift()!);
   return items;
 }
 
@@ -54,7 +54,7 @@ export function ExerciseInput({ ex, value, onChange, onSubmit, disabled, verdict
           <div className="mt-3 grid gap-2 sm:grid-cols-2">
             {ex.options.map((o, i) => {
               const chosen = value === i;
-              const state = verdict ? (i === ex.answer ? 'right' : chosen ? 'wrong' : 'idle') : chosen ? 'chosen' : 'idle';
+              const state = verdict ? (i === verdict.answerIndex ? 'right' : chosen ? 'wrong' : 'idle') : chosen ? 'chosen' : 'idle';
               const cls = {
                 right: 'border-emerald-400 bg-emerald-50 text-emerald-800',
                 wrong: 'border-rose-400 bg-rose-50 text-rose-800',
@@ -157,7 +157,7 @@ export function ExerciseInput({ ex, value, onChange, onSubmit, disabled, verdict
           <div className="mt-2.5 flex flex-wrap gap-1.5">
             {ex.parts.map((p, i) => {
               const chosen = value === i;
-              const state = verdict ? (i === ex.wrong ? 'right' : chosen ? 'wrong' : 'idle') : chosen ? 'chosen' : 'idle';
+              const state = verdict ? (i === verdict.answerIndex ? 'right' : chosen ? 'wrong' : 'idle') : chosen ? 'chosen' : 'idle';
               const cls = {
                 right: 'border-emerald-400 bg-emerald-50 text-emerald-800',
                 wrong: 'border-rose-400 bg-rose-50 text-rose-800 line-through',
@@ -246,12 +246,12 @@ function OrderInput({ ex, value, onChange, disabled, salt }: { ex: OrderExercise
 // Feedback: why an answer is right or wrong
 // ---------------------------------------------------------------------------
 
-export function Feedback({ ex, verdict, onAskWhy }: { ex: Exercise; verdict: Verdict; onAskWhy?: () => void }) {
+export function Feedback({ verdict, onAskWhy }: { verdict: Verdict; onAskWhy?: () => void }) {
   if (verdict.correct) {
     return (
       <div className="mt-4 rounded-xl border border-emerald-200 bg-emerald-50/70 p-3.5 text-sm animate-fade-in">
         <p className="flex items-center gap-2 font-semibold text-emerald-800"><CheckCircle2 className="h-4 w-4" /> Correct!</p>
-        <p className="mt-1.5 leading-relaxed text-emerald-900/80">{ex.explainUz}</p>
+        <p className="mt-1.5 leading-relaxed text-emerald-900/80">{verdict.explainUz}</p>
       </div>
     );
   }
@@ -274,7 +274,7 @@ export function Feedback({ ex, verdict, onAskWhy }: { ex: Exercise; verdict: Ver
       </p>
       <div className="mt-2.5 space-y-1.5 border-t border-rose-200/70 pt-2.5 leading-relaxed">
         {verdict.reason && <p className="text-rose-900"><span className="font-semibold">Nega xato: </span>{verdict.reason}</p>}
-        <p className="text-navy-700"><span className="font-semibold">Qoida: </span>{ex.explainUz}</p>
+        <p className="text-navy-700"><span className="font-semibold">Qoida: </span>{verdict.explainUz}</p>
       </div>
       {onAskWhy && (
         <button type="button" onClick={onAskWhy} className="mt-3 inline-flex items-center gap-1.5 rounded-lg bg-surface px-3 py-1.5 text-xs font-semibold text-brand-700 shadow-sm ring-1 ring-brand-200 transition hover:bg-brand-50">
@@ -292,28 +292,35 @@ export function Feedback({ ex, verdict, onAskWhy }: { ex: Exercise; verdict: Ver
 export function PracticeExercise({
   ex,
   index,
-  onFirstResult,
+  onCheck,
   onAskWhy,
 }: {
   ex: Exercise;
   index: number;
-  /** Called once, for the first check only (that is what accuracy counts) */
-  onFirstResult: (correct: boolean) => void;
+  /** Mark an answer on the server; `first` is true for the first check only (that is what accuracy counts) */
+  onCheck: (exerciseId: string, response: Response, first: boolean) => Promise<Verdict>;
   onAskWhy: (ex: Exercise, verdict: Verdict) => void;
 }) {
-  const initial: Response = ex.type === 'correct' ? ex.prompt : ex.type === 'order' ? [] : null;
+  const initial = initialResponse(ex);
   const [value, setValue] = useState<Response>(initial);
   const [verdict, setVerdict] = useState<Verdict | null>(null);
   const [counted, setCounted] = useState(false);
+  const [checking, setChecking] = useState(false);
+  const [error, setError] = useState<string | null>(null);
   const [round, setRound] = useState(0);
 
-  const check = () => {
-    if (!isAnswered(ex, value) || verdict) return;
-    const v = evaluate(ex, value);
-    setVerdict(v);
-    if (!counted) {
+  const check = async () => {
+    if (!isAnswered(ex, value) || verdict || checking) return;
+    setChecking(true);
+    setError(null);
+    try {
+      const v = await onCheck(ex.id, value, !counted);
+      setVerdict(v);
       setCounted(true);
-      onFirstResult(v.correct);
+    } catch (e) {
+      setError(e instanceof Error ? e.message : 'Could not check your answer.');
+    } finally {
+      setChecking(false);
     }
   };
   const retry = () => {
@@ -329,10 +336,10 @@ export function PracticeExercise({
         <span className="text-[11px] font-semibold uppercase tracking-wider text-navy-400">{EXERCISE_LABELS[ex.type]}</span>
         {counted && !verdict && <span className="ml-auto text-[11px] text-navy-400">Second try (not counted)</span>}
       </div>
-      <ExerciseInput key={round} ex={ex} value={value} onChange={setValue} onSubmit={check} disabled={!!verdict} verdict={verdict} salt={String(round)} />
+      <ExerciseInput key={round} ex={ex} value={value} onChange={setValue} onSubmit={() => void check()} disabled={!!verdict || checking} verdict={verdict} salt={String(round)} />
       {verdict ? (
         <>
-          <Feedback ex={ex} verdict={verdict} onAskWhy={verdict.correct ? undefined : () => onAskWhy(ex, verdict)} />
+          <Feedback verdict={verdict} onAskWhy={verdict.correct ? undefined : () => onAskWhy(ex, verdict)} />
           {!verdict.correct && (
             <button type="button" onClick={retry} className="btn-ghost mt-3 !px-3 !py-1.5 text-xs">
               <RotateCcw className="h-3.5 w-3.5" /> Try again
@@ -340,13 +347,14 @@ export function PracticeExercise({
           )}
         </>
       ) : (
-        <div className="mt-4 flex items-center gap-3">
-          <button type="button" onClick={check} disabled={!isAnswered(ex, value)} className="btn-primary !py-2">
-            Check
+        <div className="mt-4 flex flex-wrap items-center gap-3">
+          <button type="button" onClick={() => void check()} disabled={!isAnswered(ex, value) || checking} className="btn-primary !py-2">
+            {checking && <Spinner className="!border-white/40 !border-t-white" />} Check
           </button>
           {!isAnswered(ex, value) && (
             <span className="flex items-center gap-1 text-xs text-navy-400"><Lightbulb className="h-3.5 w-3.5" /> Answer first, then check</span>
           )}
+          {error && <span className="text-xs text-rose-700">{error}</span>}
         </div>
       )}
     </div>

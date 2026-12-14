@@ -144,6 +144,11 @@ REST_FRAMEWORK = {
         'level_exam': os.environ.get('LEVEL_EXAM_START_RATE', '30/hour'),
         # Writing / Speaking grading is one large Gemini request each
         'level_grade': os.environ.get('LEVEL_GRADE_RATE', '30/hour'),
+        # Grammar answer checking (see grammar/throttles.py)
+        'grammar_check_anon': os.environ.get('GRAMMAR_CHECK_ANON_RATE', '120/min'),
+        'grammar_check_user': os.environ.get('GRAMMAR_CHECK_USER_RATE', '120/min'),
+        'grammar_assessment_anon': os.environ.get('GRAMMAR_ASSESSMENT_ANON_RATE', '30/hour'),
+        'grammar_assessment_user': os.environ.get('GRAMMAR_ASSESSMENT_USER_RATE', '30/hour'),
     },
 }
 
@@ -167,7 +172,7 @@ CORS_ALLOWED_ORIGINS = os.environ.get(
 CORS_ALLOW_CREDENTIALS = True
 
 # Where "View site" in the admin and other links point to
-FRONTEND_URL = os.environ.get('FRONTEND_URL', 'http://localhost:5173/Speak-AI/')
+FRONTEND_URL = os.environ.get('FRONTEND_URL', 'http://localhost:5173/')
 
 # Admin panel (django-unfold)
 from django.urls import reverse_lazy  # noqa: E402

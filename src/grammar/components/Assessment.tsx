@@ -2,16 +2,12 @@ import { useState } from 'react';
 import { ArrowLeft, ArrowRight, Award, CheckCircle2, ClipboardCheck, RotateCcw, XCircle } from 'lucide-react';
 import { Confetti } from '@/components/Confetti';
 import { Spinner } from '@/components/ui';
-import { evaluate, isAnswered, type Verdict } from '../check';
+import { initialResponse, isAnswered } from '../check';
 import type { AssessmentResult } from '../progress';
-import { EXERCISE_LABELS, type Exercise, type LessonMeta, type Response } from '../types';
+import { EXERCISE_LABELS, type Exercise, type LessonMeta, type Response, type Verdict } from '../types';
 import { ExerciseInput, Feedback } from './Exercise';
 
 type Phase = 'intro' | 'taking' | 'saving' | 'done';
-
-function initial(ex: Exercise): Response {
-  return ex.type === 'correct' ? ex.prompt : ex.type === 'order' ? [] : null;
-}
 
 export function Assessment({
   items,
@@ -28,15 +24,15 @@ export function Assessment({
   bestScore: number | null;
   completed: boolean;
   next: LessonMeta | null;
-  onSubmit: (correct: number, total: number) => Promise<AssessmentResult>;
+  /** Send every answer (question id → response) to be marked by the server */
+  onSubmit: (answers: Record<string, Response>) => Promise<AssessmentResult>;
   onAskWhy: (ex: Exercise, v: Verdict) => void;
   onOpenLesson: (id: string) => void;
 }) {
   const [phase, setPhase] = useState<Phase>('intro');
   const [round, setRound] = useState(0);
-  const [answers, setAnswers] = useState<Response[]>(() => items.map(initial));
+  const [answers, setAnswers] = useState<Response[]>(() => items.map(initialResponse));
   const [current, setCurrent] = useState(0);
-  const [verdicts, setVerdicts] = useState<Verdict[]>([]);
   const [result, setResult] = useState<AssessmentResult | null>(null);
   const [error, setError] = useState<string | null>(null);
 
@@ -44,9 +40,8 @@ export function Assessment({
   const all = answered === items.length;
 
   const start = () => {
-    setAnswers(items.map(initial));
+    setAnswers(items.map(initialResponse));
     setCurrent(0);
-    setVerdicts([]);
     setResult(null);
     setError(null);
     setRound((r) => r + 1);
@@ -54,12 +49,10 @@ export function Assessment({
   };
 
   const submit = async () => {
-    const v = items.map((ex, i) => evaluate(ex, answers[i]));
-    setVerdicts(v);
     setPhase('saving');
     setError(null);
     try {
-      setResult(await onSubmit(v.filter((x) => x.correct).length, items.length));
+      setResult(await onSubmit(Object.fromEntries(items.map((ex, i) => [ex.id, answers[i]]))));
       setPhase('done');
     } catch (e) {
       setError(e instanceof Error ? e.message : 'Could not save your result.');
@@ -77,7 +70,7 @@ export function Assessment({
           <div>
             <p className="text-base font-bold text-navy-800">Final lesson assessment</p>
             <p className="mt-1 text-sm leading-relaxed text-navy-600">
-              {items.length} questions, no hints and no feedback until you finish. Score <span className="font-semibold">{passMark}%</span> or more to complete the lesson.
+              {items.length} questions, no hints and no feedback until you finish. The answers are shown once you pass. Score <span className="font-semibold">{passMark}%</span> or more to complete the lesson.
               You can retake it as many times as you like; your best score is kept.
             </p>
             {bestScore !== null && (
@@ -97,6 +90,7 @@ export function Assessment({
 
   if (phase === 'done' && result) {
     const passed = result.passed;
+    const review = new Map((result.review ?? []).map((r) => [r.id, r.verdict]));
     return (
       <div className="space-y-4">
         <Confetti fire={result.newlyCompleted} />
@@ -108,8 +102,8 @@ export function Assessment({
             {passed ? (result.newlyCompleted ? 'Lesson completed! 🎉' : 'Passed again — well done!') : 'Not yet — you need ' + passMark + '%'}
           </p>
           <p className="mt-1 text-sm text-navy-600">
-            {verdicts.filter((v) => v.correct).length} of {items.length} correct.{' '}
-            {passed ? 'Review any mistakes below, then move on.' : "Read the explanations below, review the lesson's rules, then try again."}
+            {result.correct} of {result.total} correct.{' '}
+            {passed ? 'Review any mistakes below, then move on.' : "The answers are shown once you pass. Review the lesson's rules and practice, then try again."}
           </p>
           <div className="mt-4 flex flex-wrap justify-center gap-2">
             <button type="button" onClick={start} className="btn-ghost">
@@ -123,18 +117,42 @@ export function Assessment({
           </div>
         </div>
 
-        <div className="space-y-3">
-          {items.map((ex, i) => (
-            <div key={ex.id} className={`rounded-2xl border bg-surface/80 p-4 ${verdicts[i].correct ? 'border-emerald-200' : 'border-rose-200'}`}>
-              <div className="mb-2 flex items-center gap-2">
-                {verdicts[i].correct ? <CheckCircle2 className="h-4 w-4 text-emerald-600" /> : <XCircle className="h-4 w-4 text-rose-600" />}
-                <span className="text-xs font-semibold text-navy-500">Question {i + 1} · {EXERCISE_LABELS[ex.type]}</span>
-              </div>
-              <ExerciseInput ex={ex} value={answers[i]} onChange={() => {}} disabled verdict={verdicts[i]} salt={`t${round}`} />
-              <Feedback ex={ex} verdict={verdicts[i]} onAskWhy={verdicts[i].correct ? undefined : () => onAskWhy(ex, verdicts[i])} />
-            </div>
-          ))}
-        </div>
+        {result.review ? (
+          <div className="space-y-3">
+            {items.map((ex, i) => {
+              const v = review.get(ex.id);
+              if (!v) return null;
+              return (
+                <div key={ex.id} className={`rounded-2xl border bg-surface/80 p-4 ${v.correct ? 'border-emerald-200' : 'border-rose-200'}`}>
+                  <div className="mb-2 flex items-center gap-2">
+                    {v.correct ? <CheckCircle2 className="h-4 w-4 text-emerald-600" /> : <XCircle className="h-4 w-4 text-rose-600" />}
+                    <span className="text-xs font-semibold text-navy-500">Question {i + 1} · {EXERCISE_LABELS[ex.type]}</span>
+                  </div>
+                  <ExerciseInput ex={ex} value={answers[i]} onChange={() => {}} disabled verdict={v} salt={`t${round}`} />
+                  <Feedback verdict={v} onAskWhy={v.correct ? undefined : () => onAskWhy(ex, v)} />
+                </div>
+              );
+            })}
+          </div>
+        ) : (
+          <div className="rounded-2xl border border-navy-100 bg-surface/80 p-4 sm:p-5">
+            <p className="text-sm font-semibold text-navy-800">Your score by question type</p>
+            <ul className="mt-3 space-y-2">
+              {result.parts.map((p) => (
+                <li key={p.type} className="flex items-center gap-3 text-sm">
+                  <span className="w-44 shrink-0 text-navy-700">{p.label}</span>
+                  <span className="h-2 flex-1 overflow-hidden rounded-full bg-navy-100">
+                    <span
+                      className={`block h-full rounded-full ${p.correct === p.total ? 'bg-emerald-500' : p.correct === 0 ? 'bg-rose-500' : 'bg-amber-500'}`}
+                      style={{ width: `${(100 * p.correct) / p.total}%` }}
+                    />
+                  </span>
+                  <span className="w-10 shrink-0 text-right font-semibold tabular-nums text-navy-700">{p.correct}/{p.total}</span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
       </div>
     );
   }

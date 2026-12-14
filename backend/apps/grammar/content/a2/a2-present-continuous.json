@@ -1,0 +1,253 @@
+{
+  "lessonId": "a2-present-continuous",
+  "practice": [
+    {
+      "id": "p1",
+      "type": "mc",
+      "prompt": "Be quiet! The baby ___.",
+      "options": [
+        {
+          "text": "sleeps",
+          "why": "Bu odat haqida emas: chaqaloq aynan hozir uxlayapti."
+        },
+        {
+          "text": "is sleeping"
+        },
+        {
+          "text": "sleeping",
+          "why": "\"Is\" tushib qolgan: Continuous = is + -ing."
+        }
+      ],
+      "answer": 1,
+      "explainUz": "\"Be quiet!\" — hozirgi holat: is sleeping."
+    },
+    {
+      "id": "p2",
+      "type": "gap",
+      "prompt": "I ___ (not / like) horror films.",
+      "answers": [
+        "don't like",
+        "do not like"
+      ],
+      "traps": [
+        {
+          "answer": "am not liking",
+          "why": "\"Like\" — holat fe'li, Continuous'da ishlatilmaydi."
+        }
+      ],
+      "explainUz": "Holat fe'llari (like, want, know) Present Simple'da qoladi."
+    },
+    {
+      "id": "p3",
+      "type": "correct",
+      "prompt": "What you are doing?",
+      "answers": [
+        "What are you doing?"
+      ],
+      "explainUz": "Savolda \"are\" egadan oldin keladi: What + are + you + doing?"
+    },
+    {
+      "id": "p4",
+      "type": "build",
+      "prompt": "Make a sentence in the Present Continuous.",
+      "cue": "they / sit / in the garden",
+      "answers": [
+        "They are sitting in the garden.",
+        "They're sitting in the garden."
+      ],
+      "traps": [
+        {
+          "answer": "They are siting in the garden.",
+          "why": "\"Sit\" da undosh ikkilanadi: sitting."
+        }
+      ],
+      "explainUz": "They + are + sitting (sit → sitting)."
+    },
+    {
+      "id": "p5",
+      "type": "order",
+      "words": [
+        "Is",
+        "your",
+        "brother",
+        "working",
+        "today?"
+      ],
+      "explainUz": "Savol: Is + ega + -ing?"
+    },
+    {
+      "id": "p6",
+      "type": "translate",
+      "uz": "Hozir yomg'ir yog'yapti.",
+      "answers": [
+        "It is raining now.",
+        "It's raining now.",
+        "It is raining at the moment.",
+        "It's raining at the moment."
+      ],
+      "traps": [
+        {
+          "answer": "It rains now.",
+          "why": "\"Hozir\" — aynan shu daqiqa, Present Continuous kerak."
+        }
+      ],
+      "explainUz": "Hozir bo'layotgan ish: It is raining."
+    },
+    {
+      "id": "p7",
+      "type": "error",
+      "parts": [
+        "She",
+        "is",
+        "wanting",
+        "a",
+        "new",
+        "phone."
+      ],
+      "wrong": 2,
+      "fix": "wants (She wants)",
+      "explainUz": "\"Want\" — holat fe'li: She wants a new phone."
+    },
+    {
+      "id": "p8",
+      "type": "mc",
+      "prompt": "My father usually ___ by car, but this week he's taking the metro.",
+      "options": [
+        {
+          "text": "goes"
+        },
+        {
+          "text": "is going",
+          "why": "\"Usually\" — odat, shuning uchun Present Simple."
+        },
+        {
+          "text": "go",
+          "why": "\"My father\" = he: fe'lga \"-es\" kerak (goes)."
+        }
+      ],
+      "answer": 0,
+      "explainUz": "Odat — Present Simple (goes); vaqtincha holat — Continuous (is taking)."
+    }
+  ],
+  "assessment": [
+    {
+      "id": "t1",
+      "type": "mc",
+      "prompt": "Water ___ at 0 °C.",
+      "options": [
+        {
+          "text": "is freezing",
+          "why": "Bu doimiy ilmiy fakt, hozirgi jarayon emas."
+        },
+        {
+          "text": "freezes"
+        },
+        {
+          "text": "freezing",
+          "why": "Fe'l to'liq emas, va fakt uchun Present Simple kerak."
+        }
+      ],
+      "answer": 1,
+      "explainUz": "Faktlar — Present Simple."
+    },
+    {
+      "id": "t2",
+      "type": "gap",
+      "prompt": "Look! The bus ___ (come).",
+      "answers": [
+        "is coming",
+        "'s coming"
+      ],
+      "traps": [
+        {
+          "answer": "comes",
+          "why": "\"Look!\" hozirgi daqiqani bildiradi — Continuous kerak."
+        },
+        {
+          "answer": "is comeing",
+          "why": "\"-e\" bilan tugagan fe'lda e tushadi: coming."
+        }
+      ],
+      "explainUz": "Hozir: is coming (come → coming)."
+    },
+    {
+      "id": "t3",
+      "type": "correct",
+      "prompt": "I am needing some help.",
+      "answers": [
+        "I need some help."
+      ],
+      "explainUz": "\"Need\" — holat fe'li, Present Simple'da: I need."
+    },
+    {
+      "id": "t4",
+      "type": "build",
+      "prompt": "Make a negative sentence in the Present Continuous.",
+      "cue": "he / listen / to the teacher",
+      "answers": [
+        "He isn't listening to the teacher.",
+        "He is not listening to the teacher.",
+        "He's not listening to the teacher."
+      ],
+      "explainUz": "He + isn't + listening."
+    },
+    {
+      "id": "t5",
+      "type": "order",
+      "words": [
+        "We",
+        "are",
+        "flying",
+        "to",
+        "Dubai",
+        "on",
+        "Monday."
+      ],
+      "explainUz": "Aniq rejalashtirilgan kelajak — Present Continuous."
+    },
+    {
+      "id": "t6",
+      "type": "translate",
+      "uz": "Sen nima qilyapsan?",
+      "answers": [
+        "What are you doing?"
+      ],
+      "explainUz": "What + are + you + doing?"
+    },
+    {
+      "id": "t7",
+      "type": "error",
+      "parts": [
+        "They",
+        "are",
+        "playing",
+        "football",
+        "every",
+        "Sunday."
+      ],
+      "wrong": 1,
+      "fix": "play (They play)",
+      "explainUz": "\"Every Sunday\" — odat, Present Simple: They play football every Sunday."
+    },
+    {
+      "id": "t8",
+      "type": "mc",
+      "prompt": "Choose the correct spelling.",
+      "options": [
+        {
+          "text": "swiming",
+          "why": "\"Swim\" — bitta unli + bitta undosh: m ikkilanadi."
+        },
+        {
+          "text": "swimming"
+        },
+        {
+          "text": "swimeing",
+          "why": "\"Swim\" e bilan tugamaydi; m ikkilanadi."
+        }
+      ],
+      "answer": 1,
+      "explainUz": "swim → swimming (undosh ikkilanadi)."
+    }
+  ]
+}

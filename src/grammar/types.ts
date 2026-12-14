@@ -1,5 +1,6 @@
 // Grammar Academy content schema. Lessons are plain JSON files in ./content/<level>/<id>.json:
 // edit or add a file and it appears in the Academy (run `npm run validate:grammar` to check it).
+// The exercises are not here: they live on the server (backend/apps/grammar/content and the admin).
 import type { CefrLevel } from '@/types';
 
 export const LEVELS: CefrLevel[] = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2'];
@@ -50,41 +51,30 @@ export interface Mistake {
   whyUz: string;
 }
 
-/** A typical wrong answer and why it is wrong (Uzbek). Matched after normalisation. */
-export interface Trap {
-  answer: string;
-  why: string;
-}
+// Exercises come from the server without their answers (backend/apps/grammar): the server
+// marks every answer, so nothing here could tell the browser what is right.
 
 interface ExerciseBase {
   id: string;
-  /** Uzbek: the rule that makes the right answer right. Always shown after checking. */
-  explainUz: string;
 }
 
 export interface McExercise extends ExerciseBase {
   type: 'mc';
   prompt: string;
-  /** Every wrong option carries `why`: the reason it is wrong. */
-  options: { text: string; why?: string }[];
-  answer: number;
+  options: { text: string }[];
 }
 
 export interface GapExercise extends ExerciseBase {
   type: 'gap';
   /** Contains exactly one "___" */
   prompt: string;
-  answers: string[];
   hint?: string;
-  traps?: Trap[];
 }
 
 export interface CorrectExercise extends ExerciseBase {
   type: 'correct';
   /** A sentence with one grammar mistake */
   prompt: string;
-  answers: string[];
-  traps?: Trap[];
 }
 
 export interface BuildExercise extends ExerciseBase {
@@ -93,33 +83,24 @@ export interface BuildExercise extends ExerciseBase {
   prompt: string;
   /** The words to use, e.g. "she / like / coffee" */
   cue: string;
-  answers: string[];
-  traps?: Trap[];
 }
 
 export interface OrderExercise extends ExerciseBase {
   type: 'order';
-  /** The words in the correct order (shown shuffled). Punctuation stays attached to its word. */
+  /** The word bank, already shuffled by the server */
   words: string[];
-  /** Extra accepted orders (the `words` order is always accepted) */
-  alternatives?: string[];
 }
 
 export interface TranslateExercise extends ExerciseBase {
   type: 'translate';
   uz: string;
-  answers: string[];
   hint?: string;
-  traps?: Trap[];
 }
 
 export interface ErrorExercise extends ExerciseBase {
   type: 'error';
   /** The sentence split into clickable parts; exactly one part is wrong */
   parts: string[];
-  wrong: number;
-  /** The corrected form of the wrong part */
-  fix: string;
 }
 
 export type Exercise = McExercise | GapExercise | CorrectExercise | BuildExercise | OrderExercise | TranslateExercise | ErrorExercise;
@@ -147,8 +128,30 @@ export interface Lesson {
   forms: FormBlock[];
   examples: Example[];
   mistakes: Mistake[];
+}
+
+/** A lesson's exercises, as the server sends them */
+export interface LessonExercises {
+  lessonId: string;
   practice: Exercise[];
   assessment: Exercise[];
+}
+
+/** The server's mark for one answer */
+export interface Verdict {
+  correct: boolean;
+  /** The right answer, written out for display */
+  expected: string;
+  /** The learner's answer, written out (for the AI tutor) */
+  given: string;
+  /** Specific reason this answer is wrong (Uzbek), when known */
+  reason?: string;
+  /** For typed answers: which words of the learner's answer differ from the expected one */
+  diff?: { word: string; ok: boolean }[];
+  /** The rule that makes the right answer right (Uzbek) */
+  explainUz: string;
+  /** Multiple choice and find-the-error: the index of the right option or part */
+  answerIndex?: number;
 }
 
 /** What the learner gave for one exercise */

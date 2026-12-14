@@ -1,0 +1,259 @@
+{
+  "lessonId": "b2-gerunds-infinitives",
+  "practice": [
+    {
+      "id": "p1",
+      "type": "mc",
+      "prompt": "Would you mind ___ the door?",
+      "options": [
+        {
+          "text": "to open",
+          "why": "\"Mind\" dan keyin -ing ishlatiladi."
+        },
+        {
+          "text": "opening"
+        },
+        {
+          "text": "open",
+          "why": "\"Mind\" dan keyin -ing kerak."
+        }
+      ],
+      "answer": 1,
+      "explainUz": "mind + -ing."
+    },
+    {
+      "id": "p2",
+      "type": "gap",
+      "prompt": "We can't afford ___ (buy) a new car this year.",
+      "answers": [
+        "to buy"
+      ],
+      "traps": [
+        {
+          "answer": "buying",
+          "why": "\"Afford\" dan keyin to + fe'l."
+        }
+      ],
+      "explainUz": "afford + to + fe'l."
+    },
+    {
+      "id": "p3",
+      "type": "correct",
+      "prompt": "He's interested in learn Japanese.",
+      "answers": [
+        "He's interested in learning Japanese.",
+        "He is interested in learning Japanese."
+      ],
+      "explainUz": "Predlog (in) + -ing."
+    },
+    {
+      "id": "p4",
+      "type": "build",
+      "prompt": "Use \"want\" + person + infinitive.",
+      "cue": "I / want / you / listen / carefully",
+      "answers": [
+        "I want you to listen carefully."
+      ],
+      "traps": [
+        {
+          "answer": "I want that you listen carefully.",
+          "why": "\"Want that…\" ingliz tilida ishlatilmaydi: want + kishi + to + fe'l."
+        }
+      ],
+      "explainUz": "want + kishi + to + fe'l."
+    },
+    {
+      "id": "p5",
+      "type": "order",
+      "words": [
+        "She",
+        "gave",
+        "up",
+        "eating",
+        "sugar",
+        "last",
+        "year."
+      ],
+      "explainUz": "give up + -ing."
+    },
+    {
+      "id": "p6",
+      "type": "translate",
+      "uz": "Men bu yerga ishlash uchun keldim.",
+      "answers": [
+        "I came here to work.",
+        "I have come here to work.",
+        "I've come here to work."
+      ],
+      "traps": [
+        {
+          "answer": "I came here for work.",
+          "why": "\"For work\" — \"ish uchun\" (ot); \"ishlash uchun\" maqsadi — to + fe'l: to work."
+        },
+        {
+          "answer": "I came here for working.",
+          "why": "Maqsad: to + fe'l."
+        }
+      ],
+      "explainUz": "Maqsad — to + fe'l."
+    },
+    {
+      "id": "p7",
+      "type": "error",
+      "parts": [
+        "They",
+        "suggested",
+        "to",
+        "go",
+        "to",
+        "the",
+        "mountains."
+      ],
+      "wrong": 2,
+      "fix": "going (suggested going)",
+      "explainUz": "\"Suggest\" + -ing: They suggested going to the mountains."
+    },
+    {
+      "id": "p8",
+      "type": "mc",
+      "prompt": "\"I stopped to talk to her.\" What does it mean?",
+      "options": [
+        {
+          "text": "I stopped what I was doing so that I could talk to her."
+        },
+        {
+          "text": "I no longer talk to her.",
+          "why": "Bu \"I stopped talking to her\" ning ma'nosi."
+        },
+        {
+          "text": "I talked to her and then stopped.",
+          "why": "\"Stop to do\" — biror ish qilish uchun to'xtash."
+        }
+      ],
+      "answer": 0,
+      "explainUz": "stop to do — biror narsa qilish uchun to'xtamoq; stop doing — tashlamoq."
+    }
+  ],
+  "assessment": [
+    {
+      "id": "t1",
+      "type": "mc",
+      "prompt": "I'll never forget ___ the Registan for the first time.",
+      "options": [
+        {
+          "text": "seeing"
+        },
+        {
+          "text": "to see",
+          "why": "\"Forget to do\" — qilishni unutmoq (kelajakdagi vazifa); bu yerda o'tmishdagi xotira."
+        },
+        {
+          "text": "see",
+          "why": "\"Forget\" dan keyin -ing yoki to + fe'l keladi."
+        }
+      ],
+      "answer": 0,
+      "explainUz": "forget doing — o'tmishdagi voqeani unutmoq (bu yerda \"never forget\" — hech unutmayman)."
+    },
+    {
+      "id": "t2",
+      "type": "gap",
+      "prompt": "She managed ___ (finish) the project on time.",
+      "answers": [
+        "to finish"
+      ],
+      "traps": [
+        {
+          "answer": "finishing",
+          "why": "\"Manage\" dan keyin to + fe'l."
+        }
+      ],
+      "explainUz": "manage + to + fe'l."
+    },
+    {
+      "id": "t3",
+      "type": "correct",
+      "prompt": "Don't forget calling your mother tonight.",
+      "answers": [
+        "Don't forget to call your mother tonight.",
+        "Do not forget to call your mother tonight."
+      ],
+      "explainUz": "Kelajakdagi vazifa — forget + to + fe'l."
+    },
+    {
+      "id": "t4",
+      "type": "build",
+      "prompt": "Use \"let\" correctly.",
+      "cue": "my teacher / let / us / leave early",
+      "answers": [
+        "My teacher let us leave early.",
+        "My teacher lets us leave early."
+      ],
+      "explainUz": "let + kishi + fe'l (to siz)."
+    },
+    {
+      "id": "t5",
+      "type": "order",
+      "words": [
+        "It's",
+        "worth",
+        "visiting",
+        "Khiva",
+        "in",
+        "spring."
+      ],
+      "explainUz": "it's worth + -ing."
+    },
+    {
+      "id": "t6",
+      "type": "translate",
+      "uz": "U kechikkanini inkor qildi.",
+      "answers": [
+        "He denied being late.",
+        "She denied being late.",
+        "He denied that he was late.",
+        "She denied that she was late.",
+        "He denied having been late.",
+        "She denied having been late."
+      ],
+      "hint": "inkor qilmoq = deny",
+      "explainUz": "deny + -ing."
+    },
+    {
+      "id": "t7",
+      "type": "error",
+      "parts": [
+        "I",
+        "look",
+        "forward",
+        "to",
+        "meet",
+        "you",
+        "soon."
+      ],
+      "wrong": 4,
+      "fix": "meeting",
+      "explainUz": "\"Look forward to\" — \"to\" predlog: to meeting."
+    },
+    {
+      "id": "t8",
+      "type": "mc",
+      "prompt": "The printer isn't working. ___ turning it off and on again.",
+      "options": [
+        {
+          "text": "Try"
+        },
+        {
+          "text": "Try to",
+          "why": "Bu yerda tajriba sifatida sinab ko'rish taklif qilinyapti — try + -ing."
+        },
+        {
+          "text": "Stop",
+          "why": "Ma'no chiqmaydi: printerni o'chirib yoqishni to'xtatish."
+        }
+      ],
+      "answer": 0,
+      "explainUz": "try doing — natija beradimi, sinab ko'rmoq."
+    }
+  ]
+}

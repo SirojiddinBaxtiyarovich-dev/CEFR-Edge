@@ -5,8 +5,8 @@ import { Spinner } from '@/components/ui';
 import { loadLesson, metaById } from '@/grammar/catalog';
 import { AcademyHome } from '@/grammar/components/AcademyHome';
 import { LessonView } from '@/grammar/components/LessonView';
-import { localStore, PASS_MARK, serverStore, type LessonProgress, type ProgressData } from '@/grammar/progress';
-import type { Lesson } from '@/grammar/types';
+import { loadExercises, localStore, PASS_MARK, serverStore, type LessonProgress, type ProgressData } from '@/grammar/progress';
+import type { Lesson, LessonExercises, Response } from '@/grammar/types';
 
 // #/grammar → the Academy, #/grammar/<lesson-id> → one lesson
 function readLessonId(): string | null {
@@ -52,6 +52,8 @@ export function GrammarPage() {
   const [loadError, setLoadError] = useState<string | null>(null);
   const [lesson, setLesson] = useState<Lesson | null>(null);
   const [lessonError, setLessonError] = useState<string | null>(null);
+  const [exercises, setExercises] = useState<LessonExercises | null>(null);
+  const [exercisesError, setExercisesError] = useState<string | null>(null);
   const [saveError, setSaveError] = useState<string | null>(null);
 
   const reload = useCallback(() => {
@@ -70,6 +72,8 @@ export function GrammarPage() {
   useEffect(() => {
     setLesson(null);
     setLessonError(null);
+    setExercises(null);
+    setExercisesError(null);
     setSaveError(null);
     if (!lessonId) return;
     if (!metaById.has(lessonId)) {
@@ -80,6 +84,10 @@ export function GrammarPage() {
     loadLesson(lessonId)
       .then((l) => live && setLesson(l))
       .catch(() => live && setLessonError('Could not load this lesson.'));
+    // The questions come from the server, which keeps their answers and marks every one
+    loadExercises(lessonId)
+      .then((x) => live && setExercises(x))
+      .catch((e: Error) => live && setExercisesError(`The exercises could not be loaded: ${e.message || 'the server did not answer.'} Practice and the final test need a connection to the server.`));
     store.open(lessonId).then(put).catch(fail);
     return () => {
       live = false;
@@ -91,11 +99,13 @@ export function GrammarPage() {
   const onSection = useCallback((s: string) => {
     if (lessonId) store.open(lessonId, s).then(put).catch(fail);
   }, [lessonId, store, put, fail]);
-  const onPractice = useCallback((correct: boolean) => {
-    if (lessonId) store.practice(lessonId, correct).then(put).catch(fail);
-  }, [lessonId, store, put, fail]);
-  const onAssessment = useCallback(async (correct: number, total: number) => {
-    const res = await store.assessment(lessonId!, correct, total);
+  const onCheck = useCallback(async (exerciseId: string, response: Response, first: boolean) => {
+    const res = await store.check(lessonId!, exerciseId, response, first);
+    if (res.lesson) put(res.lesson);
+    return res.verdict;
+  }, [lessonId, store, put]);
+  const onAssessment = useCallback(async (answers: Record<string, Response>) => {
+    const res = await store.assessment(lessonId!, answers);
     put(res.lesson);
     // The history list changed too
     store.load().then(setData).catch(() => {});
@@ -118,6 +128,8 @@ export function GrammarPage() {
         <LessonView
           key={lesson.meta.id}
           lesson={lesson}
+          exercises={exercises}
+          exercisesError={exercisesError}
           progress={progress}
           passMark={data.passMark ?? PASS_MARK}
           level={user.cefrLevel}
@@ -127,7 +139,7 @@ export function GrammarPage() {
           }}
           onOpenLesson={openLesson}
           onSection={onSection}
-          onPractice={onPractice}
+          onCheck={onCheck}
           onAssessment={onAssessment}
         />
       </>

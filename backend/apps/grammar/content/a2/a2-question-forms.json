@@ -1,0 +1,265 @@
+{
+  "lessonId": "a2-question-forms",
+  "practice": [
+    {
+      "id": "p1",
+      "type": "mc",
+      "prompt": "___ your sister live in Tashkent?",
+      "options": [
+        {
+          "text": "Do",
+          "why": "\"Your sister\" — u (she): Does."
+        },
+        {
+          "text": "Does"
+        },
+        {
+          "text": "Is",
+          "why": "\"Live\" — asosiy fe'l; Present Simple'da yordamchi does."
+        }
+      ],
+      "answer": 1,
+      "explainUz": "He / she / it bilan Present Simple savoli: Does + ega + asl fe'l."
+    },
+    {
+      "id": "p2",
+      "type": "gap",
+      "prompt": "Where ___ you go last summer?",
+      "answers": [
+        "did"
+      ],
+      "traps": [
+        {
+          "answer": "do",
+          "why": "\"Last summer\" — o'tgan zamon: did."
+        },
+        {
+          "answer": "were",
+          "why": "\"Go\" asosiy fe'l — Past Simple savoli did bilan."
+        }
+      ],
+      "explainUz": "O'tgan zamon savoli: Where + did + you + go."
+    },
+    {
+      "id": "p3",
+      "type": "correct",
+      "prompt": "What time you get up?",
+      "answers": [
+        "What time do you get up?"
+      ],
+      "explainUz": "So'roq so'zidan keyin yordamchi fe'l: What time DO you get up?"
+    },
+    {
+      "id": "p4",
+      "type": "build",
+      "prompt": "Make a question.",
+      "cue": "how long / you / study / English (Present Perfect)",
+      "answers": [
+        "How long have you studied English?",
+        "How long have you been studying English?"
+      ],
+      "traps": [
+        {
+          "answer": "How long you have studied English?",
+          "why": "Savolda have egadan oldin: have you studied."
+        }
+      ],
+      "explainUz": "How long + have + you + studied …?"
+    },
+    {
+      "id": "p5",
+      "type": "order",
+      "words": [
+        "What",
+        "are",
+        "you",
+        "talking",
+        "about?"
+      ],
+      "explainUz": "Old ko'makchi (about) savol oxirida."
+    },
+    {
+      "id": "p6",
+      "type": "translate",
+      "uz": "Kecha nima qildingiz?",
+      "answers": [
+        "What did you do yesterday?",
+        "What did you do last night?"
+      ],
+      "traps": [
+        {
+          "answer": "What you did yesterday?",
+          "why": "Savolda did egadan oldin, asosiy fe'l asl shaklda: What did you do…?"
+        },
+        {
+          "answer": "What did you did yesterday?",
+          "why": "did dan keyin asl fe'l: do."
+        }
+      ],
+      "explainUz": "What + did + you + do + yesterday?"
+    },
+    {
+      "id": "p7",
+      "type": "error",
+      "parts": [
+        "Who",
+        "did",
+        "eat",
+        "my",
+        "sandwich?"
+      ],
+      "wrong": 1,
+      "fix": "(remove \"did\": Who ate my sandwich?)",
+      "explainUz": "\"Who\" — ega (kim yedi?): did ishlatilmaydi — Who ate my sandwich?"
+    },
+    {
+      "id": "p8",
+      "type": "mc",
+      "prompt": "Which question asks about the SUBJECT?",
+      "options": [
+        {
+          "text": "Who invited you?"
+        },
+        {
+          "text": "Who did you invite?",
+          "why": "Bu to'ldiruvchini so'raydi: sen KIMNI taklif qilding?"
+        },
+        {
+          "text": "Who do you invite?",
+          "why": "Bu ham to'ldiruvchi haqida (kimni taklif qilasan?)."
+        }
+      ],
+      "answer": 0,
+      "explainUz": "Ega haqida (kim taklif qildi?) — did yo'q: Who invited you?"
+    }
+  ],
+  "assessment": [
+    {
+      "id": "t1",
+      "type": "mc",
+      "prompt": "___ you ready for the exam?",
+      "options": [
+        {
+          "text": "Are"
+        },
+        {
+          "text": "Do",
+          "why": "\"Ready\" — sifat; fe'l be: Are you ready?"
+        },
+        {
+          "text": "Is",
+          "why": "\"You\" bilan are."
+        }
+      ],
+      "answer": 0,
+      "explainUz": "be bilan savol: Are + you + ready?"
+    },
+    {
+      "id": "t2",
+      "type": "gap",
+      "prompt": "How often ___ he play football?",
+      "answers": [
+        "does"
+      ],
+      "traps": [
+        {
+          "answer": "do",
+          "why": "\"He\" bilan does."
+        },
+        {
+          "answer": "is",
+          "why": "\"Play\" — asosiy fe'l: does."
+        }
+      ],
+      "explainUz": "How often + does + he + play?"
+    },
+    {
+      "id": "t3",
+      "type": "correct",
+      "prompt": "Did you saw the news?",
+      "answers": [
+        "Did you see the news?"
+      ],
+      "explainUz": "did dan keyin asl fe'l: see."
+    },
+    {
+      "id": "t4",
+      "type": "build",
+      "prompt": "Make a question.",
+      "cue": "why / she / leave / early / yesterday",
+      "answers": [
+        "Why did she leave early yesterday?",
+        "Why did she leave yesterday early?"
+      ],
+      "explainUz": "Why + did + she + leave …?"
+    },
+    {
+      "id": "t5",
+      "type": "order",
+      "words": [
+        "Where",
+        "are",
+        "you",
+        "from?"
+      ],
+      "explainUz": "Where + are + you + from? (from oxirida)."
+    },
+    {
+      "id": "t6",
+      "type": "translate",
+      "uz": "Akangiz qayerda ishlaydi?",
+      "answers": [
+        "Where does your brother work?",
+        "Where does your older brother work?",
+        "Where does your elder brother work?"
+      ],
+      "traps": [
+        {
+          "answer": "Where your brother works?",
+          "why": "Savolda does kerak: Where does your brother work?"
+        },
+        {
+          "answer": "Where does your brother works?",
+          "why": "does dan keyin asl fe'l: work."
+        }
+      ],
+      "explainUz": "Where + does + your brother + work?"
+    },
+    {
+      "id": "t7",
+      "type": "error",
+      "parts": [
+        "What",
+        "did",
+        "you",
+        "bought",
+        "at",
+        "the",
+        "market?"
+      ],
+      "wrong": 3,
+      "fix": "buy",
+      "explainUz": "did dan keyin asl fe'l: What did you buy…?"
+    },
+    {
+      "id": "t8",
+      "type": "mc",
+      "prompt": "Which question is correct?",
+      "options": [
+        {
+          "text": "Who wants more tea?"
+        },
+        {
+          "text": "Who does want more tea?",
+          "why": "\"Who\" — ega: does qo'shilmaydi."
+        },
+        {
+          "text": "Who do want more tea?",
+          "why": "Ega haqidagi savolda yordamchi fe'l yo'q, fe'l -s bilan: wants."
+        }
+      ],
+      "answer": 0,
+      "explainUz": "Ega haqidagi savol: Who + wants …?"
+    }
+  ]
+}

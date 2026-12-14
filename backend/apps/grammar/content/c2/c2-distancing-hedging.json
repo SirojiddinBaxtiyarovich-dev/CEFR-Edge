@@ -1,0 +1,261 @@
+{
+  "lessonId": "c2-distancing-hedging",
+  "practice": [
+    {
+      "id": "p1",
+      "type": "mc",
+      "prompt": "The tower ___ to be the oldest building in the city.",
+      "options": [
+        {
+          "text": "is said"
+        },
+        {
+          "text": "is said that",
+          "why": "Ega (the tower) bilan: is said + to-infinitiv; \"that\" — It is said that… tuzilmasida."
+        },
+        {
+          "text": "says",
+          "why": "Minora hech narsa demaydi — majhul kerak: is said."
+        }
+      ],
+      "answer": 0,
+      "explainUz": "Ega + is said + to + fe'l."
+    },
+    {
+      "id": "p2",
+      "type": "gap",
+      "prompt": "The explorers are believed ___ (die) in the storm in 1912.",
+      "answers": [
+        "to have died"
+      ],
+      "traps": [
+        {
+          "answer": "to die",
+          "why": "O'lim avvalroq (1912-yilda) bo'lgan — to have + 3-shakl."
+        },
+        {
+          "answer": "to have dead",
+          "why": "\"Die\" ning 3-shakli — died."
+        }
+      ],
+      "explainUz": "Avvalroq bo'lgan harakat: to have died."
+    },
+    {
+      "id": "p3",
+      "type": "correct",
+      "prompt": "The actor is reported that he is in hospital.",
+      "answers": [
+        "The actor is reported to be in hospital.",
+        "It is reported that the actor is in hospital."
+      ],
+      "explainUz": "Ikki tuzilmani aralashtirmang: The actor is reported to be… / It is reported that…"
+    },
+    {
+      "id": "p4",
+      "type": "build",
+      "prompt": "Rewrite starting with the subject.",
+      "cue": "It is thought that the thieves entered through the roof.",
+      "answers": [
+        "The thieves are thought to have entered through the roof."
+      ],
+      "traps": [
+        {
+          "answer": "The thieves are thought to enter through the roof.",
+          "why": "Kirish avvalroq bo'lgan — to have entered."
+        }
+      ],
+      "explainUz": "It is thought that … entered → are thought to have entered."
+    },
+    {
+      "id": "p5",
+      "type": "order",
+      "words": [
+        "There",
+        "appears",
+        "to",
+        "have",
+        "been",
+        "a",
+        "mistake."
+      ],
+      "explainUz": "There + appears + to have been + …"
+    },
+    {
+      "id": "p6",
+      "type": "translate",
+      "uz": "Narxlar kelasi oyda oshishi kutilmoqda.",
+      "answers": [
+        "Prices are expected to rise next month.",
+        "It is expected that prices will rise next month.",
+        "Prices are expected to increase next month.",
+        "It is expected that prices will increase next month.",
+        "Prices are expected to go up next month.",
+        "It is expected that prices will go up next month."
+      ],
+      "explainUz": "Prices are expected to rise / It is expected that prices will rise."
+    },
+    {
+      "id": "p7",
+      "type": "error",
+      "parts": [
+        "She",
+        "is",
+        "known",
+        "to",
+        "speaking",
+        "six",
+        "languages."
+      ],
+      "wrong": 4,
+      "fix": "speak",
+      "explainUz": "is known + to + asl fe'l: to speak."
+    },
+    {
+      "id": "p8",
+      "type": "mc",
+      "prompt": "Which sentence is the most appropriately HEDGED for an academic essay?",
+      "options": [
+        {
+          "text": "The data suggest that social media may affect sleep quality."
+        },
+        {
+          "text": "The data prove that social media destroys sleep.",
+          "why": "Mutlaq da'vo — akademik uslubda ehtiyotkor ifoda afzal."
+        },
+        {
+          "text": "Everyone knows social media ruins sleep.",
+          "why": "Umumlashtirish va dalilsiz da'vo."
+        }
+      ],
+      "answer": 0,
+      "explainUz": "Hedging: suggest, may."
+    }
+  ],
+  "assessment": [
+    {
+      "id": "t1",
+      "type": "mc",
+      "prompt": "___ that the earthquake killed over 200 people.",
+      "options": [
+        {
+          "text": "It is estimated"
+        },
+        {
+          "text": "It estimates",
+          "why": "Majhul kerak: It is estimated that…"
+        },
+        {
+          "text": "The earthquake is estimated",
+          "why": "Bu ega bilan to-infinitiv talab qiladi, \"that\" emas."
+        }
+      ],
+      "answer": 0,
+      "explainUz": "It is estimated that + gap."
+    },
+    {
+      "id": "t2",
+      "type": "gap",
+      "prompt": "The government is said ___ (consider) new tax laws at the moment.",
+      "answers": [
+        "to be considering"
+      ],
+      "traps": [
+        {
+          "answer": "to consider",
+          "why": "\"At the moment\" — davom etayotgan harakat: to be considering."
+        },
+        {
+          "answer": "to have considered",
+          "why": "Bu tugagan harakatni bildiradi; \"at the moment\" — jarayon."
+        }
+      ],
+      "explainUz": "Hozir davom etayotgan: to be + -ing."
+    },
+    {
+      "id": "t3",
+      "type": "correct",
+      "prompt": "The ancient city is believed to be destroyed by an earthquake.",
+      "answers": [
+        "The ancient city is believed to have been destroyed by an earthquake."
+      ],
+      "explainUz": "Avvalroq bo'lgan majhul harakat: to have been destroyed."
+    },
+    {
+      "id": "t4",
+      "type": "build",
+      "prompt": "Rewrite starting with \"It\".",
+      "cue": "The CEO is expected to announce her resignation tomorrow.",
+      "answers": [
+        "It is expected that the CEO will announce her resignation tomorrow."
+      ],
+      "explainUz": "It is expected that + ega + will + fe'l."
+    },
+    {
+      "id": "t5",
+      "type": "order",
+      "words": [
+        "The",
+        "results",
+        "seem",
+        "to",
+        "support",
+        "the",
+        "hypothesis."
+      ],
+      "explainUz": "seem + to + fe'l — ehtiyotkor ifoda."
+    },
+    {
+      "id": "t6",
+      "type": "translate",
+      "uz": "Bu rasm XVI asrda chizilgan deb hisoblanadi.",
+      "answers": [
+        "This painting is believed to have been painted in the 16th century.",
+        "It is believed that this painting was painted in the 16th century.",
+        "This picture is believed to have been painted in the 16th century.",
+        "The painting is believed to have been painted in the 16th century.",
+        "This painting is thought to have been painted in the 16th century.",
+        "It is thought that this painting was painted in the 16th century.",
+        "This painting is believed to date from the 16th century."
+      ],
+      "explainUz": "is believed + to have been painted (avvalroq, majhul)."
+    },
+    {
+      "id": "t7",
+      "type": "error",
+      "parts": [
+        "He",
+        "is",
+        "said",
+        "that",
+        "he",
+        "has",
+        "left",
+        "the",
+        "country."
+      ],
+      "wrong": 3,
+      "fix": "to have left (He is said to have left…)",
+      "explainUz": "He is said to have left the country / It is said that he has left the country."
+    },
+    {
+      "id": "t8",
+      "type": "mc",
+      "prompt": "\"The minister is alleged to have accepted bribes.\" This means…",
+      "options": [
+        {
+          "text": "People claim, without proof, that he accepted bribes in the past."
+        },
+        {
+          "text": "It has been proved that he accepts bribes.",
+          "why": "\"Alleged\" — isbotlanmagan da'vo."
+        },
+        {
+          "text": "He will accept bribes in the future.",
+          "why": "\"To have accepted\" — o'tmishdagi harakat."
+        }
+      ],
+      "answer": 0,
+      "explainUz": "be alleged to have done — isbotlanmagan, o'tmishga oid da'vo."
+    }
+  ]
+}

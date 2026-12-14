@@ -1,0 +1,265 @@
+{
+  "lessonId": "c2-participle-clauses",
+  "practice": [
+    {
+      "id": "p1",
+      "type": "mc",
+      "prompt": "___ by the noise, the baby started crying.",
+      "options": [
+        {
+          "text": "Waking",
+          "why": "Chaqaloqni shovqin uyg'otgan (majhul ma'no) — past participle kerak."
+        },
+        {
+          "text": "Woken"
+        },
+        {
+          "text": "Having woken",
+          "why": "Bu faol ma'no (chaqaloq kimnidir uyg'otgan) bo'lib qoladi."
+        }
+      ],
+      "answer": 1,
+      "explainUz": "\"by the noise\" — majhul: Woken (wake — woke — woken)."
+    },
+    {
+      "id": "p2",
+      "type": "gap",
+      "prompt": "___ lived in Japan for ten years, she speaks Japanese fluently.",
+      "answers": [
+        "Having"
+      ],
+      "traps": [
+        {
+          "answer": "Being",
+          "why": "\"Being lived\" — xato; avvalgi harakat: Having + 3-shakl."
+        },
+        {
+          "answer": "After",
+          "why": "\"After lived\" — xato; \"After living…\" bo'lishi kerak edi."
+        }
+      ],
+      "explainUz": "Avval bo'lgan harakat: Having + lived."
+    },
+    {
+      "id": "p3",
+      "type": "correct",
+      "prompt": "Knowing not what to do, she called her father.",
+      "answers": [
+        "Not knowing what to do, she called her father."
+      ],
+      "explainUz": "Inkor sifatdosh oborotida \"not\" boshida turadi."
+    },
+    {
+      "id": "p4",
+      "type": "build",
+      "prompt": "Rewrite with a participle clause.",
+      "cue": "Because I didn't have any money, I couldn't buy the ticket.",
+      "answers": [
+        "Not having any money, I couldn't buy the ticket.",
+        "Having no money, I couldn't buy the ticket.",
+        "Not having money, I couldn't buy the ticket."
+      ],
+      "traps": [
+        {
+          "answer": "Having not any money, I couldn't buy the ticket.",
+          "why": "Inkor: Not having …"
+        }
+      ],
+      "explainUz": "Sabab: Not having any money, …"
+    },
+    {
+      "id": "p5",
+      "type": "order",
+      "words": [
+        "Having",
+        "read",
+        "the",
+        "instructions,",
+        "he",
+        "started",
+        "the",
+        "machine."
+      ],
+      "explainUz": "Having + 3-shakl — avval tugagan harakat."
+    },
+    {
+      "id": "p6",
+      "type": "translate",
+      "uz": "1991-yilda tashkil topgan bu kompaniya hozir juda mashhur.",
+      "answers": [
+        "Founded in 1991, this company is now very famous.",
+        "Founded in 1991, the company is now very famous.",
+        "Established in 1991, this company is now very famous.",
+        "Established in 1991, the company is now very famous.",
+        "Founded in 1991, this company is very famous now.",
+        "Founded in 1991, this company is now very popular.",
+        "Established in 1991, this company is now very popular."
+      ],
+      "hint": "tashkil topmoq = be founded / be established",
+      "explainUz": "Majhul ma'no — past participle: Founded in 1991, …"
+    },
+    {
+      "id": "p7",
+      "type": "error",
+      "parts": [
+        "Having",
+        "finish",
+        "the",
+        "report,",
+        "she",
+        "went",
+        "home."
+      ],
+      "wrong": 1,
+      "fix": "finished",
+      "explainUz": "Perfect participle: having + 3-shakl — Having finished the report, she went home."
+    },
+    {
+      "id": "p8",
+      "type": "mc",
+      "prompt": "Which sentence is correct?",
+      "options": [
+        {
+          "text": "Looking out of the window, I saw a rainbow."
+        },
+        {
+          "text": "Looking out of the window, a rainbow appeared.",
+          "why": "Kamalak derazadan qaramaydi — oborot egasi asosiy gap egasi bilan mos emas."
+        },
+        {
+          "text": "Looked out of the window, I saw a rainbow.",
+          "why": "Men qaradim (faol) — -ing kerak."
+        }
+      ],
+      "answer": 0,
+      "explainUz": "Oborotning yashirin egasi (I) = asosiy gap egasi (I)."
+    }
+  ],
+  "assessment": [
+    {
+      "id": "t1",
+      "type": "mc",
+      "prompt": "___ the email, she deleted it immediately.",
+      "options": [
+        {
+          "text": "Having read"
+        },
+        {
+          "text": "Read",
+          "why": "\"Read\" bu yerda past participle (o'qilgan) — majhul ma'no chiqadi."
+        },
+        {
+          "text": "Being read",
+          "why": "Bu majhul jarayon; u xatni o'zi o'qidi."
+        }
+      ],
+      "answer": 0,
+      "explainUz": "Avval o'qidi, keyin o'chirdi — Having read."
+    },
+    {
+      "id": "t2",
+      "type": "gap",
+      "prompt": "___ (paint) by Kamoliddin Behzod, the miniature is extremely valuable.",
+      "answers": [
+        "Painted"
+      ],
+      "traps": [
+        {
+          "answer": "Painting",
+          "why": "Miniatyura chizilgan (majhul) — past participle."
+        }
+      ],
+      "explainUz": "Majhul ma'no — Painted."
+    },
+    {
+      "id": "t3",
+      "type": "correct",
+      "prompt": "Being finished my exams, I went on holiday.",
+      "answers": [
+        "Having finished my exams, I went on holiday.",
+        "After finishing my exams, I went on holiday.",
+        "Having finished my exams I went on holiday."
+      ],
+      "explainUz": "Avval tugagan harakat (faol): Having finished."
+    },
+    {
+      "id": "t4",
+      "type": "build",
+      "prompt": "Rewrite with a participle clause.",
+      "cue": "When he was asked about his plans, he refused to answer.",
+      "answers": [
+        "Asked about his plans, he refused to answer.",
+        "When asked about his plans, he refused to answer."
+      ],
+      "explainUz": "Majhul: (When) asked about his plans, …"
+    },
+    {
+      "id": "t5",
+      "type": "order",
+      "words": [
+        "Not",
+        "wanting",
+        "to",
+        "be",
+        "late,",
+        "we",
+        "took",
+        "a",
+        "taxi."
+      ],
+      "explainUz": "Not + -ing — sabab."
+    },
+    {
+      "id": "t6",
+      "type": "translate",
+      "uz": "Yangilikni eshitib, u yig'lab yubordi.",
+      "answers": [
+        "Hearing the news, she started crying.",
+        "Hearing the news, she burst into tears.",
+        "Hearing the news, she began to cry.",
+        "Having heard the news, she burst into tears.",
+        "Having heard the news, she started crying.",
+        "Hearing the news, he started crying.",
+        "Hearing the news, she started to cry."
+      ],
+      "explainUz": "Hearing the news, … (bir vaqtda / darhol keyin)."
+    },
+    {
+      "id": "t7",
+      "type": "error",
+      "parts": [
+        "Writing",
+        "in",
+        "1926,",
+        "the",
+        "novel",
+        "became",
+        "a",
+        "classic."
+      ],
+      "wrong": 0,
+      "fix": "Written",
+      "explainUz": "Roman yozilgan (majhul ma'no) — past participle: Written in 1926, the novel became a classic."
+    },
+    {
+      "id": "t8",
+      "type": "mc",
+      "prompt": "\"Having been rejected twice, he finally got the job.\" What does it mean?",
+      "options": [
+        {
+          "text": "He was rejected twice before he got the job."
+        },
+        {
+          "text": "He rejected two jobs and then accepted one.",
+          "why": "\"Having been rejected\" — majhul: uni rad etishgan."
+        },
+        {
+          "text": "He got the job, and then he was rejected twice.",
+          "why": "\"Having + 3-shakl\" — avval bo'lgan harakat."
+        }
+      ],
+      "answer": 0,
+      "explainUz": "Having been + 3-shakl — avvalroq bo'lgan majhul harakat."
+    }
+  ]
+}

@@ -1,7 +1,8 @@
+from django import forms
 from django.contrib import admin
 from unfold.admin import ModelAdmin
 
-from .models import GrammarActivity, LessonProgress
+from .models import GrammarActivity, GrammarExercise, LessonProgress
 
 
 class ReadOnly(ModelAdmin):
@@ -26,3 +27,23 @@ class GrammarActivityAdmin(ReadOnly):
     list_display = ('user', 'kind', 'lesson_id', 'level', 'score', 'passed', 'created_at')
     list_filter = ('kind', 'level')
     search_fields = ('user__username', 'lesson_id')
+
+
+class ExerciseForm(forms.ModelForm):
+    class Meta:
+        model = GrammarExercise
+        fields = ('lesson_id', 'section', 'position', 'is_active', 'data')
+        widgets = {'data': forms.Textarea(attrs={'rows': 24, 'style': 'font-family: monospace; width: 100%'})}
+
+
+@admin.register(GrammarExercise)
+class GrammarExerciseAdmin(ModelAdmin):
+    """Practice and final-assessment questions. Saving checks the exercise with the same
+    checker learners are marked by: every listed answer must be accepted, every trap rejected."""
+
+    form = ExerciseForm
+    list_display = ('lesson_id', 'section', 'position', 'exercise_id', 'type', 'is_active', 'updated_at')
+    list_filter = ('level', 'section', 'type', 'is_active')
+    list_editable = ('is_active',)
+    search_fields = ('lesson_id', 'exercise_id')
+    ordering = ('lesson_id', 'section', 'position')

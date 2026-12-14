@@ -6,10 +6,13 @@ import { register, watchErrors } from './helpers';
 // final assessment → completion recorded on the progress dashboard.
 
 type Ex = { id: string; type: string; [k: string]: unknown };
-type Lesson = { meta: { id: string; title: string }; practice: Ex[]; assessment: Ex[] };
+type Lesson = { meta: { id: string; title: string } };
+type Exercises = { practice: Ex[]; assessment: Ex[] };
 
 const LESSON_ID = 'a1-to-be';
 const lesson: Lesson = JSON.parse(readFileSync(new URL(`../src/grammar/content/a1/${LESSON_ID}.json`, import.meta.url), 'utf8'));
+// The answers live only on the server; the test reads them from its seed file
+const exercises: Exercises = JSON.parse(readFileSync(new URL(`../backend/apps/grammar/content/a1/${LESSON_ID}.json`, import.meta.url), 'utf8'));
 
 /** Give the right answer to one exercise rendered inside `box`. */
 async function answer(box: Locator, ex: Ex) {
@@ -54,7 +57,7 @@ test('signed-in learner completes a grammar lesson and sees it on the dashboard'
 
   // Practice: a wrong answer explains why, a right answer is confirmed
   const practice = page.locator('#g-practice');
-  const gap = lesson.practice.find((e) => e.type === 'gap')!;
+  const gap = exercises.practice.find((e) => e.type === 'gap')!;
   const gapBox = practice.locator(`[data-exercise="${gap.id}"]`);
   await gapBox.getByLabel('Your answer').fill('zzz');
   await gapBox.getByRole('button', { name: 'Check' }).click();
@@ -68,10 +71,10 @@ test('signed-in learner completes a grammar lesson and sees it on the dashboard'
   // Final assessment, all answers right
   const section = page.locator('#g-assessment');
   await section.getByRole('button', { name: /Start the assessment/ }).click();
-  for (const [i, ex] of lesson.assessment.entries()) {
-    await expect(section.getByText(`Question ${i + 1} of ${lesson.assessment.length}`)).toBeVisible();
+  for (const [i, ex] of exercises.assessment.entries()) {
+    await expect(section.getByText(`Question ${i + 1} of ${exercises.assessment.length}`)).toBeVisible();
     await answer(section, ex);
-    if (i < lesson.assessment.length - 1) await section.getByRole('button', { name: 'Next' }).click();
+    if (i < exercises.assessment.length - 1) await section.getByRole('button', { name: 'Next' }).click();
   }
   await section.getByRole('button', { name: 'Finish' }).click();
   await expect(section.getByText('100%')).toBeVisible();
@@ -96,15 +99,17 @@ test('a failed assessment marks the topic to improve', async ({ page }) => {
 
   const section = page.locator('#g-assessment');
   await section.getByRole('button', { name: /Start the assessment/ }).click();
-  for (const [i, ex] of lesson.assessment.entries()) {
+  for (const [i, ex] of exercises.assessment.entries()) {
     // Wrong typed answers; for tap-type questions, still answer (correctly) so Finish is enabled
     if (['gap', 'correct', 'build', 'translate'].includes(ex.type)) await section.getByLabel('Your answer').fill('wrong answer');
     else await answer(section, ex);
-    if (i < lesson.assessment.length - 1) await section.getByRole('button', { name: 'Next' }).click();
+    if (i < exercises.assessment.length - 1) await section.getByRole('button', { name: 'Next' }).click();
   }
   await section.getByRole('button', { name: 'Finish' }).click();
   await expect(section.getByText(/Not yet — you need 70%/)).toBeVisible();
-  await expect(section.getByText('Nega xato:').first().or(section.getByText('Correct:').first())).toBeVisible();
+  // A failed attempt shows the score per question type, never the answers
+  await expect(section.getByText('Your score by question type')).toBeVisible();
+  await expect(section.getByText('Correct:')).toHaveCount(0);
 
   await page.goto('#/grammar');
   await page.getByRole('tab', { name: 'My progress' }).click();

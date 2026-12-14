@@ -1,17 +1,24 @@
-"""Grammar Academy progress rules. Views stay thin; every change goes through here."""
+"""Grammar Academy rules. Views stay thin; every check and every change goes through here.
+
+The server marks every answer: the browser only ever sees exercises without their answers
+(public_exercise), a practice verdict after the learner checks, and an assessment score.
+"""
+import random
 import re
-from typing import Any, Dict, Optional
+from collections import OrderedDict
+from typing import Any, Dict, List, Optional
 
 from django.db import transaction
 from django.utils import timezone
 
-from .models import PASS_MARK, GrammarActivity, LessonProgress
+from .checker import EXERCISE_LABELS, evaluate, public_exercise
+from .models import PASS_MARK, GrammarActivity, GrammarExercise, LessonProgress
 
 # Lesson ids carry their level: "a1-to-be", "b2-reported-speech". The level is read from
 # the id, never taken from the request, so a row can't claim the wrong level.
 LESSON_ID = re.compile(r'^(a1|a2|b1|b2|c1|c2)-[a-z0-9]+(?:-[a-z0-9]+)*$')
 SECTION = re.compile(r'^[a-z][a-z0-9-]{0,31}$')
-MAX_ASSESSMENT_ITEMS = 50
+EXERCISE_ID = re.compile(r'^[A-Za-z0-9_-]{1,32}$')
 HISTORY_SIZE = 40
 
 
@@ -48,11 +55,31 @@ def open_lesson(user, lesson_id: str, section: Any = None) -> LessonProgress:
     return row
 
 
+def _exercises(lesson_id: str, section: str) -> List[GrammarExercise]:
+    level_of(lesson_id)
+    return list(GrammarExercise.objects.filter(lesson_id=lesson_id, section=section, is_active=True))
+
+
+def lesson_exercises(lesson_id: str) -> Dict[str, Any]:
+    """The lesson's exercises as the learner sees them: no answers, no explanations."""
+    level_of(lesson_id)
+    rows = GrammarExercise.objects.filter(lesson_id=lesson_id, is_active=True)
+    rng = random.Random()
+    out: Dict[str, Any] = {'lessonId': lesson_id, 'practice': [], 'assessment': []}
+    for row in rows:
+        out[row.section].append(public_exercise(row.data, rng))
+    if not out['practice'] and not out['assessment']:
+        raise GrammarError('This lesson has no exercises yet.', 404)
+    return out
+
+
+def _signed_in(user) -> bool:
+    return bool(user and user.is_authenticated)
+
+
 @transaction.atomic
-def record_practice(user, lesson_id: str, correct: Any) -> LessonProgress:
-    """One answered practice exercise (first try only, the client decides what a try is)."""
-    if not isinstance(correct, bool):
-        raise GrammarError('"correct" must be true or false.')
+def record_practice(user, lesson_id: str, correct: bool) -> LessonProgress:
+    """One practice exercise, marked by the server (first try only)."""
     row = _get_or_start(user, lesson_id)
     row.practice_total += 1
     row.practice_correct += int(correct)
@@ -73,21 +100,71 @@ def record_practice(user, lesson_id: str, correct: Any) -> LessonProgress:
     return row
 
 
-def _count(value: Any, name: str) -> int:
-    if isinstance(value, bool) or not isinstance(value, int):
-        raise GrammarError(f'"{name}" must be a whole number.')
-    return value
+def check_practice(user, lesson_id: str, exercise_id: Any, response: Any, first: Any) -> Dict[str, Any]:
+    """Mark one practice answer. Only practice exercises can be checked one by one: checking
+    assessment questions here would hand out the test's answers.
+
+    A signed-in learner's first try counts towards practice accuracy; demo learners (no
+    account) get the verdict and keep their progress in the browser.
+    """
+    if not isinstance(exercise_id, str) or not EXERCISE_ID.match(exercise_id):
+        raise GrammarError('Unknown exercise.', 404)
+    level_of(lesson_id)
+    ex = GrammarExercise.objects.filter(
+        lesson_id=lesson_id, exercise_id=exercise_id, section=GrammarExercise.Section.PRACTICE, is_active=True,
+    ).first()
+    if ex is None:
+        raise GrammarError('Unknown exercise.', 404)
+    verdict = evaluate(ex.data, response)
+    out: Dict[str, Any] = {'verdict': verdict}
+    if _signed_in(user) and first is True:
+        out['lesson'] = lesson_json(record_practice(user, lesson_id, verdict['correct']))
+    return out
+
+
+def grade(lesson_id: str, answers: Any) -> Dict[str, Any]:
+    """Mark a whole assessment. `answers` maps exercise id to the learner's response;
+    a question left out counts as wrong."""
+    if not isinstance(answers, dict):
+        raise GrammarError('"answers" must map each question id to an answer.')
+    items = _exercises(lesson_id, GrammarExercise.Section.ASSESSMENT)
+    if not items:
+        raise GrammarError('This lesson has no assessment yet.', 404)
+    verdicts = [(ex, evaluate(ex.data, answers.get(ex.exercise_id))) for ex in items]
+    correct = sum(v['correct'] for _, v in verdicts)
+    total = len(items)
+    score = round(100 * correct / total)
+
+    parts: 'OrderedDict[str, Dict[str, Any]]' = OrderedDict()
+    for ex, v in verdicts:
+        p = parts.setdefault(ex.type, {'type': ex.type, 'label': EXERCISE_LABELS[ex.type], 'correct': 0, 'total': 0})
+        p['total'] += 1
+        p['correct'] += int(v['correct'])
+    return {
+        'score': score, 'passed': score >= PASS_MARK, 'correct': correct, 'total': total,
+        'parts': list(parts.values()),
+        '_review': [{'id': ex.exercise_id, 'verdict': v} for ex, v in verdicts],
+    }
+
+
+def assessment_result(result: Dict[str, Any]) -> Dict[str, Any]:
+    """What the learner is shown. The answers are revealed only once the test is passed;
+    after a failed attempt they see their score per question type, so a retake still
+    tests what they know instead of what the last attempt told them."""
+    out = {k: v for k, v in result.items() if k != '_review'}
+    out['review'] = result['_review'] if result['passed'] else None
+    return out
 
 
 @transaction.atomic
-def record_assessment(user, lesson_id: str, correct: Any, total: Any) -> Dict[str, Any]:
-    correct = _count(correct, 'correct')
-    total = _count(total, 'total')
-    if not 1 <= total <= MAX_ASSESSMENT_ITEMS or not 0 <= correct <= total:
-        raise GrammarError('Invalid assessment result.')
+def record_assessment(user, lesson_id: str, answers: Any) -> Dict[str, Any]:
+    result = grade(lesson_id, answers)
+    out = assessment_result(result)
+    if not _signed_in(user):
+        return out
+
     row = _get_or_start(user, lesson_id)
-    score = round(100 * correct / total)
-    passed = score >= PASS_MARK
+    score, passed = result['score'], result['passed']
     now = timezone.now()
     newly_completed = passed and row.status != LessonProgress.Status.COMPLETED
 
@@ -101,9 +178,10 @@ def record_assessment(user, lesson_id: str, correct: Any, total: Any) -> Dict[st
     row.save()
     GrammarActivity.objects.create(
         user=user, lesson_id=lesson_id, level=row.level, kind=GrammarActivity.Kind.ASSESSMENT,
-        correct=correct, total=total, score=score, passed=passed,
+        correct=result['correct'], total=result['total'], score=score, passed=passed,
     )
-    return {'score': score, 'passed': passed, 'newlyCompleted': newly_completed, 'lesson': lesson_json(row)}
+    out.update(newlyCompleted=newly_completed, lesson=lesson_json(row))
+    return out
 
 
 def _iso(dt) -> Optional[str]:

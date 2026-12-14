@@ -1,6 +1,8 @@
 // Grammar progress: saved on the server for signed-in learners, in this browser for demo
 // learners (who have no account). Both stores follow the same rules as backend/apps/grammar.
+// Either way the server marks every answer: the browser never has the answers.
 import { apiRequest } from '@/services/api';
+import type { ExerciseType, LessonExercises, Response, Verdict } from './types';
 
 export const PASS_MARK = 70;
 
@@ -37,28 +39,64 @@ export interface ProgressData {
   history: Activity[];
 }
 
-export interface AssessmentResult {
+/** Score for one kind of question in the final assessment */
+export interface AssessmentPart {
+  type: ExerciseType;
+  label: string;
+  correct: number;
+  total: number;
+}
+
+/** The server's mark for a whole assessment, plus the saved progress */
+interface GradedAssessment {
   score: number;
   passed: boolean;
+  correct: number;
+  total: number;
+  parts: AssessmentPart[];
+  /** Every question's verdict, sent only when the assessment is passed */
+  review: { id: string; verdict: Verdict }[] | null;
+  /** Present when signed in (the server saved the attempt) */
+  newlyCompleted?: boolean;
+  lesson?: LessonProgress;
+}
+
+export interface AssessmentResult extends GradedAssessment {
   newlyCompleted: boolean;
   lesson: LessonProgress;
+}
+
+export interface CheckResult {
+  verdict: Verdict;
+  /** Present when signed in and the try was counted */
+  lesson?: LessonProgress;
 }
 
 export interface ProgressStore {
   load(): Promise<ProgressData>;
   open(id: string, section?: string): Promise<LessonProgress>;
-  practice(id: string, correct: boolean): Promise<LessonProgress>;
-  assessment(id: string, correct: number, total: number): Promise<AssessmentResult>;
+  /** Mark one practice answer; `first` counts it towards practice accuracy */
+  check(id: string, exerciseId: string, response: Response, first: boolean): Promise<CheckResult>;
+  /** Mark the final assessment (question id → response) */
+  assessment(id: string, answers: Record<string, Response>): Promise<AssessmentResult>;
 }
 
 const base = '/api/v1/grammar';
 
+/** A lesson's exercises, without answers (works with or without an account) */
+export const loadExercises = (id: string) => apiRequest<LessonExercises>(`${base}/lessons/${id}/exercises/`);
+
+const checkOnServer = (id: string, exerciseId: string, response: Response, first: boolean) =>
+  apiRequest<CheckResult>(`${base}/lessons/${id}/check/`, { method: 'POST', body: { exerciseId, response, first } });
+
+const gradeOnServer = (id: string, answers: Record<string, Response>) =>
+  apiRequest<GradedAssessment>(`${base}/lessons/${id}/assessment/`, { method: 'POST', body: { answers } });
+
 export const serverStore: ProgressStore = {
   load: () => apiRequest<ProgressData>(`${base}/progress/`),
   open: (id, section) => apiRequest<LessonProgress>(`${base}/lessons/${id}/open/`, { method: 'POST', body: section ? { section } : {} }),
-  practice: (id, correct) => apiRequest<LessonProgress>(`${base}/lessons/${id}/practice/`, { method: 'POST', body: { correct } }),
-  assessment: (id, correct, total) =>
-    apiRequest<AssessmentResult>(`${base}/lessons/${id}/assessment/`, { method: 'POST', body: { correct, total } }),
+  check: checkOnServer,
+  assessment: (id, answers) => gradeOnServer(id, answers) as Promise<AssessmentResult>,
 };
 
 // ---- browser store (demo) ----
@@ -118,7 +156,11 @@ export const localStore: ProgressStore = {
     write(d);
     return { ...row };
   },
-  async practice(id, correct) {
+  async check(id, exerciseId, response, first) {
+    // Demo learners have no account: the server marks the answer, the browser keeps the count
+    const { verdict } = await checkOnServer(id, exerciseId, response, first);
+    if (!first) return { verdict };
+    const correct = verdict.correct;
     const d = read();
     const row = touch(d, id);
     row.practiceTotal += 1;
@@ -133,13 +175,13 @@ export const localStore: ProgressStore = {
     day.correct += Number(correct);
     day.score = Math.round((100 * day.correct) / day.total);
     write(d);
-    return { ...row };
+    return { verdict, lesson: { ...row } };
   },
-  async assessment(id, correct, total) {
+  async assessment(id, answers) {
+    const graded = await gradeOnServer(id, answers);
+    const { score, passed, correct, total } = graded;
     const d = read();
     const row = touch(d, id);
-    const score = Math.round((100 * correct) / total);
-    const passed = score >= PASS_MARK;
     const newlyCompleted = passed && row.status !== 'completed';
     row.attempts += 1;
     row.lastScore = score;
@@ -150,6 +192,6 @@ export const localStore: ProgressStore = {
     }
     log(d, { lessonId: id, level: row.level, kind: 'assessment', correct, total, score, passed });
     write(d);
-    return { score, passed, newlyCompleted, lesson: { ...row } };
+    return { ...graded, newlyCompleted, lesson: { ...row } };
   },
 };

@@ -1,0 +1,255 @@
+{
+  "lessonId": "a2-comparatives-superlatives",
+  "practice": [
+    {
+      "id": "p1",
+      "type": "mc",
+      "prompt": "Russia is ___ than Uzbekistan.",
+      "options": [
+        {
+          "text": "bigger"
+        },
+        {
+          "text": "more big",
+          "why": "\"Big\" — qisqa sifat, \"-er\" oladi: bigger."
+        },
+        {
+          "text": "biger",
+          "why": "Bitta unli + bitta undosh: g ikkilanadi — bigger."
+        }
+      ],
+      "answer": 0,
+      "explainUz": "big → bigger (undosh ikkilanadi) + than."
+    },
+    {
+      "id": "p2",
+      "type": "gap",
+      "prompt": "This is ___ (interesting) book I have ever read.",
+      "answers": [
+        "the most interesting"
+      ],
+      "traps": [
+        {
+          "answer": "the interestingest",
+          "why": "Uzun sifatlar \"-est\" olmaydi: the most interesting."
+        },
+        {
+          "answer": "more interesting",
+          "why": "\"Ever read\" — eng zo'ri haqida, orttirma daraja kerak."
+        }
+      ],
+      "explainUz": "Uzun sifat + orttirma: the most + sifat."
+    },
+    {
+      "id": "p3",
+      "type": "correct",
+      "prompt": "My English is more better now.",
+      "answers": [
+        "My English is better now."
+      ],
+      "explainUz": "\"Better\" allaqachon qiyosiy daraja, \"more\" kerak emas."
+    },
+    {
+      "id": "p4",
+      "type": "build",
+      "prompt": "Compare the two things.",
+      "cue": "a plane / fast / a train",
+      "answers": [
+        "A plane is faster than a train."
+      ],
+      "traps": [
+        {
+          "answer": "A plane is more fast than a train.",
+          "why": "\"Fast\" qisqa sifat: faster."
+        }
+      ],
+      "explainUz": "Qisqa sifat + -er + than."
+    },
+    {
+      "id": "p5",
+      "type": "order",
+      "words": [
+        "It",
+        "is",
+        "the",
+        "coldest",
+        "month",
+        "of",
+        "the",
+        "year."
+      ],
+      "explainUz": "the + sifat-est + of the year."
+    },
+    {
+      "id": "p6",
+      "type": "translate",
+      "uz": "Bu ko'ylak o'sha ko'ylakdan arzonroq.",
+      "answers": [
+        "This dress is cheaper than that dress.",
+        "This dress is cheaper than that one.",
+        "This shirt is cheaper than that shirt.",
+        "This shirt is cheaper than that one."
+      ],
+      "hint": "ko'ylak = dress / shirt; arzon = cheap",
+      "explainUz": "cheap → cheaper + than."
+    },
+    {
+      "id": "p7",
+      "type": "error",
+      "parts": [
+        "Today",
+        "is",
+        "the",
+        "worse",
+        "day",
+        "of",
+        "my",
+        "life."
+      ],
+      "wrong": 3,
+      "fix": "worst",
+      "explainUz": "\"Eng yomon\" — orttirma daraja: the worst."
+    },
+    {
+      "id": "p8",
+      "type": "mc",
+      "prompt": "My sister is ___ my mother. (They are the same height.)",
+      "options": [
+        {
+          "text": "as tall as"
+        },
+        {
+          "text": "taller as",
+          "why": "Teng bo'lsa \"as … as\" ishlatiladi; qiyosiy darajadan keyin \"than\" bo'lardi."
+        },
+        {
+          "text": "as taller as",
+          "why": "\"As … as\" orasida oddiy sifat bo'ladi: as tall as."
+        }
+      ],
+      "answer": 0,
+      "explainUz": "Tenglik: as + oddiy sifat + as."
+    }
+  ],
+  "assessment": [
+    {
+      "id": "t1",
+      "type": "mc",
+      "prompt": "Who is ___ person in your family?",
+      "options": [
+        {
+          "text": "the oldest"
+        },
+        {
+          "text": "older",
+          "why": "Guruh ichida eng — orttirma daraja kerak."
+        },
+        {
+          "text": "the most old",
+          "why": "\"Old\" qisqa sifat: the oldest."
+        }
+      ],
+      "answer": 0,
+      "explainUz": "Guruhda eng — the + -est."
+    },
+    {
+      "id": "t2",
+      "type": "gap",
+      "prompt": "Driving is ___ (dangerous) than flying.",
+      "answers": [
+        "more dangerous"
+      ],
+      "traps": [
+        {
+          "answer": "dangerouser",
+          "why": "Uzun sifat: more dangerous."
+        }
+      ],
+      "explainUz": "Uzun sifat + than: more + sifat."
+    },
+    {
+      "id": "t3",
+      "type": "correct",
+      "prompt": "Samarkand is more old than Tashkent.",
+      "answers": [
+        "Samarkand is older than Tashkent."
+      ],
+      "explainUz": "\"Old\" qisqa sifat: older."
+    },
+    {
+      "id": "t4",
+      "type": "build",
+      "prompt": "Write a superlative sentence.",
+      "cue": "the Nile / long / river / in the world",
+      "answers": [
+        "The Nile is the longest river in the world."
+      ],
+      "explainUz": "the + longest + in the world."
+    },
+    {
+      "id": "t5",
+      "type": "order",
+      "words": [
+        "My",
+        "flat",
+        "isn't",
+        "as",
+        "big",
+        "as",
+        "yours."
+      ],
+      "explainUz": "not as + sifat + as."
+    },
+    {
+      "id": "t6",
+      "type": "translate",
+      "uz": "U sinfdagi eng yaxshi o'quvchi.",
+      "answers": [
+        "He is the best student in the class.",
+        "She is the best student in the class.",
+        "He is the best pupil in the class.",
+        "She is the best pupil in the class.",
+        "He's the best student in the class.",
+        "She's the best student in the class."
+      ],
+      "explainUz": "good → the best; guruh — in the class."
+    },
+    {
+      "id": "t7",
+      "type": "error",
+      "parts": [
+        "This",
+        "test",
+        "was",
+        "easyer",
+        "than",
+        "the",
+        "last",
+        "one."
+      ],
+      "wrong": 3,
+      "fix": "easier",
+      "explainUz": "Undosh + y → -ier: easier."
+    },
+    {
+      "id": "t8",
+      "type": "mc",
+      "prompt": "Her cooking is ___ mine.",
+      "options": [
+        {
+          "text": "better than"
+        },
+        {
+          "text": "more good than",
+          "why": "\"Good\" noto'g'ri: better."
+        },
+        {
+          "text": "best than",
+          "why": "\"Best\" — orttirma daraja; \"than\" bilan qiyosiy daraja keladi."
+        }
+      ],
+      "answer": 0,
+      "explainUz": "good → better than."
+    }
+  ]
+}

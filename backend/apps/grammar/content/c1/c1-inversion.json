@@ -1,0 +1,269 @@
+{
+  "lessonId": "c1-inversion",
+  "practice": [
+    {
+      "id": "p1",
+      "type": "mc",
+      "prompt": "Never ___ such delicious plov.",
+      "options": [
+        {
+          "text": "I have tasted",
+          "why": "\"Never\" gap boshida — inversiya kerak: have I tasted."
+        },
+        {
+          "text": "have I tasted"
+        },
+        {
+          "text": "I tasted",
+          "why": "Inversiya kerak, va tajriba uchun Present Perfect tabiiy."
+        }
+      ],
+      "answer": 1,
+      "explainUz": "Never + have + I + tasted."
+    },
+    {
+      "id": "p2",
+      "type": "gap",
+      "prompt": "Seldom ___ he arrive on time.",
+      "answers": [
+        "does"
+      ],
+      "traps": [
+        {
+          "answer": "do",
+          "why": "\"He\" bilan \"does\"."
+        },
+        {
+          "answer": "is",
+          "why": "\"Arrive\" — asosiy fe'l; Present Simple'da yordamchi \"does\"."
+        }
+      ],
+      "explainUz": "Yordamchi fe'l yo'q — does + he + asl fe'l."
+    },
+    {
+      "id": "p3",
+      "type": "correct",
+      "prompt": "Under no circumstances you should open this door.",
+      "answers": [
+        "Under no circumstances should you open this door."
+      ],
+      "explainUz": "Inkor ibora boshda: should + you."
+    },
+    {
+      "id": "p4",
+      "type": "build",
+      "prompt": "Rewrite with inversion, starting with \"Not only\".",
+      "cue": "He forgot my birthday, and he also didn't apologise.",
+      "answers": [
+        "Not only did he forget my birthday, but he also didn't apologise.",
+        "Not only did he forget my birthday, but he didn't apologise either.",
+        "Not only did he forget my birthday, he also didn't apologise.",
+        "Not only did he forget my birthday, but he also failed to apologise."
+      ],
+      "traps": [
+        {
+          "answer": "Not only he forgot my birthday, but he also didn't apologise.",
+          "why": "\"Not only\" boshda — inversiya: did he forget."
+        }
+      ],
+      "explainUz": "Not only + did + he + forget …, but he also …"
+    },
+    {
+      "id": "p5",
+      "type": "order",
+      "words": [
+        "No",
+        "sooner",
+        "had",
+        "we",
+        "arrived",
+        "than",
+        "it",
+        "began",
+        "to",
+        "snow."
+      ],
+      "explainUz": "No sooner + had + ega + 3-shakl + than + Past Simple."
+    },
+    {
+      "id": "p6",
+      "type": "translate",
+      "uz": "Men hech qachon bunday go'zal shaharni ko'rmaganman (inversiya bilan).",
+      "answers": [
+        "Never have I seen such a beautiful city.",
+        "Never have I seen a city so beautiful.",
+        "Never before have I seen such a beautiful city."
+      ],
+      "traps": [
+        {
+          "answer": "Never I have seen such a beautiful city.",
+          "why": "Inversiya: Never + have + I."
+        }
+      ],
+      "explainUz": "Never + have + I + seen."
+    },
+    {
+      "id": "p7",
+      "type": "error",
+      "parts": [
+        "Only",
+        "when",
+        "the",
+        "lights",
+        "went",
+        "out",
+        "we",
+        "realised",
+        "the",
+        "danger."
+      ],
+      "wrong": 6,
+      "fix": "did we realise",
+      "explainUz": "\"Only when …\" dan keyin asosiy gapda inversiya: did we realise."
+    },
+    {
+      "id": "p8",
+      "type": "mc",
+      "prompt": "Hardly had I closed my eyes ___ the alarm went off.",
+      "options": [
+        {
+          "text": "than",
+          "why": "\"Than\" — \"no sooner\" bilan; \"hardly\" — \"when\" bilan."
+        },
+        {
+          "text": "when"
+        },
+        {
+          "text": "that",
+          "why": "\"Hardly … when\" — qotib qolgan juftlik."
+        }
+      ],
+      "answer": 1,
+      "explainUz": "Hardly / Scarcely … when; No sooner … than."
+    }
+  ],
+  "assessment": [
+    {
+      "id": "t1",
+      "type": "mc",
+      "prompt": "Little ___ that the police were watching him.",
+      "options": [
+        {
+          "text": "he knew",
+          "why": "\"Little\" boshda — inversiya: did he know."
+        },
+        {
+          "text": "did he know"
+        },
+        {
+          "text": "he did know",
+          "why": "Yordamchi fe'l egadan OLDIN keladi."
+        }
+      ],
+      "answer": 1,
+      "explainUz": "Little + did + ega + asl fe'l."
+    },
+    {
+      "id": "t2",
+      "type": "gap",
+      "prompt": "Not until the next morning ___ we discover the truth.",
+      "answers": [
+        "did"
+      ],
+      "traps": [
+        {
+          "answer": "had",
+          "why": "\"Discover\" asl shaklda — Past Simple inversiyasi: did we discover."
+        }
+      ],
+      "explainUz": "Not until … + did + ega + asl fe'l."
+    },
+    {
+      "id": "t3",
+      "type": "correct",
+      "prompt": "Rarely we eat out these days.",
+      "answers": [
+        "Rarely do we eat out these days."
+      ],
+      "explainUz": "Rarely + do + we + eat."
+    },
+    {
+      "id": "t4",
+      "type": "build",
+      "prompt": "Rewrite with inversion, starting with \"At no time\".",
+      "cue": "The company never informed us about the changes.",
+      "answers": [
+        "At no time did the company inform us about the changes.",
+        "At no time were we informed about the changes by the company.",
+        "At no time were we informed about the changes."
+      ],
+      "explainUz": "At no time + did + ega + asl fe'l."
+    },
+    {
+      "id": "t5",
+      "type": "order",
+      "words": [
+        "Not",
+        "only",
+        "is",
+        "it",
+        "cheap,",
+        "but",
+        "it",
+        "is",
+        "also",
+        "reliable."
+      ],
+      "explainUz": "Not only + is + it …, but it is also …"
+    },
+    {
+      "id": "t6",
+      "type": "translate",
+      "uz": "Hech qanday holatda bu tugmani bosmang (inversiya bilan).",
+      "answers": [
+        "Under no circumstances should you press this button.",
+        "On no account should you press this button.",
+        "Under no circumstances must you press this button.",
+        "On no account must you press this button."
+      ],
+      "explainUz": "Under no circumstances / On no account + should + you + press."
+    },
+    {
+      "id": "t7",
+      "type": "error",
+      "parts": [
+        "No",
+        "sooner",
+        "had",
+        "she",
+        "left",
+        "when",
+        "he",
+        "arrived."
+      ],
+      "wrong": 5,
+      "fix": "than",
+      "explainUz": "No sooner … than."
+    },
+    {
+      "id": "t8",
+      "type": "mc",
+      "prompt": "Which sentence is correct?",
+      "options": [
+        {
+          "text": "Only by working together can we solve this problem."
+        },
+        {
+          "text": "Only by working together we can solve this problem.",
+          "why": "\"Only by …\" boshda — asosiy gapda inversiya: can we solve."
+        },
+        {
+          "text": "Only by working together can solve we this problem.",
+          "why": "Tartib: yordamchi + ega + asosiy fe'l (can we solve)."
+        }
+      ],
+      "answer": 0,
+      "explainUz": "Only + … + yordamchi + ega + fe'l."
+    }
+  ]
+}

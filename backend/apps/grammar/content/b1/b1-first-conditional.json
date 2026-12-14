@@ -1,0 +1,268 @@
+{
+  "lessonId": "b1-first-conditional",
+  "practice": [
+    {
+      "id": "p1",
+      "type": "mc",
+      "prompt": "If you ___ the exam, I'll buy you a present.",
+      "options": [
+        {
+          "text": "will pass",
+          "why": "\"If\" qismida \"will\" ishlatilmaydi."
+        },
+        {
+          "text": "pass"
+        },
+        {
+          "text": "passed",
+          "why": "Bu ikkinchi shart gap shakli; bu yerda real kelajak — Present Simple."
+        }
+      ],
+      "answer": 1,
+      "explainUz": "If + Present Simple, will + asl fe'l."
+    },
+    {
+      "id": "p2",
+      "type": "gap",
+      "prompt": "If she misses the bus, she ___ late for work.",
+      "answers": [
+        "will be",
+        "'ll be"
+      ],
+      "traps": [
+        {
+          "answer": "is",
+          "why": "Bu bitta aniq kelajak vaziyati haqida — natija qismida \"will\" kerak."
+        }
+      ],
+      "explainUz": "Natija qismi: will + asl fe'l."
+    },
+    {
+      "id": "p3",
+      "type": "correct",
+      "prompt": "If I will see him, I will give him your message.",
+      "answers": [
+        "If I see him, I will give him your message.",
+        "If I see him, I'll give him your message."
+      ],
+      "explainUz": "Shart qismida Present Simple: If I see him."
+    },
+    {
+      "id": "p4",
+      "type": "build",
+      "prompt": "Rewrite with \"unless\".",
+      "cue": "If you don't leave now, you will miss the train.",
+      "answers": [
+        "Unless you leave now, you will miss the train.",
+        "Unless you leave now, you'll miss the train.",
+        "You will miss the train unless you leave now.",
+        "You'll miss the train unless you leave now."
+      ],
+      "traps": [
+        {
+          "answer": "Unless you don't leave now, you will miss the train.",
+          "why": "\"Unless\" = \"if not\"; ikkinchi inkor kerak emas."
+        }
+      ],
+      "explainUz": "if … not → unless + tasdiq fe'l."
+    },
+    {
+      "id": "p5",
+      "type": "order",
+      "words": [
+        "What",
+        "will",
+        "you",
+        "do",
+        "if",
+        "it",
+        "snows?"
+      ],
+      "explainUz": "What will you do + if + Present Simple?"
+    },
+    {
+      "id": "p6",
+      "type": "translate",
+      "uz": "Agar vaqtim bo'lsa, senga yordam beraman.",
+      "answers": [
+        "If I have time, I will help you.",
+        "If I have time, I'll help you.",
+        "I will help you if I have time.",
+        "I'll help you if I have time."
+      ],
+      "traps": [
+        {
+          "answer": "If I will have time, I will help you.",
+          "why": "\"If\" qismida \"will\" ishlatilmaydi: If I have time."
+        }
+      ],
+      "explainUz": "If + have (Present Simple), I'll help you."
+    },
+    {
+      "id": "p7",
+      "type": "error",
+      "parts": [
+        "I'll",
+        "text",
+        "you",
+        "as",
+        "soon",
+        "as",
+        "I",
+        "will",
+        "get",
+        "home."
+      ],
+      "wrong": 7,
+      "fix": "(remove \"will\": as soon as I get home)",
+      "explainUz": "\"As soon as\" vaqt ergash gapi — Present Simple: as soon as I get home."
+    },
+    {
+      "id": "p8",
+      "type": "mc",
+      "prompt": "Which sentence is a zero conditional (always true)?",
+      "options": [
+        {
+          "text": "If you press this button, the machine starts."
+        },
+        {
+          "text": "If you press this button, the machine will start tomorrow.",
+          "why": "\"Tomorrow\" — aniq kelajak vaziyati, bu birinchi shart gap."
+        },
+        {
+          "text": "If you pressed this button, the machine would start.",
+          "why": "Bu ikkinchi shart gap (xayoliy vaziyat)."
+        }
+      ],
+      "answer": 0,
+      "explainUz": "Nol shart: ikkala qism ham Present Simple — doim shunday bo'ladi."
+    }
+  ],
+  "assessment": [
+    {
+      "id": "t1",
+      "type": "mc",
+      "prompt": "If you ___ ice, it melts.",
+      "options": [
+        {
+          "text": "heat"
+        },
+        {
+          "text": "will heat",
+          "why": "\"If\" qismida \"will\" ishlatilmaydi."
+        },
+        {
+          "text": "heated",
+          "why": "Fakt — nol shart: Present Simple."
+        }
+      ],
+      "answer": 0,
+      "explainUz": "Nol shart: If + Present Simple, Present Simple."
+    },
+    {
+      "id": "t2",
+      "type": "gap",
+      "prompt": "We'll go to the beach ___ it's sunny tomorrow.",
+      "answers": [
+        "if"
+      ],
+      "traps": [
+        {
+          "answer": "unless",
+          "why": "\"Unless\" = \"if not\" — quyoshli bo'lmasa, plyajga boramiz degan ma'no chiqadi."
+        }
+      ],
+      "explainUz": "Shart: if."
+    },
+    {
+      "id": "t3",
+      "type": "correct",
+      "prompt": "If he doesn't call, I call him.",
+      "answers": [
+        "If he doesn't call, I will call him.",
+        "If he doesn't call, I'll call him."
+      ],
+      "explainUz": "Bitta kelajak vaziyati — natijada will: I will call him."
+    },
+    {
+      "id": "t4",
+      "type": "build",
+      "prompt": "Write a first conditional sentence.",
+      "cue": "you / not / hurry // you / be / late",
+      "answers": [
+        "If you don't hurry, you will be late.",
+        "If you don't hurry, you'll be late.",
+        "You will be late if you don't hurry.",
+        "You'll be late if you don't hurry."
+      ],
+      "explainUz": "If + don't hurry, will be late."
+    },
+    {
+      "id": "t5",
+      "type": "order",
+      "words": [
+        "I",
+        "won't",
+        "go",
+        "unless",
+        "you",
+        "come",
+        "with",
+        "me."
+      ],
+      "explainUz": "won't + unless + tasdiq fe'l."
+    },
+    {
+      "id": "t6",
+      "type": "translate",
+      "uz": "Agar ertaga yomg'ir yog'sa, biz uyda qolamiz.",
+      "answers": [
+        "If it rains tomorrow, we will stay at home.",
+        "If it rains tomorrow, we'll stay at home.",
+        "If it rains tomorrow, we will stay home.",
+        "If it rains tomorrow, we'll stay home.",
+        "We will stay at home if it rains tomorrow.",
+        "We'll stay at home if it rains tomorrow.",
+        "We will stay home if it rains tomorrow.",
+        "We'll stay home if it rains tomorrow."
+      ],
+      "explainUz": "If + rains, we'll stay."
+    },
+    {
+      "id": "t7",
+      "type": "error",
+      "parts": [
+        "Unless",
+        "you",
+        "don't",
+        "study,",
+        "you",
+        "will",
+        "fail."
+      ],
+      "wrong": 2,
+      "fix": "(remove \"don't\")",
+      "explainUz": "\"Unless\" o'zi inkor ma'noni beradi: Unless you study, you will fail."
+    },
+    {
+      "id": "t8",
+      "type": "mc",
+      "prompt": "Call me when you ___ at the airport.",
+      "options": [
+        {
+          "text": "will arrive",
+          "why": "\"When\" vaqt ergash gapida \"will\" ishlatilmaydi."
+        },
+        {
+          "text": "arrive"
+        },
+        {
+          "text": "arrived",
+          "why": "Bu kelajak haqida, o'tgan zamon emas."
+        }
+      ],
+      "answer": 1,
+      "explainUz": "Vaqt ergash gapida kelajak ma'nosida Present Simple."
+    }
+  ]
+}

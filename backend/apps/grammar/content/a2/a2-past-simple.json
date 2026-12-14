@@ -1,0 +1,256 @@
+{
+  "lessonId": "a2-past-simple",
+  "practice": [
+    {
+      "id": "p1",
+      "type": "mc",
+      "prompt": "Yesterday we ___ a new car.",
+      "options": [
+        {
+          "text": "buyed",
+          "why": "\"Buy\" noto'g'ri fe'l, \"-ed\" olmaydi."
+        },
+        {
+          "text": "bought"
+        },
+        {
+          "text": "buy",
+          "why": "\"Yesterday\" — o'tgan zamon kerak."
+        }
+      ],
+      "answer": 1,
+      "explainUz": "buy → bought (noto'g'ri fe'l)."
+    },
+    {
+      "id": "p2",
+      "type": "gap",
+      "prompt": "She ___ (not / call) me last night.",
+      "answers": [
+        "didn't call",
+        "did not call"
+      ],
+      "traps": [
+        {
+          "answer": "didn't called",
+          "why": "\"Didn't\" dan keyin asl fe'l: call."
+        },
+        {
+          "answer": "not called",
+          "why": "Inkor uchun \"didn't\" kerak."
+        }
+      ],
+      "explainUz": "Inkor: didn't + asl fe'l."
+    },
+    {
+      "id": "p3",
+      "type": "correct",
+      "prompt": "Where did you went on holiday?",
+      "answers": [
+        "Where did you go on holiday?"
+      ],
+      "explainUz": "\"Did\" bilan asosiy fe'l asl shaklda: go."
+    },
+    {
+      "id": "p4",
+      "type": "build",
+      "prompt": "Make a question in the Past Simple.",
+      "cue": "you / finish / the book",
+      "answers": [
+        "Did you finish the book?"
+      ],
+      "traps": [
+        {
+          "answer": "Did you finished the book?",
+          "why": "\"Did\" dan keyin asl fe'l: finish."
+        }
+      ],
+      "explainUz": "Did + ega + asl fe'l?"
+    },
+    {
+      "id": "p5",
+      "type": "order",
+      "words": [
+        "I",
+        "was",
+        "very",
+        "tired",
+        "yesterday."
+      ],
+      "explainUz": "I + was (\"be\" ning o'tgan zamoni)."
+    },
+    {
+      "id": "p6",
+      "type": "translate",
+      "uz": "Biz kecha kino ko'rdik.",
+      "answers": [
+        "We watched a film yesterday.",
+        "We saw a film yesterday.",
+        "We watched a movie yesterday.",
+        "We saw a movie yesterday.",
+        "Yesterday we watched a film.",
+        "Yesterday we saw a film.",
+        "Yesterday we watched a movie.",
+        "Yesterday we saw a movie."
+      ],
+      "hint": "kino = film / movie",
+      "explainUz": "watch → watched, see → saw."
+    },
+    {
+      "id": "p7",
+      "type": "error",
+      "parts": [
+        "My",
+        "parents",
+        "was",
+        "in",
+        "Bukhara",
+        "last",
+        "week."
+      ],
+      "wrong": 2,
+      "fix": "were",
+      "explainUz": "\"My parents\" = they → were."
+    },
+    {
+      "id": "p8",
+      "type": "mc",
+      "prompt": "Which is the correct past form of \"stop\"?",
+      "options": [
+        {
+          "text": "stoped",
+          "why": "Bitta unli + bitta undosh (o + p) bilan tugagan qisqa fe'lda undosh ikkilanadi."
+        },
+        {
+          "text": "stopped"
+        },
+        {
+          "text": "stopt",
+          "why": "Bunday yozilish standart ingliz tilida yo'q."
+        }
+      ],
+      "answer": 1,
+      "explainUz": "stop → stopped, plan → planned."
+    }
+  ],
+  "assessment": [
+    {
+      "id": "t1",
+      "type": "mc",
+      "prompt": "I ___ my keys this morning.",
+      "options": [
+        {
+          "text": "lose",
+          "why": "\"This morning\" (o'tgan) — o'tgan zamon kerak."
+        },
+        {
+          "text": "losed",
+          "why": "\"Lose\" noto'g'ri fe'l."
+        },
+        {
+          "text": "lost"
+        }
+      ],
+      "answer": 2,
+      "explainUz": "lose → lost."
+    },
+    {
+      "id": "t2",
+      "type": "gap",
+      "prompt": "___ you at the meeting yesterday?",
+      "answers": [
+        "Were"
+      ],
+      "traps": [
+        {
+          "answer": "Did",
+          "why": "Gapda boshqa fe'l yo'q — bu \"be\" (bo'lmoq): Were you…?"
+        },
+        {
+          "answer": "Was",
+          "why": "\"You\" bilan \"were\" ishlatiladi."
+        }
+      ],
+      "explainUz": "\"Be\" savoli: Were you…?"
+    },
+    {
+      "id": "t3",
+      "type": "correct",
+      "prompt": "He didn't knew the answer.",
+      "answers": [
+        "He didn't know the answer.",
+        "He did not know the answer."
+      ],
+      "explainUz": "didn't + asl fe'l: know."
+    },
+    {
+      "id": "t4",
+      "type": "build",
+      "prompt": "Make a negative sentence in the Past Simple.",
+      "cue": "they / have / breakfast",
+      "answers": [
+        "They didn't have breakfast.",
+        "They did not have breakfast."
+      ],
+      "explainUz": "didn't + have."
+    },
+    {
+      "id": "t5",
+      "type": "order",
+      "words": [
+        "What",
+        "did",
+        "you",
+        "eat",
+        "for",
+        "dinner?"
+      ],
+      "explainUz": "Wh- + did + ega + asl fe'l?"
+    },
+    {
+      "id": "t6",
+      "type": "translate",
+      "uz": "U uy vazifasini qilmadi.",
+      "answers": [
+        "He didn't do his homework.",
+        "She didn't do her homework.",
+        "He did not do his homework.",
+        "She did not do her homework."
+      ],
+      "explainUz": "didn't + do (asl shakl)."
+    },
+    {
+      "id": "t7",
+      "type": "error",
+      "parts": [
+        "She",
+        "studyed",
+        "English",
+        "in",
+        "London."
+      ],
+      "wrong": 1,
+      "fix": "studied",
+      "explainUz": "Undosh + y → -ied: studied."
+    },
+    {
+      "id": "t8",
+      "type": "mc",
+      "prompt": "\"Did you like the film?\" — \"No, I ___.\"",
+      "options": [
+        {
+          "text": "didn't"
+        },
+        {
+          "text": "don't",
+          "why": "Savol o'tgan zamonda (did), javob ham o'tgan zamonda."
+        },
+        {
+          "text": "wasn't",
+          "why": "Savol \"did\" bilan, javob ham \"did\" bilan."
+        }
+      ],
+      "answer": 0,
+      "explainUz": "Did…? → Yes, I did. / No, I didn't."
+    }
+  ]
+}
