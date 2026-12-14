@@ -1,9 +1,9 @@
-# Render Blueprint: the whole app on Render's free plan.
-#   cefr-edge      the React site (static)
+# Render Blueprint: the backend on Render's free plan. The site itself is on GitHub Pages
+# (.github/workflows/pages.yml).
 #   cefr-edge-api  the Django API and admin
 #   cefr-edge-db   PostgreSQL
 # In Render: New > Blueprint, pick this repository. Render asks for the values marked
-# `sync: false` (GEMINI_API_KEY). Everything else is wired up here. See docs/DEPLOYMENT.md.
+# `sync: false` (GEMINI_API_KEY). See docs/DEPLOYMENT.md.
 
 databases:
   - name: cefr-edge-db
@@ -31,28 +31,10 @@ services:
         fromDatabase:
           name: cefr-edge-db
           property: connectionString
+      # The site is on GitHub Pages: allowed through CORS, and the admin's "view site" link
       - key: FRONTEND_HOST
-        fromService:
-          type: web
-          name: cefr-edge
-          property: host
+        value: sirojiddinbaxtiyarovich-dev.github.io
+      - key: FRONTEND_URL
+        value: https://sirojiddinbaxtiyarovich-dev.github.io/CEFR-Edge/
       - key: GEMINI_API_KEY
         sync: false
-
-  - type: web
-    name: cefr-edge
-    runtime: static
-    buildCommand: npm ci && npm run build
-    staticPublishPath: dist
-    envVars:
-      - key: NODE_VERSION
-        value: "22"
-      - key: VITE_BACKEND_URL
-        fromService:
-          type: web
-          name: cefr-edge-api
-          property: host
-    headers:
-      - path: /assets/*
-        name: Cache-Control
-        value: public, max-age=31536000, immutable

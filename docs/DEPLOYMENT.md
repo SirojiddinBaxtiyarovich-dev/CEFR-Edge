@@ -1,32 +1,36 @@
 # Deployment
 
-Everything runs on [Render](https://render.com), described by `render.yaml` (a Render Blueprint):
-
-| Service | What | URL |
+| Part | Where | URL |
 |---|---|---|
-| `cefr-edge` | the React site (static) | `https://cefr-edge.onrender.com` |
-| `cefr-edge-api` | the Django API and admin | `https://cefr-edge-api.onrender.com` |
-| `cefr-edge-db` | PostgreSQL | internal |
+| The site (React) | GitHub Pages, `.github/workflows/pages.yml` | `https://sirojiddinbaxtiyarovich-dev.github.io/CEFR-Edge/` |
+| The API and admin (Django) | Render, `render.yaml` (service `cefr-edge-api`) | `https://cefr-edge-api.onrender.com` |
+| PostgreSQL | Render (`cefr-edge-db`) | internal |
 
-Render may add a suffix to a name that is already taken; the services find each other by
-name, so nothing needs changing when it does.
+## The site: GitHub Pages
 
-## First deploy
+Every push to `main` lints, type-checks, builds and publishes the site. Pages serves it under
+`/<repository>/`, which the workflow passes to the build as `VITE_BASE`.
 
-1. Sign in to Render with GitHub and give it access to the `CEFR-Edge` repository (it is
-   private; Render works with private repositories).
-2. **New > Blueprint**, choose the repository and the branch to deploy (`main`).
+Until the repository variable `VITE_BACKEND_URL` is set, the site is built pointing at
+`http://localhost:5000` and visitors only see the demo mode (and no grammar exercises: their
+answers are on the server).
+
+## The API: Render
+
+1. Sign in to Render with GitHub and give it access to the `CEFR-Edge` repository.
+2. **New > Blueprint**, choose the repository and the `main` branch.
 3. Render asks for `GEMINI_API_KEY`. Paste a key, or leave it empty and add keys later in the
    admin (Gemini API kalitlar).
-4. Apply. Render creates the database, builds both services and wires them together:
-   `DATABASE_URL`, `SECRET_KEY` (generated), the API's address for the site
-   (`VITE_BACKEND_URL`) and the site's address for the API (`FRONTEND_HOST`, which allows it
-   through CORS).
+4. Apply. Render creates the database and the API with `DATABASE_URL` and a generated
+   `SECRET_KEY`. `FRONTEND_HOST` (in `render.yaml`) lets the Pages site through CORS.
 5. Create an admin user: open `cefr-edge-api` > **Shell** and run
    `python manage.py createsuperuser`. The admin is at `https://<api host>/admin/`.
+6. Connect the site to it: on GitHub, **Settings > Secrets and variables > Actions >
+   Variables**, add `VITE_BACKEND_URL` = the API's address (e.g.
+   `https://cefr-edge-api.onrender.com`), then re-run the Pages workflow (or push to `main`).
 
-Every push to the deployed branch redeploys. Migrations run when the API starts, and they
-also seed the Grammar Academy exercises into an empty database.
+Every push to `main` redeploys both. Migrations run when the API starts, and they also seed
+the Grammar Academy exercises into an empty database.
 
 ## Free plan limits
 
@@ -45,7 +49,7 @@ also seed the Grammar Academy exercises into an empty database.
 | Variable | Notes |
 |---|---|
 | `ALLOWED_HOSTS` | extra host names, comma separated (Render's own host is added automatically) |
-| `CORS_ALLOWED_ORIGINS` | extra frontend origins, e.g. a custom domain |
+| `CORS_ALLOWED_ORIGINS` | extra frontend origins, e.g. a custom domain (origin only: no path) |
 | `FRONTEND_URL` | the admin's "view site" link (defaults to the site's address) |
 | `SECURE_SSL_REDIRECT` | set `False` only if a proxy already redirects to HTTPS |
 
