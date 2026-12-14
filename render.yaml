@@ -22,7 +22,7 @@ services:
     startCommand: python manage.py migrate --noinput && gunicorn config.wsgi --bind 0.0.0.0:$PORT --workers 2 --timeout 120
     envVars:
       - key: PYTHON_VERSION
-        value: 3.12.8
+        value: "3.13"   # django-unfold needs Python 3.13+; Render picks the latest 3.13.x
       - key: DJANGO_SETTINGS_MODULE
         value: config.settings.production
       - key: SECRET_KEY
